@@ -8,6 +8,7 @@
   <a href="README.md">English</a> · 简体中文
 </p>
 <p align="center">
+  <a href="https://recorduo.pages.dev/">官方网站</a> ·
   <a href="https://github.com/HeMinghao508/Recorduo/releases">下载 Windows x64 版</a> ·
   <a href="#从源码构建">构建</a> ·
   <a href="CONTRIBUTING.md">参与贡献</a> ·
@@ -15,6 +16,10 @@
 </p>
 
 录完一段操作演示，再决定哪里需要特写。Recorduo 将光标、运镜和标注保留为可编辑的内容。想放大某次点击，或剪短一段停顿，直接在时间线上调整就能完成，无需重录。
+
+[![Recorduo 官网画布演示，可调节背景、内边距、圆角和阴影](docs/release/website-canvas.png)](https://recorduo.pages.dev/#canvas)
+
+<p align="center"><sub><a href="https://recorduo.pages.dev/#canvas">体验交互式画布</a> · 演示中的 <a href="website/notices/credits.txt">macOS 壁纸来自 Apple</a>，未随 Windows 版分发。</sub></p>
 
 ## 从录制到导出
 

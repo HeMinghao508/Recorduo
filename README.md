@@ -8,6 +8,7 @@
   English · <a href="README.zh-CN.md">简体中文</a>
 </p>
 <p align="center">
+  <a href="https://recorduo.pages.dev/">Website</a> ·
   <a href="https://github.com/HeMinghao508/Recorduo/releases">Download for Windows x64</a> ·
   <a href="#build-from-source">Build</a> ·
   <a href="CONTRIBUTING.md">Contribute</a> ·
@@ -15,6 +16,10 @@
 </p>
 
 Record a walkthrough, then decide where viewers should look. Recorduo keeps cursor motion, zooms and annotations editable on the timeline. You can change the framing of a click or shorten a pause without recording the whole take again.
+
+[![Recorduo canvas demo with controls for background, padding, corner radius and shadow](docs/release/website-canvas.png)](https://recorduo.pages.dev/#canvas)
+
+<p align="center"><sub><a href="https://recorduo.pages.dev/#canvas">Try the interactive canvas</a> · The Windows app does not include the <a href="website/notices/credits.txt">macOS wallpapers by Apple</a> shown in this demo.</sub></p>
 
 ## From capture to export
 
