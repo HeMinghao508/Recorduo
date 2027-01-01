@@ -1,0 +1,22 @@
+Recorduo website credits
+
+Manrope and Noto Sans SC are provided as font subsets. See the SIL Open Font
+License texts in /fonts/Manrope-OFL.txt and /fonts/NotoSansSC-OFL.txt.
+
+The Rust logo is from the Rust Project. It was converted to PNG and styled
+in monochrome for the technology list.
+https://github.com/rust-lang/rust-artwork
+https://creativecommons.org/licenses/by/4.0/
+
+The Skia mark is based on the project's logo example.
+https://github.com/google/skia/blob/main/docs/examples/SKIA_LOGO_svg.cpp
+See /notices/skia-license.txt.
+
+The FFmpeg logo is from https://ffmpeg.org/ffmpeg-logo.png.
+The ONNX Runtime icon is from https://onnxruntime.ai/.
+See /notices/ort-license.txt.
+
+The canvas includes macOS wallpaper previews credited to Apple.
+Product names, trademarks, wallpaper images and other third-party materials
+remain subject to their respective owners' terms. The technology list
+describes software used by Recorduo and does not imply endorsement.

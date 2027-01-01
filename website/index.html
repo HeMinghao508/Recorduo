@@ -1,0 +1,377 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#070708">
+  <title data-zh="Recorduo · Windows 录屏与剪辑">Recorduo · Screen recorder and video editor for Windows</title>
+  <meta name="description" content="Download Recorduo, an open-source screen recorder for Windows 10 and 11. Edit automatic zooms, cursor effects and backgrounds after recording." data-zh-content="下载 Recorduo，适用于 Windows 10 和 11 的开源录屏软件。录完再调整自动运镜、光标效果和画面背景。">
+  <link rel="icon" href="images/recorduo.ico" sizes="any">
+  <link rel="apple-touch-icon" href="images/recorduo.png">
+  <link rel="preload" as="font" href="fonts/manrope.woff2" type="font/woff2" crossorigin>
+  <link rel="preload" as="font" href="fonts/noto-sc.woff2" type="font/woff2" crossorigin>
+  <link rel="preload" as="image" href="images/recorduo.png" fetchpriority="high">
+  <link rel="preload" as="image" href="media/01.webp">
+  <link rel="stylesheet" href="styles.css">
+  <script defer src="scenes.js"></script>
+  <script defer src="recorduo.js"></script>
+</head>
+<body>
+  <svg xmlns="http://www.w3.org/2000/svg" aria-hidden="true" class="symbols">
+    <defs>
+      <symbol id="windows" viewBox="0 0 20 20">
+        <path fill="currentColor" stroke="none" d="M1 1h8.3v8.3H1zM10.7 1H19v8.3h-8.3zM1 10.7h8.3V19H1zM10.7 10.7H19V19h-8.3z"/>
+      </symbol>
+      <symbol id="display" viewBox="0 0 24 24">
+        <path d="M5.75 3H18.25c1.387 0 2.25 0 3 0.75 0.75 0.75 0.75 1.613 0.75 3V13.25c0 1.387 0 2.25 -0.75 3 -0.75 0.75 -1.613 0.75 -3 0.75H5.75c-1.387 0 -2.25 0 -3 -0.75 -0.75 -0.75 -0.75 -1.613 -0.75 -3V6.75c0 -1.387 0 -2.25 0.75 -3 0.75 -0.75 1.613 -0.75 3 -0.75Z"/><path d="M12 17v4M8 21h8"/>
+      </symbol>
+      <symbol id="window" viewBox="0 0 24 24">
+        <path d="M5.75 4H18.25c1.387 0 2.25 0 3 0.75 0.75 0.75 0.75 1.613 0.75 3V16.25c0 1.387 0 2.25 -0.75 3 -0.75 0.75 -1.613 0.75 -3 0.75H5.75c-1.387 0 -2.25 0 -3 -0.75 -0.75 -0.75 -0.75 -1.613 -0.75 -3V7.75c0 -1.387 0 -2.25 0.75 -3 0.75 -0.75 1.613 -0.75 3 -0.75Z"/><path d="M2 9h20M5.5 6.5h.1M8.5 6.5h.1"/>
+      </symbol>
+      <symbol id="area" viewBox="0 0 24 24">
+        <path d="M3.5 3.5H4.5c0.555 0 0.9 0 1.2 0.3 0.3 0.3 0.3 0.645 0.3 1.2V6c0 0.555 0 0.9 -0.3 1.2 -0.3 0.3 -0.645 0.3 -1.2 0.3H3.5c-0.555 0 -0.9 0 -1.2 -0.3 -0.3 -0.3 -0.3 -0.645 -0.3 -1.2V5c0 -0.555 0 -0.9 0.3 -1.2 0.3 -0.3 0.645 -0.3 1.2 -0.3Z"/><path d="M19.5 3.5H20.5c0.555 0 0.9 0 1.2 0.3 0.3 0.3 0.3 0.645 0.3 1.2V6c0 0.555 0 0.9 -0.3 1.2 -0.3 0.3 -0.645 0.3 -1.2 0.3H19.5c-0.555 0 -0.9 0 -1.2 -0.3 -0.3 -0.3 -0.3 -0.645 -0.3 -1.2V5c0 -0.555 0 -0.9 0.3 -1.2 0.3 -0.3 0.645 -0.3 1.2 -0.3Z"/>
+        <path d="M3.5 16.5H4.5c0.555 0 0.9 0 1.2 0.3 0.3 0.3 0.3 0.645 0.3 1.2V19c0 0.555 0 0.9 -0.3 1.2 -0.3 0.3 -0.645 0.3 -1.2 0.3H3.5c-0.555 0 -0.9 0 -1.2 -0.3 -0.3 -0.3 -0.3 -0.645 -0.3 -1.2V18c0 -0.555 0 -0.9 0.3 -1.2 0.3 -0.3 0.645 -0.3 1.2 -0.3Z"/><path d="M19.5 16.5H20.5c0.555 0 0.9 0 1.2 0.3 0.3 0.3 0.3 0.645 0.3 1.2V19c0 0.555 0 0.9 -0.3 1.2 -0.3 0.3 -0.645 0.3 -1.2 0.3H19.5c-0.555 0 -0.9 0 -1.2 -0.3 -0.3 -0.3 -0.3 -0.645 -0.3 -1.2V18c0 -0.555 0 -0.9 0.3 -1.2 0.3 -0.3 0.645 -0.3 1.2 -0.3Z"/>
+        <path d="M6 5.5h12M6 18.5h12M4 7.5v9M20 7.5v9"/>
+      </symbol>
+      <symbol id="pick" viewBox="0 0 24 24">
+        <path d="M2.5 8V5.5q0-3 3-3H8m8 0h2.5q3 0 3 3V8m0 8v2.5q0 3-3 3H16m-8 0H5.5q-3 0-3-3V16"/>
+        <circle cx="12" cy="12" r="4.65"/><circle cx="12" cy="12" r="1.3" stroke="none" fill="currentColor"/>
+      </symbol>
+      <symbol id="mic" viewBox="0 0 24 24">
+        <path d="M12 1.6H12c1.332 0 2.16 0 2.88 0.72 0.72 0.72 0.72 1.548 0.72 2.88V11c0 1.332 0 2.16 -0.72 2.88 -0.72 0.72 -1.548 0.72 -2.88 0.72H12c-1.332 0 -2.16 0 -2.88 -0.72 -0.72 -0.72 -0.72 -1.548 -0.72 -2.88V5.2c0 -1.332 0 -2.16 0.72 -2.88 0.72 -0.72 1.548 -0.72 2.88 -0.72Z"/><path d="M4.5 10.6a7.5 7.5 0 0 0 15 0M12 18v4m-3.2 0h6.4"/>
+      </symbol>
+      <symbol id="sound" viewBox="0 0 24 24">
+        <path d="M6.4 8.6 10.5 5Q12.2 4 12.2 6v12q0 2-1.7 1l-4.1-3.6H3.8q-1.7 0-1.7-1.9v-3q0-1.9 1.7-1.9ZM15.9 8.7q2.8 3.3 0 6.6M19 5.6q5.4 6.4 0 12.8"/>
+      </symbol>
+      <symbol id="cam" viewBox="0 0 24 24">
+        <path d="M6.5 5H11.3c1.665 0 2.7 0 3.6 0.9 0.9 0.9 0.9 1.935 0.9 3.6V14.5c0 1.665 0 2.7 -0.9 3.6 -0.9 0.9 -1.935 0.9 -3.6 0.9H6.5c-1.665 0 -2.7 0 -3.6 -0.9 -0.9 -0.9 -0.9 -1.935 -0.9 -3.6V9.5c0 -1.665 0 -2.7 0.9 -3.6 0.9 -0.9 1.935 -0.9 3.6 -0.9Z"/><path d="m15.8 9.7 5-2.8q1.3-.65 1.3.6v9q0 1.3-1.3.6l-5-2.8"/>
+      </symbol>
+      <symbol id="home" viewBox="0 0 24 24">
+        <path d="M2 10.4 10.5 3.3q1.5-1.2 3 0l8.5 7.1M4.2 8.6v9.7q0 3 3 3h9.6q3 0 3-3V8.6"/><circle cx="12" cy="13.7" r="3"/>
+      </symbol>
+      <symbol id="close" viewBox="0 0 24 24"><path d="M5 5l14 14M19 5 5 19"/></symbol>
+      <symbol id="arrow" viewBox="0 0 24 24"><path d="M12 21V3m-7 7 7-7 7 7"/></symbol>
+      <symbol id="external" viewBox="0 0 20 20"><path d="M4.5 15.5 15 5M5.5 5H15v9.5"/></symbol>
+      <symbol id="play" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M5 4.5c0-1.7 1.6-2.6 3-1.8l13 7.6c1.4.8 1.4 2.6 0 3.4L8 21.3c-1.4.8-3-.1-3-1.8Z"/></symbol>
+      <symbol id="zoom-shot" viewBox="0 0 24 24">
+        <path d="M8 2.3H16c2.109 0 3.42 0 4.56 1.14 1.14 1.14 1.14 2.451 1.14 4.56V16c0 2.109 0 3.42 -1.14 4.56 -1.14 1.14 -2.451 1.14 -4.56 1.14H8c-2.109 0 -3.42 0 -4.56 -1.14 -1.14 -1.14 -1.14 -2.451 -1.14 -4.56V8c0 -2.109 0 -3.42 1.14 -4.56 1.14 -1.14 2.451 -1.14 4.56 -1.14Z"/>
+        <path fill="currentColor" stroke="none" d="M7 6.8 17.2 11l-4.3 1 3.8 4-1.6 1.5-3.7-4-1.2 4.1Z"/>
+      </symbol>
+      <symbol id="zoom-lens" viewBox="0 0 24 24"><path d="M18 10.3A7.7 7.7 0 1 1 2.6 10.3A7.7 7.7 0 1 1 18 10.3ZM15.8 15.8L21.5 21.5"/></symbol>
+      <symbol id="zoom-auto" viewBox="0 0 24 24"><path d="M5.2 9.2a6.8 6.8 0 0 1 13.6 0V14.8a6.8 6.8 0 0 1-13.6 0ZM12 6.3V10.2"/></symbol>
+      <symbol id="magnify" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="7.5"/><path d="m16 16 5 5M7.5 10.5h6M10.5 7.5v6"/></symbol>
+      <symbol id="cut" viewBox="0 0 24 24"><circle cx="6" cy="6" r="3"/><circle cx="6" cy="18" r="3"/><path d="m8.5 8 12 12M8.5 16l12-12"/></symbol>
+      <symbol id="photo" viewBox="0 0 24 24"><path d="M8 3H16c2.22 0 3.6 0 4.8 1.2 1.2 1.2 1.2 2.58 1.2 4.8V15c0 2.22 0 3.6 -1.2 4.8 -1.2 1.2 -2.58 1.2 -4.8 1.2H8c-2.22 0 -3.6 0 -4.8 -1.2 -1.2 -1.2 -1.2 -2.58 -1.2 -4.8V9c0 -2.22 0 -3.6 1.2 -4.8 1.2 -1.2 2.58 -1.2 4.8 -1.2Z"/><circle cx="8" cy="9" r="2"/><path d="m3 18 5-5 4 4 5-6 5 5"/></symbol>
+      <symbol id="pointer" viewBox="0 0 24 24"><path d="M4 3l16 10-7 1.5-3.5 6Z"/></symbol>
+      <symbol id="ui-folder" viewBox="0 0 24 24"><path d="M2.3 8.1V7A3 3 0 0 1 5.3 4H9Q10 4 10.9 5L12.2 6.4H18.7A3 3 0 0 1 21.7 9.4V16.8Q21.7 20.2 18.3 20.2H5.7Q2.3 20.2 2.3 16.8ZM2.3 9.9H21.7"/></symbol>
+      <symbol id="ui-undo" viewBox="0 0 24 24"><path d="M8.6 3.5L3.2 8.7L8.6 13.9M3.7 8.7H14.4C23.2 8.7 23.2 20.1 14.4 20.1H9.2"/></symbol>
+      <symbol id="ui-redo" viewBox="0 0 24 24"><path d="M15.4 3.5L20.8 8.7L15.4 13.9M20.3 8.7H9.6C.8 8.7 .8 20.1 9.6 20.1H14.8"/></symbol>
+      <symbol id="ui-aspect" viewBox="0 0 24 24"><path d="M2.4 9V6.9Q2.4 4.4 4.9 4.4H8M16 4.4H19.1Q21.6 4.4 21.6 6.9V9M21.6 15V17.1Q21.6 19.6 19.1 19.6H16M8 19.6H4.9Q2.4 19.6 2.4 17.1V15M8.2 8.6H15.8Q17.2 8.6 17.2 10V14Q17.2 15.4 15.8 15.4H8.2Q6.8 15.4 6.8 14V10Q6.8 8.6 8.2 8.6Z"/></symbol>
+      <symbol id="ui-crop" viewBox="0 0 24 24"><path d="M6.3 2.3V14.5Q6.3 17.7 9.5 17.7H21.7M2.3 6.3H14.5Q17.7 6.3 17.7 9.5V21.7"/></symbol>
+      <symbol id="ui-doc" viewBox="0 0 24 24"><path d="M7.6 2.3H13.1Q14.2 2.3 15 3.1L18.8 6.9Q19.6 7.7 19.6 8.8V18.5Q19.6 21.7 16.4 21.7H7.6Q4.4 21.7 4.4 18.5V5.5Q4.4 2.3 7.6 2.3ZM13.4 2.5V6.6Q13.4 8.5 15.3 8.5H19.4M8.3 12.5H15.5M8.3 16.4H12.7"/></symbol>
+      <symbol id="ui-save" viewBox="0 0 24 24"><path d="M6 2.8H15.6Q16.7 2.8 17.5 3.6L20.4 6.5Q21.2 7.3 21.2 8.4V18Q21.2 21.2 18 21.2H6Q2.8 21.2 2.8 18V6Q2.8 2.8 6 2.8ZM7.5 2.8V7.1Q7.5 8.6 9 8.6H15M7 21.2V15Q7 13.2 8.8 13.2H15.2Q17 13.2 17 15V21.2"/></symbol>
+      <symbol id="ui-saveAs" viewBox="0 0 24 24"><path d="M8.7 21.1H5.9Q2.7 21.1 2.7 17.9V6Q2.7 2.8 5.9 2.8H15.5Q16.5 2.8 17.2 3.5L20.1 6.4Q20.9 7.2 20.9 8.4M7.4 2.8V7Q7.4 8.5 9 8.5H14.9M7 17V15Q7 13.2 8.8 13.2H11M11.9 21.5L12.8 17.8L18.7 11.9A2 2 0 0 1 21.5 14.7L15.6 20.6Z"/></symbol>
+      <symbol id="ui-presets" viewBox="0 0 24 24"><path d="M11 3.5Q12 1.4 13 3.5L15.3 8.2L20.4 9Q22.6 9.3 21 10.9L17.3 14.5L18.2 19.5Q18.6 21.8 16.6 20.7L12 18.3L7.4 20.7Q5.4 21.8 5.8 19.5L6.7 14.5L3 10.9Q1.4 9.3 3.6 9L8.7 8.2Z"/></symbol>
+      <symbol id="ui-export" viewBox="0 0 24 24"><path d="M12 15V2.5M6.9 7.6L12 2.5L17.1 7.6M3 12.4V17.6Q3 21 6.4 21H17.6Q21 21 21 17.6V12.4"/></symbol>
+      <symbol id="ui-chevronDown" viewBox="0 0 24 24"><path d="M4.4 8.6L11.2 15.3Q12 16.1 12.8 15.3L19.6 8.6"/></symbol>
+      <symbol id="ui-panel" viewBox="0 0 24 24"><path d="M5.6 4.1H18.4Q21.8 4.1 21.8 7.5V16.5Q21.8 19.9 18.4 19.9H5.6Q2.2 19.9 2.2 16.5V7.5Q2.2 4.1 5.6 4.1ZM15.4 4.1V19.9M7.5 9L10.5 12L7.5 15"/></symbol>
+      <symbol id="ui-addLayer" viewBox="0 0 24 24"><path d="M3.6 12H20.4M12 3.6V20.4"/></symbol>
+      <symbol id="ui-suggest" viewBox="0 0 24 24"><path d="M13.2 2.7L4.9 12.2Q3.9 13.5 5.4 13.5H10.8L9.5 20.8Q9.2 22.4 10.6 21L19.1 11.3Q20.2 10 18.5 10H13.1L14.3 3.1Q14.6 1.3 13.2 2.7Z"/></symbol>
+      <symbol id="ui-split" viewBox="0 0 24 24"><path d="M9.1 18.2a3.2 3.2 0 1 1-6.4 0a3.2 3.2 0 1 1 6.4 0ZM21.3 18.2a3.2 3.2 0 1 1-6.4 0a3.2 3.2 0 1 1 6.4 0ZM8.2 15.9L19.7 2.7M15.8 15.9L4.3 2.7"/></symbol>
+      <symbol id="ui-clip" viewBox="0 0 24 24"><path d="M2.7 7.9Q2.7 3.8 6.8 3.8H17.2Q21.3 3.8 21.3 7.9V16.1Q21.3 20.2 17.2 20.2H6.8Q2.7 20.2 2.7 16.1ZM10 8.3L15.8 12L10 15.7Z"/></symbol>
+      <symbol id="ui-fit" viewBox="0 0 24 24"><path d="M8.1 3.8H5.5Q2.5 3.8 2.5 6.8V9M15.9 3.8H18.5Q21.5 3.8 21.5 6.8V9M2.5 15V17.2Q2.5 20.2 5.5 20.2H8.1M21.5 15V17.2Q21.5 20.2 18.5 20.2H15.9M6.8 12H17.2M9.3 9.4L6.7 12L9.3 14.6M14.7 9.4L17.3 12L14.7 14.6"/></symbol>
+      <symbol id="ui-screenFilm" viewBox="0 0 24 24"><path d="M2.6 7.1Q2.6 3.5 6.2 3.5H17.8Q21.4 3.5 21.4 7.1V16.9Q21.4 20.5 17.8 20.5H6.2Q2.6 20.5 2.6 16.9ZM2.6 15.8H21.4M8.8 16.1V20.1M15.2 16.1V20.1M2.8 13.3L7.6 8.9Q8.5 8.1 9.5 9L13.2 12.6L15.7 10.4Q16.6 9.6 17.5 10.4L21.2 13.8M14.5 7.1H14.7"/></symbol>
+      <symbol id="ui-mouse" viewBox="0 0 24 24"><path d="M5.2 9.2a6.8 6.8 0 0 1 13.6 0V14.8a6.8 6.8 0 0 1-13.6 0ZM12 6.3V10.2"/></symbol>
+      <symbol id="ui-time" viewBox="0 0 24 24"><path d="M21.5 12A9.5 9.5 0 1 1 2.5 12A9.5 9.5 0 1 1 21.5 12ZM12 6.1V12L16.1 14.5"/></symbol>
+    </defs>
+  </svg>
+  <a href="#features" class="skip" data-zh="跳到功能演示">Skip to demos</a>
+  <header id="overview">
+    <nav class="topbar" aria-label="Main navigation" data-zh-aria-label="主导航">
+      <a href="#overview" class="lockup" aria-label="Recorduo home" data-zh-aria-label="Recorduo 首页">
+        <img src="images/recorduo.png" width="26" height="26" alt="">Recorduo
+      </a>
+      <div class="links" id="site-nav">
+        <a href="#canvas" data-zh="画布">Canvas</a>
+        <a href="#faq" data-zh="常见问题">FAQ</a>
+        <a class="source-link" href="https://github.com/HeMinghao508/Recorduo" target="_blank" rel="noopener noreferrer" aria-label="Recorduo on GitHub" data-zh-aria-label="在 GitHub 查看 Recorduo 源码">GitHub<svg aria-hidden="true"><use href="#external"/></svg></a>
+        <div class="disclosure">
+          <button class="explore" aria-expanded="false" aria-controls="jump-links" data-zh="探索功能">Features
+            <svg aria-hidden="true" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></svg>
+          </button>
+          <div class="chapters" hidden id="jump-links"></div>
+        </div>
+      </div>
+      <div class="language-picker" hidden>
+        <button id="language-toggle" aria-expanded="false" aria-controls="languages" aria-label="Language, English" data-zh-aria-label="语言，简体中文">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9.25"/><ellipse cx="12" cy="12" rx="4.1" ry="9.25"/><path d="M3 12h18"/></svg>
+          <span data-zh="简体中文">English</span>
+        </button>
+        <div id="languages" role="group" aria-label="Language" data-zh-aria-label="语言" hidden>
+          <button lang="en" aria-pressed="true">English<svg viewBox="0 0 20 20" aria-hidden="true"><path d="m4 10 4 4 8-9"/></svg></button>
+          <button lang="zh-CN" aria-pressed="false">简体中文<svg viewBox="0 0 20 20" aria-hidden="true"><path d="m4 10 4 4 8-9"/></svg></button>
+        </div>
+      </div>
+      <button class="nav-toggle" aria-label="Navigation menu" data-zh-aria-label="导航菜单" aria-controls="site-nav" aria-expanded="false"><span></span><span></span></button>
+    </nav>
+  </header>
+  <main>
+    <section class="hero" aria-labelledby="name">
+      <div class="wording">
+        <div class="mark">
+          <img class="brand-icon" width="256" height="256" alt="Recorduo double ring logo" data-zh-alt="Recorduo 双环标志" src="images/recorduo.png" fetchpriority="high">
+        </div>
+        <h1 id="name"><span data-zh="一款完全开源的">A fully open-source </span><span data-zh="录屏软件">screen recorder</span></h1>
+        <p data-zh="用 Recorduo 录制产品演示和操作教程。">Record your screen for demos and tutorials.<br><strong data-zh="短时间内做出精致的视频">Create polished videos in less time.</strong></p>
+        <div class="release">
+          <a class="download" href="https://github.com/HeMinghao508/Recorduo/releases/download/v0.1.0/Recorduo-0.1.0-windows-x64-FirstRun-Setup.exe" data-zh="下载 Windows 版" aria-describedby="release-info" title="Windows x64 installer · EXE · 19.1 MB" data-zh-title="Windows x64 安装版 · EXE · 19.1 MB"><svg aria-hidden="true"><use href="#windows"/></svg>Download for Windows</a>
+          <small>
+            <a href="https://github.com/HeMinghao508/Recorduo/releases/tag/v0.1.0" target="_blank" rel="noopener noreferrer" aria-label="v0.1.0 release notes" data-zh-aria-label="v0.1.0 发行说明">v0.1.0</a>
+            <span id="release-info">Windows 10/11 x64</span>
+            <a href="https://github.com/HeMinghao508/Recorduo/releases/download/v0.1.0/Recorduo-0.1.0-windows-x64-FirstRun-Portable.zip" data-zh="便携版 ZIP" title="Download portable ZIP · 24.1 MB" data-zh-title="下载便携版 ZIP · 24.1 MB">Portable ZIP</a>
+          </small>
+        </div>
+      </div>
+    </section>
+
+    <section id="features" class="features" aria-label="Product demos" data-zh-aria-label="功能演示">
+      <div class="editor" id="demo-camera">
+        <div class="editor-bar" aria-hidden="true">
+          <img src="images/recorduo.png" width="24" height="24" alt=""><b>Recorduo</b>
+          <span class="editor-commands">
+            <i></i><svg><use href="#ui-folder"/></svg><svg><use href="#ui-undo"/></svg><svg><use href="#ui-redo"/></svg>
+            <i></i><span data-zh="原始"><svg><use href="#ui-aspect"/></svg>Original <svg><use href="#ui-chevronDown"/></svg></span>
+            <span data-zh="裁剪画面"><svg><use href="#ui-crop"/></svg>Crop</span>
+          </span>
+          <span class="editor-file"><svg><use href="#ui-doc"/></svg>01<em>.recorduo</em></span>
+          <span class="editor-actions"><svg><use href="#ui-save"/></svg><svg><use href="#ui-saveAs"/></svg><i></i><span data-zh="预设"><svg><use href="#ui-presets"/></svg>Presets <svg><use href="#ui-chevronDown"/></svg></span></span>
+          <span class="editor-export" data-zh="导出"><svg><use href="#ui-export"/></svg>Export</span>
+        </div>
+        <div class="editor-space">
+          <div class="editor-rail rail-left" aria-hidden="true">
+            <svg viewBox="0 0 120 216">
+              <path stroke="#79abff" transform="translate(43.5 37.5) scale(1.375)" d="M7 4.2H17Q22 4.2 22 9.2V14.8Q22 19.8 17 19.8H7Q2 19.8 2 14.8V9.2Q2 4.2 7 4.2ZM6.4 11.1H8.6M12 11.1H17.6M6.4 14.8H13.1M16.4 14.8H17.6"/>
+              <circle fill="#79abff" stroke="none" cx="84" cy="54" r="3.15"/>
+              <path transform="translate(43.5 101.5) scale(1.375)" d="M8.2 6A3.8 3.8 0 0 1 15.8 6V10.6A3.8 3.8 0 0 1 8.2 10.6ZM4.7 10.9A7.3 7.3 0 0 0 19.3 10.9M12 18.2V21.8"/>
+              <path stroke="#39393b" d="M40.5 155H79.5"/>
+              <path transform="translate(44.25 176.25) scale(1.3125)" d="M15 7V6.4Q15 2.7 11.3 2.7H6.4Q2.7 2.7 2.7 6.4V11.3Q2.7 15 6.4 15H7M21.4 15.4A6 6 0 1 1 9.4 15.4A6 6 0 1 1 21.4 15.4Z"/>
+              <path stroke="#b2b2b8" stroke-width="2" d="M82.125 188.25 85.875 192 82.125 195.75"/>
+            </svg>
+          </div>
+          <div class="stage"></div>
+          <div class="editor-rail rail-right" aria-hidden="true"></div>
+          <aside class="lens-panel" aria-label="Auto zoom preview" data-zh-aria-label="自动运镜预览">
+            <div class="lens-heading"><b data-zh="自动运镜">Auto zoom</b><svg><use href="#ui-panel"/></svg></div>
+            <div class="lens-summary">
+              <div class="lens-name"><b>Shot 1</b><span data-zh="自动"><svg><use href="#ui-mouse"/></svg>Auto</span></div>
+              <p data-zh="输入时对准文字，光标移出安全区后跟随。">Focus on text as you type. Follow the cursor beyond the safe area.</p>
+              <div class="lens-measure" data-zh="缩放倍率">Zoom level<span>1.5×</span></div>
+              <div class="lens-meter" aria-hidden="true"></div>
+              <div class="lens-scales" aria-hidden="true">
+                <span>1.25×</span><span>1.5×</span><span>2×</span><span>2.5×</span>
+                <span>3×</span><span>4×</span><span>6×</span><span>10×</span>
+              </div>
+            </div>
+            <div class="lens-heading lens-index" data-zh="镜头列表">Shots</div>
+            <div class="lens-list" role="group" aria-label="Jump to a shot" data-zh-aria-label="跳转到镜头"></div>
+          </aside>
+        </div>
+        <div class="timeline" role="group" aria-label="Auto zoom timeline" data-zh-aria-label="自动运镜时间轴">
+          <div class="track-menu">
+            <b data-zh="时间轴">Timeline</b>
+            <span class="film-label" data-zh="缩略图"><svg aria-hidden="true"><use href="#photo"/></svg>Thumbnails</span>
+            <span class="track-tools" aria-hidden="true"><span data-zh="添加图层"><svg><use href="#ui-addLayer"/></svg>Add layer<svg><use href="#ui-chevronDown"/></svg></span><i></i><svg><use href="#ui-suggest"/></svg><svg><use href="#ui-split"/></svg></span>
+            <span class="track-clock"><time>00:00.00</time><i>/</i><time>00:15.02</time></span>
+            <span class="track-format" aria-hidden="true">1920 × 1440 <i>·</i> 60 fps</span>
+            <button class="track-fit" title="Watch the original video" data-zh-title="单独观看原片" aria-label="Watch the original video" data-zh-aria-label="单独观看原片" aria-haspopup="dialog"><svg><use href="#ui-fit"/></svg></button>
+          </div>
+          <div class="track-body">
+            <div class="ruler" aria-hidden="true"></div>
+            <div class="thumbnails" aria-hidden="true"><span data-zh="片段 1"><svg><use href="#ui-clip"/></svg>Clip 1 <em>15.02s　·　1×</em></span></div>
+            <ol class="zoom-regions" aria-label="Automatic zoom layers" data-zh-aria-label="自动缩放图层"></ol>
+            <div class="playhead" aria-hidden="true"></div>
+            <input class="scrub" type="range" aria-label="Seek on timeline" data-zh-aria-label="时间轴定位" min="0" max="15.016667" value="0" step="0.016666667">
+          </div>
+        </div>
+      </div>
+
+      <section class="powered" aria-labelledby="technology">
+        <h2 id="technology" lang="en">Powered by</h2>
+        <div class="logo-viewport" role="group" aria-label="Technology logos" data-zh-aria-label="技术标识">
+          <div class="logo-track">
+            <ul class="technology-list" aria-label="Technologies used in Recorduo" data-zh-aria-label="Recorduo 使用的技术">
+              <li class="tech-rust"><img src="images/rust-logo.png" width="36" height="36" alt="">Rust</li>
+              <li class="tech-win"><svg aria-hidden="true"><use href="#windows"/></svg>Windows Win32</li>
+              <li class="tech-skia"><img src="images/skia.png" width="67" height="37" alt="Skia"></li>
+              <li class="tech-direct">Direct3D 11</li>
+              <li class="tech-ff"><img src="images/ffmpeg.png" width="125" height="32" alt="FFmpeg"></li>
+              <li class="tech-whisper">Whisper</li>
+              <li class="tech-onnx"><img src="images/onnx.png" width="33" height="33" alt="">ONNX Runtime</li>
+              <li class="tech-direct">Direct2D</li>
+              <li class="tech-wgc">Windows Graphics Capture</li>
+              <li class="tech-direct">DirectWrite</li>
+              <li class="tech-wasapi">WASAPI</li>
+              <li class="tech-direct">DirectComposition</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+      <section class="cursor-demo" id="cursor" aria-labelledby="cursor-title">
+        <div class="chapter-head">
+          <h2 id="cursor-title" data-zh="自定义光标">Custom cursors</h2>
+        </div>
+        <div class="pointers">
+          <img tabindex="0" draggable="false" src="images/cursor-macos.png" alt="macOS" width="184" height="272">
+          <img tabindex="0" draggable="false" src="images/cursor-tahoe.png" alt="Tahoe" width="184" height="272">
+          <img tabindex="0" draggable="false" src="images/cursor-tahoe-inverted.png" alt="Inverted Tahoe" data-zh-alt="反色 Tahoe" width="184" height="272">
+          <img tabindex="0" draggable="false" class="cursor-dot" src="images/cursor-dot.png" alt="Dot" data-zh-alt="圆点" width="176" height="176">
+          <img tabindex="0" draggable="false" src="images/cursor-figma.png" alt="Figma" width="272" height="296">
+        </div>
+      </section>
+      <div class="films"></div>
+      <noscript>
+        <a href="media/01.mp4" data-zh="自动运镜">Auto zoom</a>
+        <a href="media/02.mp4?v=fa6e0ef0" data-zh="时间轴剪辑">Timeline editing</a>
+        <a href="media/03.mp4" data-zh="玻璃放大">Magnifier</a>
+      </noscript>
+    </section>
+    <section class="recording" id="recording" aria-labelledby="rec-title">
+      <div class="chapter-head">
+        <span class="eyebrow" data-zh="屏幕录制">Screen recording</span>
+        <h2 id="rec-title" data-zh="开录前，一切就位。">Choose what to capture.</h2>
+        <p><strong data-zh="全屏、窗口，或自选区域。">Record a screen, a window, or a custom area.</strong><span data-zh="麦克风、系统声音和摄像头都能单独开关。">Toggle your mic, system audio, and camera independently.</span></p>
+      </div>
+      <noscript><a href="media/04.mp4" data-zh="观看屏幕录制演示">Watch the screen recording demo</a></noscript>
+    </section>
+
+    <section id="webcam" class="story" aria-labelledby="webcam-title">
+      <div class="chapter-head">
+        <span class="eyebrow" data-zh="摄像头布局">Camera layouts</span>
+        <h2 id="webcam-title" data-zh="讲解时出镜，演示时让位。">Step in and out of frame.</h2>
+        <p><strong data-zh="全屏、画中画、仅屏幕，按片段切换。">Show your camera, your screen, or both.</strong><span data-zh="小窗的位置、大小和形状也能调整。">Move, resize, or reshape the inset for each clip.</span></p>
+      </div>
+      <noscript><a href="media/05.mp4" data-zh="观看摄像头布局演示">Watch the camera layout demo</a></noscript>
+    </section>
+
+    <section id="canvas" class="canvas" aria-labelledby="canvas-title">
+      <div class="chapter-head">
+        <span class="eyebrow" data-zh="画布与背景">Canvas &amp; background</span>
+        <h2 id="canvas-title" data-zh="给画面留一点呼吸。">Give your screen some space.</h2>
+        <p data-zh="换一张壁纸，调一调">Pick a wallpaper and adjust the <strong data-zh="留白和圆角">padding and corners</strong><span data-zh="，找到适合你的构图。"> to frame your recording.</span></p>
+      </div>
+      <div class="canvas-lab">
+        <div class="preview-column">
+          <div class="canvas-scene">
+            <div class="paper" aria-hidden="true"></div>
+            <canvas class="shadow-field" width="960" height="635" aria-hidden="true"></canvas>
+            <div class="composition">
+              <img src="images/library-en.png" data-zh-src="images/library.webp" loading="lazy" width="992" height="656" alt="Project library preview with adjustable background, padding, corners, and shadow" data-zh-alt="随背景、留白、圆角和光影变化的项目库预览">
+            </div>
+          </div>
+          <p class="wallpaper-credit"><span class="wallpaper-name">Daybreak</span><span data-zh="壁纸来源">Wallpaper by</span><a href="https://support.apple.com/guide/mac-help/mchlp3013/mac" data-zh-href="https://support.apple.com/zh-cn/guide/mac-help/mchlp3013/mac" target="_blank" rel="noopener noreferrer" aria-label="Apple macOS wallpaper guide (opens in a new tab)" data-zh-aria-label="Apple macOS 壁纸说明，在新窗口打开">Apple macOS<svg viewBox="0 0 16 16" aria-hidden="true"><path d="M4 12 12 4M4.5 4H12v7.5"/></svg></a></p>
+        </div>
+        <aside class="inspector" aria-label="Canvas &amp; background" data-zh-aria-label="画布与背景">
+          <div class="panel-top">
+            <h3 data-zh="画布与背景">Canvas &amp; background</h3>
+            <button id="fold-panel" aria-controls="panel-body" aria-expanded="true" aria-label="Collapse canvas settings">
+              <svg viewBox="0 0 24 24"><path d="M6.5 4H17.5c1.665 0 2.7 0 3.6 0.9 0.9 0.9 0.9 1.935 0.9 3.6V15.5c0 1.665 0 2.7 -0.9 3.6 -0.9 0.9 -1.935 0.9 -3.6 0.9H6.5c-1.665 0 -2.7 0 -3.6 -0.9 -0.9 -0.9 -0.9 -1.935 -0.9 -3.6V8.5c0 -1.665 0 -2.7 0.9 -3.6 0.9 -0.9 1.935 -0.9 3.6 -0.9Z"/><path d="M15 4v16M7 9l3 3-3 3"/></svg>
+            </button>
+          </div>
+          <div id="panel-body">
+            <div class="panel-section paper-controls">
+              <div class="field-title"><h4 data-zh="背景">Background</h4><button id="reset-canvas" data-zh="重置">Reset</button></div>
+              <div class="segment material" role="group" aria-label="Background type" data-zh-aria-label="背景类型">
+                <button data-paper="wallpaper" aria-pressed="true" data-zh="图片">Image</button>
+                <button data-paper="gradient" aria-pressed="false" data-zh="渐变">Gradient</button>
+                <button data-paper="solid" aria-pressed="false" data-zh="纯色">Solid</button>
+                <button data-paper="blur" aria-pressed="false" data-zh="虚化">Blur</button>
+              </div>
+              <div class="swatches" role="group" aria-label="Built-in wallpapers" data-zh-aria-label="内置壁纸">
+                <button class="add-paper" aria-label="Import image" data-zh-aria-label="导入图片" title="Choose an image from your device" data-zh-title="从本机选择图片">
+                  <svg viewBox="0 0 24 24"><path d="M12 4v16M4 12h16"/></svg>
+                </button>
+                <input type="file" hidden id="paper-file" accept="image/jpeg,image/png,image/webp,image/avif">
+              </div>
+              <div class="blends" role="group" aria-label="Gradient presets" data-zh-aria-label="渐变预设" hidden></div>
+              <div class="colors" hidden></div>
+              <p class="import-note" role="status"></p>
+            </div>
+            <div class="panel-section layout-controls">
+              <div class="field-title">
+                <h4 data-zh="构图">Layout</h4>
+                <span class="slider-hint" id="slider-hint" data-zh="拖动滑块，实时预览">
+                  <svg aria-hidden="true" viewBox="0 0 20 16"><path d="M2 8h16M6 4 2 8l4 4M14 4l4 4-4 4"/></svg>
+                  Drag a slider to preview
+                </span>
+              </div>
+              <div class="rows"></div>
+            </div>
+            <div class="panel-section shade-controls">
+              <div class="segment shade" role="group" aria-label="Shadow type" data-zh-aria-label="阴影类型">
+                <button data-shade="ordinary" aria-pressed="false" data-zh="普通阴影">Drop shadow</button>
+                <button data-shade="physical" aria-pressed="true" data-zh="物理阴影">Physical shadow</button>
+              </div>
+              <div class="light-settings">
+                <div class="angle">
+                  <span data-zh="光源角度">Light angle</span>
+                  <div class="dial" role="slider" aria-label="Light angle" data-zh-aria-label="光源角度" tabindex="0" aria-valuemin="0" aria-valuemax="360" aria-valuenow="317" aria-valuetext="317°" title="Drag the light source. Hold Shift to snap to 15° increments." data-zh-title="拖动光源，按住 Shift 每次 15°">
+                    <i></i><span>317°</span>
+                  </div>
+                </div>
+                <div class="rows"></div>
+              </div>
+            </div>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <section class="answers" id="faq" aria-labelledby="faq-title">
+      <h2 id="faq-title" data-zh="常见问题">Frequently asked questions</h2>
+      <div class="questions">
+        <details>
+          <summary data-zh="安装版和便携版怎么选？">Should I use the installer or the portable version?</summary>
+          <div>
+            <p data-zh="Recorduo v0.1.0 支持 Windows 10 和 11 的 x64 系统。安装版（19.1 MB）只为当前用户安装。便携版（24.1 MB）无需安装，把 ZIP 完整解压到可写目录，保留 portable.flag，再运行同目录的 Recorduo.exe。">Recorduo v0.1.0 runs on Windows 10 and 11 x64. The installer (19.1 MB) installs for your Windows account. For the portable version (24.1 MB), extract the entire ZIP to a writable folder. Keep portable.flag next to Recorduo.exe and run the app from there.</p>
+            <p><span data-zh="安装器和应用尚未签名。打开下载的文件前，请对照">The installer and app are unsigned. Before opening your download, compare its SHA-256 hash with the one in </span><a href="https://github.com/HeMinghao508/Recorduo/releases/download/v0.1.0/SHA256SUMS.txt">SHA256SUMS.txt</a><span data-zh=" 核对文件的 SHA-256 值。">.</span></p>
+          </div>
+        </details>
+        <details>
+          <summary data-zh="首次启动为什么需要联网？">Why does Recorduo need internet access on first launch?</summary>
+          <div><p data-zh="经你确认后，Recorduo 会下载约 197 MB 的必要组件，包括 FFmpeg、FFprobe 和 SkiaSharp。校验并缓存后即可离线使用。AI 模型会在需要时单独下载。">With your permission, Recorduo downloads about 197 MB of required components on first launch, including FFmpeg, FFprobe and SkiaSharp. Once verified and cached, they work offline. AI models download separately when you need them.</p></div>
+        </details>
+        <details>
+          <summary data-zh="观看录制演示会访问我的屏幕或麦克风吗？">Do the demos access my screen or microphone?</summary>
+          <div><p data-zh="不会。这里播放的是提前录好的视频，网页不会读取你的屏幕、麦克风或摄像头。">No. The videos are prerecorded. This page never accesses your screen, microphone, or camera.</p></div>
+        </details>
+        <details>
+          <summary data-zh="在桌面端可以录制哪些内容？">What can I record in the Windows app?</summary>
+          <div><p data-zh="可以录制整个屏幕、单个窗口或自选区域，还可以分别开启麦克风、系统声音和摄像头。">Capture your entire screen, one window, or an area you select. You can turn your microphone, system audio, and camera on or off independently.</p></div>
+        </details>
+        <details>
+          <summary data-zh="录完还能调整自动运镜吗？">Can I adjust automatic zooms after recording?</summary>
+          <div><p data-zh="可以。在时间轴上选中镜头，拖动两端改变时长，也可以修改放大倍率、进入和退出时长，或切换到手动模式重新取景。">Yes. Select a shot on the timeline and drag either end to change its duration. Adjust the zoom level and the time it takes to zoom in and out, or switch to manual mode to reframe the shot.</p></div>
+        </details>
+        <details>
+          <summary data-zh="剪辑完成后可以导出哪些格式？">Which formats can I export?</summary>
+          <div><p data-zh="可以导出 MP4 视频或 GIF 动图。带有讲解声音的教程适合用 MP4，简短的操作步骤可以导出为 GIF。">Export an MP4 video or an animated GIF. Use MP4 for a narrated tutorial and GIF for a short, silent walkthrough.</p></div>
+        </details>
+      </div>
+    </section>
+  </main>
+  <footer>
+    <div class="foot-main">
+      <a href="#overview" class="lockup"><img src="images/recorduo.png" alt="" width="32" height="32">Recorduo</a>
+      <nav aria-label="Footer navigation" data-zh-aria-label="页脚导航"><a href="#demo-camera" data-zh="自动运镜">Auto zoom</a><a href="#demo-timeline" data-zh="时间轴剪辑">Timeline editing</a><a href="#demo-loupe" data-zh="玻璃放大">Magnifier</a><a href="#demo-recording" data-zh="屏幕录制">Screen recording</a><a href="#demo-webcam" data-zh="摄像头布局">Camera layouts</a><a href="#canvas" data-zh="画布">Canvas</a></nav>
+    </div>
+    <div class="baseline"><a href="https://github.com/HeMinghao508/Recorduo/releases/tag/v0.1.0" target="_blank" rel="noopener noreferrer" data-zh="Recorduo v0.1.0 · 发行说明"><svg aria-hidden="true"><use href="#windows"/></svg>Recorduo v0.1.0 · Release notes</a>
+      <a href="#overview" data-zh="回到顶部">Back to top<svg aria-hidden="true"><use href="#arrow"/></svg></a>
+    </div>
+  </footer>
+
+  <dialog id="screening" aria-label="Recorduo demo" data-zh-aria-label="Recorduo 产品演示">
+    <div class="screen"></div>
+    <button class="exit" aria-label="Close demo" data-zh-aria-label="关闭演示" autofocus><svg><use href="#close"/></svg></button>
+  </dialog>
+</body>
+</html>
