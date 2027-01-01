@@ -1,39 +1,67 @@
-# Recorduo
+<p align="center">
+  <img src="docs/release/recorduo.png" width="96" height="96" alt="Recorduo">
+</p>
+<h1 align="center">Recorduo</h1>
+<p align="center"><strong>Native screen recording and video editing for Windows</strong></p>
+<p align="center">
+  English · <a href="README.zh-CN.md">简体中文</a>
+</p>
+<p align="center">
+  <a href="https://github.com/HeMinghao508/Recorduo/releases">Download for Windows x64</a> ·
+  <a href="#build-from-source">Build</a> ·
+  <a href="CONTRIBUTING.md">Contribute</a> ·
+  <a href="LICENSE">MIT</a>
+</p>
 
-适用于 Windows x64 的本地录屏和视频编辑器。录制屏幕、单个窗口或自定义区域，组合摄像头、麦克风和系统声音。录完可继续剪辑、自动运镜、处理光标、添加标注、生成字幕和导出视频。
+Record a walkthrough, then decide where viewers should look. Recorduo keeps cursor motion, zooms and annotations editable on the timeline. You can change the framing of a click or shorten a pause without recording the whole take again.
 
-界面使用 Rust、MacStyle UI Native、Skia、DirectWrite 和 DirectComposition。预览和导出共用场景描述，Direct3D 11 负责 GPU 合成。生产程序无需 .NET、WPF 或浏览器运行时。
+## From capture to export
 
-## 首次使用公开版
+| Step | What you can do |
+| --- | --- |
+| Record | Capture a display, a window or a region with optional webcam, microphone and system audio. |
+| Direct attention | Add automatic zooms, tune cursor and click effects, position the webcam overlay and annotate the frame. |
+| Edit speech | Generate captions locally, preview pauses before cutting them and lower music while a speaker is talking. |
+| Export | Preview the edit and export to MP4. Hardware encoding and RTX enhancement depend on your GPU and driver. |
 
-在图形桌面上启动，首次准备需联网。点击「下载」后从 Gyan 和 NuGet 获取已固定版本的 FFmpeg、FFprobe 与 SkiaSharp，合计最多约 197 MB。用户也可以取消。工具通过校验后会保留在本机，以后不必重复下载。内置语音和超分模型按需获取。
+## Install on Windows
 
-语音库需要 Windows 的 Microsoft Visual C++ x64 运行库。若缺失或版本过旧，可从[微软官网](https://learn.microsoft.com/en-us/cpp/windows/latest-supported-vc-redist?view=msvc-170)安装或修复后重新启动。录制、剪辑和导出不要求先安装语音模型。
+Use Windows 10 or 11 x64 with a graphical desktop. Windows N editions need the Media Feature Pack.
 
-## 从源码开始
-
-要求 Windows 10/11 x64、PowerShell 7.2+、Rust Windows GNU 工具链和带 windres 的 LLVM-MinGW。使用源码包根目录，不需要旧版工程。详见[构建与验包](docs/release/BUILD.md)。
+1. Open [Releases](https://github.com/HeMinghao508/Recorduo/releases) and choose one **FirstRun** package for **v0.1.0**. The installer and application are **unsigned**. Compare the file's SHA-256 with the matching entry in `SHA256SUMS.txt` before opening it.
+2. Run the file ending in **Setup.exe** to install for the current user, or extract the file ending in **Portable.zip** to a writable folder and run `Recorduo.exe`. Keep `portable.flag` beside it. Back up `UserData` before upgrading a portable copy.
+3. On first launch, confirm a download of **about 197 MB** for FFmpeg and FFprobe from Gyan and the native SkiaSharp library from NuGet. You can cancel and try again later. Recorduo verifies the downloads and caches them for offline use.
 
 ```powershell
-# 仅首次获取锁文件中的 Rust 依赖，随后使用 --frozen 编译
+Get-FileHash .\Recorduo-0.1.0-windows-x64-FirstRun-Setup.exe -Algorithm SHA256
+```
+
+Speech and upscaling models download on demand. If speech features report a missing runtime, install or repair the [Microsoft Visual C++ x64 Redistributable](https://learn.microsoft.com/en-us/cpp/windows/latest-supported-vc-redist?view=msvc-170). See [speech processing](SPEECH.md), [GPU support](NVIDIA.md) and [data and network use](docs/release/PRIVACY.md).
+
+## How it works
+
+The Rust desktop app draws its interface with MacStyle UI Native, Skia and DirectWrite. DirectComposition presents the result. Preview and export read the same scene description at a given point on the timeline, and Direct3D 11 composites the layers.
+
+[Architecture](docs/release/ARCHITECTURE.md) · [Scene code](native/crates/scene) · [GPU compositor](native/crates/gpu) · [First-run components](packaging/runtime.json)
+
+## Build from source
+
+Use PowerShell 7.2+, the [Rust GNU host toolchain](https://rustup.rs/) for Windows x64 and [LLVM-MinGW UCRT x86_64](https://github.com/mstorsjo/llvm-mingw/releases/tag/20261215). Put LLVM-MinGW's `bin` directory on `PATH` or set `RECORDUO_LLVM_BIN` to that directory. Run these commands at the repository root after reviewing the [third-party terms](THIRD_PARTY.md).
+
+```powershell
+rustup toolchain install 1.101.0-x86_64-pc-windows-gnu --profile minimal
+rustup override set 1.101.0-x86_64-pc-windows-gnu
 pwsh -NoProfile -File .\packaging\build.ps1 -Fetch
-# 阅读第三方许可后，获取固定版本运行组件并组装到新目录
 pwsh -NoProfile -File .\packaging\stage.ps1 -FetchRuntime -Destination .\dist\dev
 .\dist\dev\Recorduo.exe --portable
 ```
 
-开发机已有离线依赖时，按构建说明准备本地缓存，可省略 `-Fetch` 和 `-FetchRuntime`。机器必须有可用的图形桌面。Windows N 版需要安装 Media Feature Pack。硬件编码、RTX 增强及采集能力视驱动与设备而定，4K60 是高性能设备优化目标。
+The build fetches locked dependencies and compiles with `--frozen`. Staging downloads the speech libraries and requires a **new** destination directory. The first launch still needs the component download above.
 
-## 使用与数据
+[Build and packaging guide](docs/release/BUILD.md) · [Windows CI](https://github.com/HeMinghao508/Recorduo/actions/workflows/windows.yml) · [Report a problem](https://github.com/HeMinghao508/Recorduo/issues/new/choose)
 
-- 安装版从开始菜单运行。便携版完整解压到可写目录，保留 `portable.flag`。便携版的 `UserData` 存放配置、工程和模型，升级时不要覆盖。
-- 公开版仅内置原创壁纸「夜幕」。旧工程中其他内置壁纸在本版回退到夜幕，读取时不改写存档。可从画布面板点击 [512 Pixels ↗](https://512pixels.net/projects/default-mac-wallpapers-in-5k/) 浏览独立站点的 macOS 壁纸合集，再用「＋」导入有权使用的图片。
-- [语音识别和口播](SPEECH.md)在本机推理。Whisper 和 Silero VAD 按需获取，预先下载模型并非启动要求。[超分与 NVIDIA](NVIDIA.md)列明驱动路径和通用模型来源。联网下载和 ONNX Runtime 诊断行为见[隐私说明](docs/release/PRIVACY.md)。
+## License and distribution
 
-![程序化壁纸预览](assets/wallpapers/Midnight.jpg)
+Recorduo's own code is available under the [MIT License](LICENSE). The double-ring logo may accompany this project. The rights holder reserves the Recorduo name and trademark rights. Third-party components and imported media have separate terms. The only bundled wallpaper is the original [Midnight](assets/wallpapers/Midnight.jpg). The 512 Pixels link opens an independent site.
 
-## 开发与分发
-
-[模块结构](docs/release/ARCHITECTURE.md) · [构建、打包与检查](docs/release/BUILD.md) · [依赖和素材声明](THIRD_PARTY.md) · [发布检查](docs/release/REVIEW.md)
-
-当前自有代码按 [MIT](LICENSE) 授权。应用图标允许随项目分发，名称和商标权保留。第三方组件与素材分别适用各自许可。本地构建产物未经签名，分发前须完成发布检查。
+Keep the [notices](NON-RUST-NOTICES.md), [licenses](licenses/) and [required sources](sources/) together. Before commercial distribution, review the open questions about Adobe DNG section 5, NVIDIA's private RTX extension and codec patents in the [release review](docs/release/REVIEW.md).

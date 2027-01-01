@@ -1,0 +1,8 @@
+# Preserve the reviewed snapshot, including mixed line endings in hashed notices.
+* -text
+*.ico binary
+*.jpg binary
+*.png binary
+*.pcm binary
+*.deflate binary
+*.zip binary
