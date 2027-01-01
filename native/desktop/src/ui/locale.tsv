@@ -1,0 +1,816 @@
+ · 右键切换轨道视图| · Right-click for track view	 · 按右鍵切換軌道檢視	 · 右クリックでトラック表示	 · 오른쪽 클릭으로 트랙 보기	 · Clic derecho para ver las pistas	 · Clic droit pour la vue des pistes
+Ctrl + Enter 确定，Esc 取消。|Ctrl + Enter to apply. Esc to cancel.	Ctrl + Enter 確定，Esc 取消。	Ctrl + Enter で確定、Esc でキャンセル。	Ctrl + Enter로 적용, Esc로 취소합니다.	Ctrl + Enter para aplicar. Esc para cancelar.	Ctrl + Entrée pour valider. Échap pour annuler.
+Ctrl + 滚轮缩放时间轴，Shift + 滚轮平移。|Ctrl + wheel zooms and Shift + wheel pans.	Ctrl + 滾輪縮放時間軸，Shift + 滾輪平移。	Ctrl + ホイールで拡大縮小、Shift + ホイールで横移動。	Ctrl + 휠로 확대·축소, Shift + 휠로 좌우 이동합니다.	Ctrl + rueda para ampliar. Mayús + rueda para desplazar.	Ctrl + molette pour zoomer. Maj + molette pour défiler.
+{chord} 已用于「{name}」，请先清除或改用其他按键。|{chord} is assigned to {name}. Clear it or choose another key.	{chord} 已指派給「{name}」，請清除或改用其他按鍵。	{chord} は「{name}」に割り当て済みです。解除するか別のキーを選んでください。	{chord}은(는) {name}에 할당되어 있습니다. 해제하거나 다른 키를 선택하세요.	{chord} ya se usa para «{name}». Bórralo o elige otra tecla.	{chord} est déjà associé à « {name} ». Effacez-le ou choisissez une autre touche.
+‹ 光标设置|‹ Cursor	‹ 游標設定	‹ カーソル設定	‹ 커서 설정	‹ Cursor	‹ Curseur
+一键裁剪|Trim pauses	一鍵剪除停頓	無音をカット	무음 자르기	Recortar pausas	Couper les pauses
+上一个剪辑点|Previous cut	上一個剪接點	前の編集点	이전 편집점	Corte anterior	Coupe précédente
+上一帧|Previous frame	上一影格	前のフレーム	이전 프레임	Fotograma anterior	Image précédente
+上一帧|Step back	上一影格	1フレーム戻る	한 프레임 뒤로	Retroceder un fotograma	Reculer d’une image
+上一组|Previous section	上一組	前のセクション	이전 구간	Sección anterior	Section précédente
+上一页|Previous page	上一頁	前のページ	이전 페이지	Página anterior	Page précédente
+下一个剪辑点|Next cut	下一個剪接點	次の編集点	다음 편집점	Corte siguiente	Coupe suivante
+下一帧|Next frame	下一影格	次のフレーム	다음 프레임	Fotograma siguiente	Image suivante
+下一帧|Step forward	下一影格	1フレーム進む	한 프레임 앞으로	Avanzar un fotograma	Avancer d’une image
+下一组|Next section	下一組	次のセクション	다음 구간	Sección siguiente	Section suivante
+下一页|Next page	下一頁	次のページ	다음 페이지	Página siguiente	Page suivante
+下载 Silero VAD|Downloading Silero VAD	下載 Silero VAD	Silero VAD をダウンロード中	Silero VAD 다운로드 중	Descargando Silero VAD	Téléchargement de Silero VAD
+下载 Silero VAD（{size}）？|Download Silero VAD ({size})?	下載 Silero VAD（{size}）？	Silero VAD（{size}）をダウンロードしますか？	Silero VAD({size})를 다운로드할까요?	¿Descargar Silero VAD ({size})?	Télécharger Silero VAD ({size}) ?
+下载|Download	下載	ダウンロード	다운로드	Descargar	Télécharger
+下载模型|Downloading model	下載模型	モデルをダウンロード中	모델 다운로드 중	Descargando modelo	Téléchargement du modèle
+不保存|Discard	不儲存	保存しない	저장 안 함	No guardar	Ne pas enregistrer
+不可用|Unavailable	無法使用	利用不可	사용 불가	No disponible	Indisponible
+主样式使用录制原图|Use recorded primary icons	主要樣式使用錄製原圖	メインに録画時のカーソルを使用	기본 스타일에 녹화된 커서 사용	Usar iconos originales para el estilo principal	Icônes d’origine pour le style principal
+主页|Home	首頁	ホーム	홈	Inicio	Accueil
+主题|Theme	主題	テーマ	테마	Tema	Thème
+之前的设备不可用，请重新选择。|Device unavailable. Choose another device.	原裝置無法使用，請重新選擇。	前のデバイスが使えません。選び直してください。	이전 장치를 사용할 수 없습니다. 다른 장치를 선택하세요.	Dispositivo no disponible. Elige otro.	Périphérique indisponible. Choisissez-en un autre.
+也可以拖入视频或工程文件|Or drop a video or project here	也可以拖入影片或專案檔	動画やプロジェクトをここにドロップ	동영상이나 프로젝트를 여기에 끌어다 놓으세요	O arrastra aquí un vídeo o proyecto	Ou déposez ici une vidéo ou un projet
+人声停顿后配乐平滑恢复。|Music fades back in after speech.	人聲暫停後，配樂音量漸恢復。	声が途切れると音楽の音量が徐々に戻ります。	말이 멈추면 음악 소리가 서서히 커집니다.	La música vuelve gradualmente al cesar la voz.	La musique remonte en douceur après la voix.
+人声分析在本机完成。|Speech is analyzed locally.	在本機分析人聲。	音声はこの端末で解析します。	이 기기에서 음성을 분석합니다.	La voz se analiza en este equipo.	La voix est analysée en local.
+人声已静音，避让已暂停。|Muted narration pauses ducking.	人聲已靜音，暫停降低配樂音量。	声がミュートのためダッキングを一時停止中です。	음성이 음소거되어 더킹이 일시 중지되었습니다.	La atenuación se pausa al silenciar la voz.	Voix coupée, atténuation suspendue.
+人声来源为视频原声。|Narration uses source audio.	人聲來自影片原音。	動画の元音声をナレーションに使います。	동영상 원음을 내레이션으로 사용합니다.	La voz procede del audio original.	La voix provient du son d’origine.
+人声来源为麦克风。|Narration source is the microphone.	人聲來自麥克風。	マイク音声をナレーションに使います。	마이크를 내레이션에 사용합니다.	La voz procede del micrófono.	La voix provient du micro.
+仅从最近工程列表移除？|Remove from recent projects?	只從最近使用的專案移除？	最近のプロジェクト一覧からのみ削除しますか？	최근 프로젝트 목록에서만 제거할까요?	¿Quitar solo de proyectos recientes?	Retirer des projets récents uniquement ?
+仅使用画面，随录屏剪辑，时长不足时循环。|Video only. Follows screen edits and loops if shorter.	僅用畫面，隨螢幕錄影剪輯，長度不足時循環播放。	映像のみ。画面録画の編集に連動し、短い場合はループします。	영상만 사용합니다. 화면 녹화 편집을 따르며 짧으면 반복됩니다.	Solo imagen. Sigue los cortes de la captura y se repite si es más corta.	Image seule. Suit le montage de la capture et se répète si nécessaire.
+仅保留了演示按键|Presentation keys only	僅保留簡報用按鍵	プレゼン用のキーのみ保存	발표용 키만 저장됨	Solo teclas de presentación	Touches de présentation uniquement
+仅支持本地素材|Only local media files are supported.	僅支援本機媒體檔案。	ローカルのメディアのみ対応しています。	로컬 미디어만 지원합니다.	Solo se admiten archivos locales.	Seuls les fichiers locaux sont pris en charge.
+仅记录输入时间，未记录键名|Timing only. No key names.	僅記錄輸入時間，未記錄鍵名	入力時刻のみ記録。キー名の記録なし	입력 시점만 기록됨. 키 이름은 기록 안 됨	Solo se guardan los tiempos, sin las teclas.	Seuls les instants de frappe sont conservés.
+今天|Today	今天	今日	오늘	Hoy	Aujourd’hui
+从 Hugging Face 下载，本机识别。|Hugging Face model. Local processing.	從 Hugging Face 下載，在本機辨識。	Hugging Face から取得し、この端末で認識します。	Hugging Face에서 받아 이 기기에서 인식합니다.	Modelo de Hugging Face. Análisis local.	Modèle Hugging Face. Analyse locale.
+从列表移除|Remove from list	從清單移除	一覧から削除	목록에서 제거	Quitar de la lista	Retirer de la liste
+优先硬件编码|Prefer hardware encoding	優先使用硬體編碼	ハードウェアエンコード優先	하드웨어 인코딩 우선	Preferir codificación por hardware	Privilégier l’encodage matériel
+位置|Position	位置	位置	위치	Posición	Position
+使用此光标|Apply cursor	使用此游標	このカーソルを使う	이 커서 사용	Usar este cursor	Utiliser ce curseur
+保存|Save	儲存	保存	저장	Guardar	Enregistrer
+保存工程更改？|Save changes?	要儲存專案變更嗎？	変更を保存しますか？	변경 사항을 저장할까요?	¿Guardar los cambios del proyecto?	Enregistrer les modifications ?
+保存并显示所有按键|Save and show all keys	儲存並顯示所有按鍵	全キーを保存して表示	모든 키 저장 및 표시	Guardar y mostrar todas las teclas	Enregistrer et afficher toutes les touches
+保存当前样式|Save current style	儲存目前樣式	現在のスタイルを保存	현재 스타일 저장	Guardar estilo actual	Enregistrer le style actuel
+保护|Protected	已保護	保護中	보호됨	Protegido	Protégé
+保持构图稳定，平缓推近和拉远。|Hold the frame steady between gentle zooms.	保持構圖穩定，平緩推近和拉遠。	構図を安定させ、ゆるやかにズームします。	구도를 안정적으로 유지하며 부드럽게 확대·축소합니다.	Mantén el encuadre estable entre zooms suaves.	Cadrage stable entre les zooms progressifs.
+保留|Keep	保留	残す	유지	Conservar	Conserver
+保留主样式和库中的替换图，其他工具使用录制原图。|Keep primary and library matches. Use captured images for other tools.	保留主要樣式及游標庫的替代圖示，其他工具使用錄製原圖。	メインとライブラリの差し替えを維持し、ほかは録画時の画像を使います。	기본 및 라이브러리 대체 이미지는 유지하고 나머지는 녹화된 이미지를 사용합니다.	Conservar el estilo principal y los de la biblioteca. Usar los originales para las demás herramientas.	Garder le style principal et ceux de la bibliothèque. Utiliser les images d’origine pour les autres outils.
+保留停顿|Keep pause	保留停頓	無音を残す	무음 유지	Conservar pausa	Garder la pause
+保留背景|Keep background	保留背景	背景を残す	배경 유지	Conservar fondo	Conserver le fond
+保留间隔|Keep	保留間隔	残す間隔	유지 간격	Conservar	Conserver
+保留间隔|Keep gap	保留間隔	残す間隔	유지 간격	Conservar intervalo	Garder l’intervalle
+修改时间|Modified	修改時間	更新日時	수정일	Modificado	Modifié le
+倒计时|Countdown	倒數計時	カウントダウン	카운트다운	Cuenta atrás	Compte à rebours
+停止|Stop	停止	停止	중지	Detener	Arrêter
+停留时镜片直径会轻微起伏，放大倍率保持稳定。|While resting, the diameter varies gently at a fixed magnification.	停留時鏡片直徑會略微變化，放大倍率不變。	静止中は倍率を保ち、レンズの直径がわずかに変化します。	멈춰 있을 때 배율은 그대로 두고 렌즈 지름만 살짝 바뀝니다.	En reposo, el diámetro varía suavemente y el aumento se mantiene.	Au repos, le diamètre varie légèrement sans changer le grossissement.
+停留时间|Hold	停留時間	保持時間	유지 시간	Permanencia	Maintien
+停顿设置|Pause settings	停頓設定	無音区間の設定	무음 구간 설정	Ajustes de pausas	Réglage des pauses
+光晕|Halo	光暈	光彩	후광	Halo	Halo
+光学|Optical	光學	光学	광학	Óptico	Optique
+光学强度|Optical intensity	光學強度	光の強さ	빛의 강도	Intensidad óptica	Intensité optique
+光学范围|Optical range	光學範圍	光の範囲	빛의 범위	Alcance óptico	Portée optique
+光标|Cursor	游標	カーソル	커서	Cursor	Curseur
+光标大小|Cursor size	游標大小	カーソルサイズ	커서 크기	Tamaño del cursor	Taille du curseur
+光标始终隐藏|Cursor hidden throughout	一律隱藏游標	カーソルを常に非表示	커서 항상 숨김	Cursor siempre oculto	Curseur toujours masqué
+光标库 ›|Library ›	游標庫 ›	ライブラリ ›	라이브러리 ›	Biblioteca ›	Bibliothèque ›
+光标库|Cursor library	游標庫	カーソルライブラリ	커서 라이브러리	Biblioteca de cursores	Bibliothèque de curseurs
+光标运动模糊|Cursor motion blur	游標動態模糊	カーソルのモーションブラー	커서 모션 블러	Desenfoque de movimiento del cursor	Flou de mouvement du curseur
+光源角度|Light angle	光源角度	光源の角度	광원 각도	Ángulo de luz	Angle de la lumière
+入场与退场动画|Animate	入場與退場動畫	表示・非表示のアニメーション	등장·퇴장 애니메이션	Animar entrada y salida	Animer l’entrée et la sortie
+全分辨率|Full	完整解析度	フル	전체	Completa	Pleine
+全局字幕样式|Caption style	全片字幕樣式	字幕スタイル	자막 스타일	Estilo de subtítulos	Style des sous-titres
+全局运动预设|Motion preset	全域動態預設	モーションプリセット	모션 프리셋	Preajuste de movimiento	Préréglage du mouvement
+全片音量|Volume for all clips	全片音量	全クリップの音量	전체 클립 볼륨	Volumen de todos los clips	Volume de tous les plans
+全片音频|All audio	全片音訊	全オーディオ	전체 오디오	Todo el audio	Tout l’audio
+全选同轨|Select all in track	全選同一軌道	トラック内を全選択	트랙 전체 선택	Seleccionar toda la pista	Tout sélectionner sur la piste
+全部停顿均有操作，默认保留|All pauses protected	所有停頓都包含操作，預設全部保留	すべての無音区間に操作があるため保持します	모든 무음 구간에 조작이 있어 유지됩니다	Todas las pausas tienen actividad y se conservan	Activité détectée dans chaque pause, toutes sont conservées
+全部恢复默认|Reset all	全部還原為預設值	すべて初期設定に戻す	모두 기본값으로 복원	Restaurar valores	Valeurs par défaut
+全部按键|All keys	全部按鍵	すべてのキー	모든 키	Todas las teclas	Toutes les touches
+全部重置|Reset all	全部重設	全リセット	모두 초기화	Restablecer todo	Tout réinitialiser
+全部项目|All projects	全部專案	全プロジェクト	전체 프로젝트	Proyectos	Tous les projets
+关于与反馈|About and feedback	關於與意見回饋	情報とフィードバック	정보 및 피드백	Acerca de y comentarios	À propos et avis
+关于作者 · He Mio|About the author · He Mio	關於作者 · He Mio	作者について · He Mio	제작자 소개 · He Mio	Sobre el autor · He Mio	À propos de l’auteur · He Mio
+关闭|Close	關閉	閉じる	닫기	Cerrar	Fermer
+关闭|Off	關閉	オフ	끔	Desactivado	Désactivé
+关闭|Turn off	關閉	オフにする	끄기	Desactivar	Désactiver
+关闭反馈|Close feedback	關閉意見回饋	フィードバックを閉じる	피드백 닫기	Cerrar comentarios	Fermer les avis
+关闭面板|Close panel	關閉面板	パネルを閉じる	패널 닫기	Cerrar panel	Fermer le panneau
+其余字幕请在时间轴选择|Select others on timeline	請在時間軸選取其他字幕	ほかの字幕はタイムラインで選択	다른 자막은 타임라인에서 선택	Elige los demás en la línea de tiempo	Sélectionnez les autres dans la timeline
+内置|Built-in	內建	内蔵	기본 제공	Integrado	Intégré
+再次开启将复用人声分析结果。|Uses the saved speech analysis.	再次開啟時會沿用人聲分析結果。	再度オンにすると解析結果を再利用します。	다시 켜면 기존 음성 분석 결과를 사용합니다.	Al reactivar se reutilizará el análisis de voz.	L’analyse vocale sera réutilisée à la réactivation.
+准备 Silero VAD|Preparing Silero VAD	準備 Silero VAD	Silero VAD を準備中	Silero VAD 준비 중	Preparando Silero VAD	Préparation de Silero VAD
+准备混音|Mixing audio	準備混音	音声をミックス中	오디오 믹싱 중	Mezclando audio	Mixage audio
+分割|Split	分割	分割	분할	Dividir	Scinder
+分析人声|Analyzing narration	分析人聲	ナレーションを解析中	내레이션 분석 중	Analizando la voz	Analyse de la voix
+分析停顿|Finding pauses	分析停頓	無音区間を検出中	무음 구간 찾는 중	Buscando pausas	Recherche des pauses
+分辨率|Resolution	解析度	解像度	해상도	Resolución	Résolution
+切换属性面板|Toggle inspector	切換屬性面板	インスペクタを表示／非表示	속성 패널 표시 전환	Mostrar u ocultar inspector	Afficher ou masquer l’inspecteur
+切换最大化|Maximize / Restore	切換最大化狀態	最大化／元に戻す	최대화/이전 크기로	Maximizar / Restaurar	Agrandir / Restaurer
+列表视图|List view	清單檢視	リスト表示	목록 보기	Vista de lista	Vue en liste
+刚度|Stiffness	剛性	剛性	강성	Rigidez	Raideur
+创建副本|Duplicate	建立副本	複製	복제	Duplicar	Dupliquer
+删除 / 波纹删除|Delete / ripple delete	刪除 / 漣漪刪除	削除／リップル削除	삭제/잔물결 삭제	Eliminar / Eliminar y cerrar hueco	Supprimer / Supprimer et raccorder
+删除 / 波纹删除区间|Delete / ripple delete range	刪除區段 / 漣漪刪除	範囲を削除／リップル削除	구간 삭제/잔물결 삭제	Eliminar / Eliminar intervalo y cerrar hueco	Supprimer / Supprimer la plage et raccorder
+删除|Delete	刪除	削除	삭제	Eliminar	Supprimer
+删除区间并衔接|Ripple delete	刪除區段並自動銜接	リップル削除	잔물결 삭제	Eliminar y cerrar hueco	Supprimer et raccorder
+删除本次录制？|Delete this take?	要刪除這次的錄影嗎？	今回の録画を削除しますか？	이번 녹화를 삭제할까요?	¿Eliminar esta toma?	Supprimer cette prise ?
+删除本段|Delete take	刪除本段	テイクを削除	테이크 삭제	Eliminar toma	Supprimer la prise
+删除本段录制|Delete this take	刪除這段錄影	この録画を削除	이 녹화 삭제	Eliminar esta toma	Supprimer cette prise
+删除片段|Delete clip	刪除片段	クリップを削除	클립 삭제	Eliminar clip	Supprimer le plan
+剪后|After	剪輯後	編集後	편집 후	Después	Après
+区域|Region	區域	領域	영역	Región	Zone
+自定义区域|Custom area	自訂區域	範囲を指定	사용자 지정 영역	Área personalizada	Zone personnalisée
+拖动框选，Esc 取消|Drag to select · Esc to cancel	拖曳框選，Esc 取消	ドラッグで選択 · Esc で取消	드래그로 선택 · Esc로 취소	Arrastra para seleccionar · Esc para cancelar	Glisser pour sélectionner · Échap pour annuler
+拖动调整 · Enter 确定|Drag to adjust · Enter to confirm	拖曳調整 · Enter 確定	ドラッグで調整 · Enter で確定	드래그로 조정 · Enter로 확인	Arrastra para ajustar · Intro para confirmar	Glisser pour ajuster · Entrée pour valider
+请调整选区大小|Resize the selection	請調整選取範圍大小	選択範囲のサイズを調整してください	선택 영역 크기를 조정하세요	Ajusta el tamaño de la selección	Redimensionnez la sélection
+区域模糊|Blur region	局部模糊	範囲ぼかし	영역 흐리기	Desenfocar zona	Flouter la zone
+十六进制颜色|Hex color	十六進位色碼	16進カラー	16진수 색상	Color hexadecimal	Couleur hexadécimale
+十字|Crosshair	十字	十字	십자선	Cruceta	Réticule
+双击添加镜头|Double-click to add zoom	按兩下新增鏡頭	ダブルクリックでズームを追加	두 번 클릭하여 줌 추가	Haz doble clic para añadir un zoom	Double-cliquez pour ajouter un zoom
+单击放置，拖动绘制，按 Esc 取消。|Click or drag to draw. Esc cancels.	按一下放置，拖曳繪製，按 Esc 取消。	クリックで配置、ドラッグで描画。Esc でキャンセル。	클릭하여 배치하거나 드래그하여 그리세요. Esc로 취소합니다.	Haz clic o arrastra para dibujar. Esc para cancelar.	Cliquez ou faites glisser pour dessiner. Échap pour annuler.
+单独调过时长的镜头保持原来的秒数。|Manually timed zooms keep their durations.	已個別調整長度的鏡頭會保留原有秒數。	個別に調整したズームの長さは変わりません。	직접 조정한 줌 길이는 유지됩니다.	Los zooms ajustados a mano conservan su duración.	Les zooms réglés manuellement gardent leur durée.
+压低幅度|Reduction	壓低幅度	減衰量	감소량	Reducción	Atténuation
+原始|Original	原始	元のまま	원본	Original	Original
+原始|Source	原始	ソース	원본	Original	Source
+原始比例|Original	原始比例	元の比率	원본 비율	Proporción original	Proportions d’origine
+原始画幅|Original	原始畫面比例	元の画角	원본 화면비	Formato original	Format d’origine
+原始素材不会被修改。|The original media will be preserved.	原始素材不會被修改。	元の素材は変更されません。	원본 미디어는 변경되지 않습니다.	Los archivos originales se conservarán intactos.	Les médias d’origine seront préservés.
+原片|Before	原片	編集前	편집 전	Antes	Avant
+双击应用 · 右键管理|Double-click to apply · Right-click to edit	按兩下套用 · 按右鍵管理	ダブルクリックで適用 · 右クリックで管理	더블 클릭하여 적용 · 오른쪽 클릭으로 관리	Doble clic para aplicar · Clic derecho para editar	Double-clic pour appliquer · Clic droit pour modifier
+双击恢复自动配色|Double-click for automatic contrast	按兩下還原自動配色	ダブルクリックで自動配色に戻す	더블 클릭하여 자동 배색 복원	Doble clic para recuperar el contraste automático	Double-clic pour rétablir le contraste automatique
+双击还原此项|Double click to reset	按兩下還原此項	ダブルクリックでリセット	더블 클릭하여 초기화	Doble clic para restablecer	Double-clic pour réinitialiser
+反向|Reversed	反向	逆向き	반대 방향	Invertido	Inversé
+反色 Tahoe|Inverted Tahoe	反相 Tahoe	反転 Tahoe	반전 Tahoe	Tahoe invertido	Tahoe inversé
+反色|Inverse	反相	反転	반전	Invertir colores	Inverser les couleurs
+反转顺序|Reverse order	反轉順序	順序を反転	순서 뒤집기	Invertir orden	Inverser l’ordre
+反馈|Feedback	回饋	フィードバック	피드백	Comentarios	Avis
+反馈与关于|Feedback & about	回饋與關於	ご意見・情報	피드백 및 정보	Ayuda e info	Avis et à propos
+发光|Glow	發光	グロー	광채	Resplandor	Lueur
+取消|Cancel	取消	キャンセル	취소	Cancelar	Annuler
+录制时启用|Enabled when recording	錄製時啟用	録画時に有効	녹화 시 활성화	Activado al grabar	Activé lors de l’enregistrement
+上次的录制来源不可用，请重新选择|Previous source unavailable. Select another source.	上次的錄製來源無法使用，請重新選擇	前回の録画対象を利用できません。選び直してください。	이전 녹화 대상을 사용할 수 없습니다. 다시 선택하세요.	La fuente anterior no está disponible. Selecciona otra.	La source précédente est indisponible. Sélectionnez-en une autre.
+设备未就绪，请检查后重试|Device not ready. Check the connection and try again.	裝置尚未就緒，請檢查後重試	デバイスを確認して再試行してください。	장치를 확인한 후 다시 시도하세요.	Comprueba el dispositivo y vuelve a intentarlo.	Vérifiez l’appareil et réessayez.
+正在连接上次使用的设备|Connecting previous devices	正在連線上次使用的裝置	前回のデバイスに接続中	이전 장치 연결 중	Conectando dispositivos anteriores	Connexion aux appareils précédents
+取消任务|Cancel task	取消工作	処理をキャンセル	작업 취소	Cancelar tarea	Annuler la tâche
+取消录制|Cancel recording	取消錄製	録画をキャンセル	녹화 취소	Cancelar grabación	Annuler la capture
+取消置顶|Unpin	取消釘選	ピン留め解除	고정 해제	Desfijar	Désépingler
+变焦|Zoom	變焦	ズーム	줌	Zoom	Zoom
+变焦曲线|Zoom curve	變焦曲線	ズーム曲線	줌 곡선	Curva de zoom	Courbe de zoom
+变焦进度|Zoom progress	變焦進度	ズーム進行度	줌 진행률	Progreso del zoom	Progression du zoom
+口播|Speech	口白	音声	음성	Voz	Voix
+口播剪辑|Edit speech	口白剪輯	音声を編集	음성 편집	Editar voz	Monter la voix
+另存为|Save as	另存新檔	別名で保存	다른 이름으로 저장	Guardar como	Enregistrer sous
+只将此工程文件移至回收站？素材将保留。|Recycle only this project file? Media will be kept.	只將專案檔移至資源回收筒？素材會保留。	このプロジェクトファイルだけをごみ箱に移しますか？ 素材は残ります。	이 프로젝트 파일만 휴지통으로 옮길까요? 미디어는 유지됩니다.	¿Enviar a la papelera solo el proyecto? Se conservarán los medios.	Mettre uniquement le projet à la corbeille ? Les médias seront conservés.
+可一次撤销。|Undo the cuts in one step.	可一次復原。	カットは一度に元に戻せます。	한 번에 자르기를 취소할 수 있습니다.	Deshaz los cortes en un solo paso.	Annulez les coupes en une fois.
+可用|Ready	可用	準備完了	사용 가능	Listo	Prêt
+右上|Top right	右上	右上	오른쪽 위	Arriba a la derecha	En haut à droite
+右下|Bottom right	右下	右下	오른쪽 아래	Abajo a la derecha	En bas à droite
+右下|Lower right	右下	右下	우하단	Inferior derecha	En bas à droite
+合并|Merge	合併	結合	병합	Combinar	Fusionner
+合并字幕|Merge caption	合併字幕	字幕を結合	자막 병합	Combinar subtítulos	Fusionner les sous-titres
+名称无效或已存在|Invalid or duplicate name	名稱無效或已存在	名前が無効か、すでに使われています	잘못된 이름이거나 이미 사용 중입니다	Nombre no válido o repetido	Nom incorrect ou déjà utilisé
+向上|Up	向上	上へ	위로	Arriba	Monter
+向左减慢起步，向右加快起步。|Drag left for a slower start or right for a faster start.	往左拖可減慢起步，往右拖則加快。	左にドラッグするとゆっくり、右なら素早く始まります。	왼쪽으로 끌면 느리게, 오른쪽으로 끌면 빠르게 시작합니다.	Arrastra a la izquierda para un inicio lento o a la derecha para uno rápido.	Glissez à gauche pour un départ lent, à droite pour un départ rapide.
+开启吸附|Enable snapping	開啟吸附	スナップをオン	스냅 켜기	Activar ajuste magnético	Activer le magnétisme
+关闭吸附|Disable snapping	關閉吸附	スナップをオフ	스냅 끄기	Desactivar ajuste magnético	Désactiver le magnétisme
+告诉我。|hear what could work better for you.	告訴我。	ありがとうございます。ぜひご意見をお寄せください。	감사합니다. 개선 의견을 보내 주세요.	Me gustaría saber qué puedo mejorar.	Vos idées d’amélioration sont les bienvenues.
+按下与弹起时长|Press and release time	按下與彈起時長	押下と復帰の時間	누름 및 복귀 시간	Duración de pulsación y retorno	Durée d’appui et de retour
+原速下按下约 {down} ms，弹起约 {up} ms。长按保持缩小，松手即弹起。|At 1×, press takes ~{down} ms and release ~{up} ms. Hold to stay small, release to recover.	原速下按下約 {down} ms，彈起約 {up} ms。長按保持縮小，放開即彈起。	等速時は押下に約 {down} ms、復帰に約 {up} ms。押している間は小さいままで、離すとすぐに戻り始めます。	1배속에서 누를 때 약 {down} ms, 복귀할 때 약 {up} ms가 걸립니다. 누르는 동안 작게 유지되고 놓으면 바로 복귀를 시작합니다.	A 1×, tarda unos {down} ms en encogerse y {up} ms en volver. Permanece pequeño hasta que sueltas el botón.	À vitesse normale, le curseur rétrécit en {down} ms environ et revient en {up} ms. Il reste petit tant que le bouton est enfoncé.
+图片|Image	圖片	画像	이미지	Imagen	Image
+圆形|Circle	圓形	円形	원형	Círculo	Cercle
+圆点|Dot	圓點	ドット	점	Punto	Point
+圆角|Radius	圓角	角丸	곡률	Radio	Rayon
+圆角|Rounded	圓角	角丸	둥근 모서리	Redondeado	Arrondi
+圆角矩形|Box	圓角矩形	角丸四角形	둥근 사각형	Rectángulo redondeado	Rectangle arrondi
+在工程菜单中选择「置顶」|Pin a project from its menu	在專案選單中選擇「釘選」	プロジェクトメニューで「ピン留め」を選択	프로젝트 메뉴에서 ‘고정’을 선택하세요	Fija un proyecto desde su menú	Épinglez un projet depuis son menu
+在播放头处分割|Split at playhead	在播放頭位置分割	再生ヘッドで分割	재생 헤드에서 분할	Dividir en el cabezal	Scinder à la tête de lecture
+在播放头添加字幕|Add at playhead	在播放頭位置新增字幕	再生ヘッドに字幕を追加	재생 헤드에 자막 추가	Añadir subtítulo en el cabezal	Ajouter un sous-titre à la tête de lecture
+在文件夹中显示|Show in folder	在資料夾中顯示	フォルダーに表示	폴더에서 보기	Mostrar en carpeta	Afficher dans le dossier
+在此分割|Split here	在此分割	ここで分割	여기서 분할	Dividir aquí	Scinder ici
+在浏览器中打开 512 Pixels 壁纸合集|Browse macOS wallpapers on 512 Pixels	在瀏覽器中開啟 512 Pixels 桌布集	512 Pixels で macOS の壁紙を見る	512 Pixels에서 macOS 배경화면 보기	Ver fondos de macOS en 512 Pixels	Voir les fonds d’écran macOS sur 512 Pixels
+在画面上单击或拖绘|Click or drag on the preview	在畫面上按一下或拖曳繪製	プレビューをクリックまたはドラッグ	미리보기에서 클릭 또는 드래그	Haz clic o arrastra en la vista previa	Cliquez ou faites glisser dans l’aperçu
+在画面中拖动小窗，可固定在任意位置。|Drag the inset to pin it anywhere.	在畫面中拖曳小窗，即可固定位置。	小窓をドラッグして好きな場所に固定できます。	작은 창을 끌어 원하는 위치에 고정하세요.	Arrastra la ventana para fijarla donde quieras.	Faites glisser l’incrustation pour l’ancrer où vous voulez.
+垂直|Vertical	垂直	縦	세로	Vertical	Vertical
+垂直位置|Position	垂直位置	垂直位置	세로 위치	Posición vertical	Position verticale
+增大刚度会更快接近目标倍率。|Increase stiffness to reach the desired zoom sooner.	剛性越高，越快接近目標倍率。	剛性を上げると目標倍率に早く近づきます。	강성을 높이면 목표 배율에 더 빨리 도달합니다.	Más rigidez permite alcanzar antes el zoom deseado.	Augmentez la raideur pour atteindre plus vite le zoom voulu.
+增大质量会让变焦起步更慢。|Increase mass for a slower start.	質量越大，變焦起始速度越慢。	質量を増やすとズームの出だしが遅くなります。	질량을 늘리면 줌이 더 느리게 시작합니다.	Más masa ralentiza el inicio del zoom.	Augmentez la masse pour ralentir le départ du zoom.
+增大阻尼可减弱回弹。|Increase damping to reduce bounce.	增加阻尼可減少回彈。	減衰を強めると跳ね返りが弱まります。	감쇠를 높이면 반동이 줄어듭니다.	Más amortiguación reduce el rebote.	Augmentez l’amortissement pour réduire le rebond.
+壁纸|Wallpaper	桌布	壁紙	배경화면	Fondo	Fond d’écran
+复制|Copy	複製	コピー	복사	Copiar	Copier
+复制失败，请稍后重试。|Copy failed. Please try again.	複製失敗，請稍後重試。	コピーできませんでした。再度お試しください。	복사하지 못했습니다. 잠시 후 다시 시도하세요.	No se pudo copiar. Inténtalo de nuevo.	Échec de la copie. Réessayez.
+外观与回弹|Appearance and bounce	外觀與回彈	外観とバウンド	모양 및 반동	Apariencia y rebote	Apparence et rebond
+外观设置|Appearance	外觀設定	外観設定	모양 설정	Apariencia	Apparence
+大小|Size	大小	サイズ	크기	Tamaño	Taille
+失效项目|Missing files	遺失的專案	リンク切れ	누락된 프로젝트	Sin vínculo	Introuvables
+如未跳转，可用右侧按钮复制。|Use the copy button if nothing opens.	若未自動開啟，可按右側按鈕複製。	開かない場合は右のボタンでコピーできます。	열리지 않으면 오른쪽 버튼으로 복사하세요.	Si no se abre, usa el botón de copiar.	Si rien ne s’ouvre, utilisez le bouton de copie.
+字号|Font	字級	文字サイズ	글자 크기	Tamaño de letra	Corps
+字号|Font size	字級	フォントサイズ	글꼴 크기	Tamaño de fuente	Taille de police
+字号|Size	字級	文字サイズ	글자 크기	Tamaño	Taille
+字幕|CC	字幕	字幕	자막	CC	CC
+字幕|Caption	字幕	字幕	자막	Subtítulo	Sous-titre
+字幕|Captions	字幕	字幕	자막	Subtítulos	Sous-titres
+安全区大小|Safe area	安全區大小	セーフエリア	안전 영역	Zona segura	Zone de sécurité
+完成|Done	完成	完了	완료	Listo	Terminé
+宽度|Width	寬度	幅	너비	Ancho	Largeur
+导入 SRT / VTT|Import SRT / VTT	匯入 SRT / VTT	SRT / VTT を読み込む	SRT / VTT 가져오기	Importar SRT / VTT	Importer SRT / VTT
+导入与导出|Import & export	匯入與匯出	読み込みと書き出し	가져오기 및 내보내기	Importar y exportar	Importer et exporter
+导入配乐后可用。|Import music to use this.	匯入配樂後即可使用。	音楽を読み込むと使えます。	음악을 가져오면 사용할 수 있습니다.	Importa música para usar esta opción.	Importez de la musique pour activer cette option.
+导出 SRT|Save SRT	匯出 SRT	SRT 保存	SRT 저장	Guardar SRT	Enregistrer SRT
+导出 VTT|Save VTT	匯出 VTT	VTT 保存	VTT 저장	Guardar VTT	Enregistrer VTT
+导出|Export	匯出	書き出し	내보내기	Exportar	Exporter
+导出失败|Export failed	匯出失敗	書き出しに失敗	내보내기 실패	Error al exportar	Échec de l’export
+导出完成|Export complete	匯出完成	書き出し完了	내보내기 완료	Exportación completada	Export terminé
+导出视频|Export video	匯出影片	動画を書き出す	동영상 내보내기	Exportar vídeo	Exporter la vidéo
+小体积|Compact	小檔案	軽量	작은 용량	Compacto	Compact
+小窗|Cam	小窗	小窓	작은 창	Cámara	Caméra
+小窗圆角|Corner radius	小窗圓角	小窓の角丸	모서리 반경	Radio de esquina	Rayon des coins
+小窗大小|Size	小窗大小	小窓のサイズ	작은 창 크기	Tamaño	Taille
+小窗边距|Edge margin	小窗邊距	端の余白	가장자리 여백	Margen	Marge
+局部放大|Magnify	局部放大	部分拡大	부분 확대	Ampliar	Agrandir
+屏幕|Screen	螢幕	画面	화면	Pantalla	Écran
+展开录音波形|Expand recorded audio	展開錄音波形	録音波形を展開	녹음 파형 펼치기	Expandir onda de audio	Développer la forme d’onde
+展开或收起音频|Expand or collapse audio	展開或收合音訊	音声を展開／折りたたみ	오디오 펼치기/접기	Expandir o contraer audio	Développer ou réduire l’audio
+岛屿描边|Island outline	動態島外框	アイランドの枠線	아일랜드 테두리	Contorno de la isla	Contour de l’îlot
+工程字幕|Captions	專案字幕	プロジェクトの字幕	프로젝트 자막	Subtítulos	Sous-titres
+工程已更改|The project changed. Please save again.	專案已變更，請重新儲存。	プロジェクトが変更されました。再度保存してください。	프로젝트가 변경되었습니다. 다시 저장하세요.	El proyecto ha cambiado. Vuelve a guardarlo.	Le projet a changé. Enregistrez-le à nouveau.
+工程没有额外的工具指针。|No custom tool cursors.	這個專案沒有其他工具游標。	追加のツールカーソルはありません。	추가 도구 커서가 없습니다.	No hay cursores de herramientas personalizados.	Aucun curseur d’outil personnalisé.
+工程菜单|Project menu	專案選單	プロジェクトメニュー	프로젝트 메뉴	Menú del proyecto	Menu du projet
+左上|Top left	左上	左上	왼쪽 위	Arriba a la izquierda	En haut à gauche
+左下|Bottom left	左下	左下	왼쪽 아래	Abajo a la izquierda	En bas à gauche
+左下|Lower left	左下	左下	좌하단	Inferior izquierda	En bas à gauche
+已保存|Saved	已儲存	保存済み	저장됨	Guardado	Enregistré
+已保存预设 {i}|Saved style {i}	已儲存預設 {i}	プリセット {i} を保存しました	프리셋 {i} 저장됨	Estilo {i} guardado	Style {i} enregistré
+已保护 {count} 处操作，可一次撤销。|{count} protected. Undo in one step.	已保護 {count} 處操作，可一次復原。	操作のある {count} か所を保護しました。一度に元に戻せます。	조작 구간 {count}개를 보호했습니다. 한 번에 실행 취소할 수 있습니다.	Acciones protegidas: {count}. Deshazlo en un paso.	Actions protégées : {count}. Annulation en une fois.
+已关闭|Off	已關閉	オフ	꺼짐	Desactivado	Désactivé
+已取消|Cancelled	已取消	キャンセル済み	취소됨	Cancelado	Annulé
+已取消导出|Export cancelled	已取消匯出	書き出しを中止しました	내보내기 취소됨	Exportación cancelada	Export annulé
+已取消，工程未更改。|Cancelled. Project unchanged.	已取消，專案未變更。	キャンセルしました。変更はありません。	취소했습니다. 프로젝트가 변경되지 않았습니다.	Cancelado. Proyecto sin cambios.	Annulé. Projet inchangé.
+已复制|Copied	已複製	コピーしました	복사됨	Copiado	Copié
+已完成剪辑|Edits applied	已完成剪輯	編集を適用しました	편집 적용됨	Cortes aplicados	Coupes appliquées
+已完成剪辑，保护 {count} 处操作|Edits applied, {count} protected pauses	已完成剪輯，已保護 {count} 處操作	編集を適用し、操作のある {count} か所を保護しました	편집 적용 완료, 조작 구간 {count}개 보호됨	Cortes aplicados, {count} pausas protegidas	Coupes appliquées, {count} pauses protégées
+已应用预设 {i}|Applied style {i}	已套用預設 {i}	プリセット {i} を適用しました	프리셋 {i} 적용됨	Estilo {i} aplicado	Style {i} appliqué
+已开启|On	已開啟	オン	켜짐	Activado	Activé
+已是预设 {i}|Style {i} already active	已是預設 {i}	プリセット {i} は適用済みです	프리셋 {i} 적용 중	El estilo {i} ya está activo	Style {i} déjà actif
+已暂停|Paused	已暫停	一時停止中	일시 중지됨	En pausa	En pause
+已清空预设 {i}|Cleared style {i}	已清除預設 {i}	プリセット {i} をクリアしました	프리셋 {i} 지움	Estilo {i} borrado	Style {i} effacé
+已生成 {count} 条字幕，可撤销|Created {count} captions. Undo available	已產生 {count} 則字幕，可復原	字幕を {count} 件作成しました。元に戻せます	자막 {count}개 생성됨. 실행 취소 가능	Subtítulos creados: {count}. Puedes deshacerlo	Sous-titres créés : {count}. Annulation possible
+已生成 {n} 条字幕，可撤销。|Created {n} captions. Undo available.	已產生 {n} 則字幕，可復原。	字幕を {n} 件作成しました。元に戻せます。	자막 {n}개를 만들었습니다. 실행 취소할 수 있습니다.	Subtítulos creados: {n}. Puedes deshacerlo.	Sous-titres créés : {n}. Annulation possible.
+已缓存|Cached	已快取	キャッシュ済み	캐시됨	En caché	En cache
+已置顶|Pinned	已釘選	ピン留め	고정됨	Fijados	Épinglés
+已静音|Muted	已靜音	ミュート中	음소거됨	Silenciado	Son coupé
+帧率|Frame rate	影格率	フレームレート	프레임률	Fotogramas/s	Cadence
+平滑|Smooth	平滑	滑らか	부드럽게	Suave	Lisse
+平滑与摆动|Smoothing and sway	平滑與擺動	補正と揺れ	보정 및 흔들림	Suavizado y balanceo	Lissage et oscillation
+应用|Apply	套用	適用	적용	Aplicar	Appliquer
+应用剪辑|Apply cuts	套用剪輯	カットを適用	자르기 적용	Aplicar cortes	Appliquer les coupes
+应用弹簧|Use spring	套用彈簧	スプリング適用	스프링 적용	Usar resorte	Utiliser le ressort
+应用旧参数|Use saved values	套用舊參數	旧設定を適用	이전 값 적용	Usar valores guardados	Valeurs enregistrées
+应用旧工程中未启用的参数。|Apply inactive values from this older project.	套用舊專案中未啟用的參數。	旧プロジェクトで無効だった値を適用します。	이전 프로젝트에서 꺼져 있던 값을 적용합니다.	Aplica los valores inactivos de este proyecto antiguo.	Applique les valeurs inactives de cet ancien projet.
+应用样式|Apply style	套用樣式	スタイルを適用	스타일 적용	Aplicar estilo	Appliquer le style
+底色|Fill	底色	塗り	채우기	Relleno	Remplissage
+底部居中|Bottom center	底部置中	下中央	하단 중앙	Abajo, al centro	En bas au centre
+开发者设置|Developer settings	開發者設定	開発者設定	개발자 설정	Ajustes de desarrollador	Options développeur
+开启|On	開啟	オン	켬	Activado	Activé
+开启|Turn on	開啟	オンにする	켜기	Activar	Activer
+开启连接相邻镜头后可调间隔。|Connect shots to change the gap.	連接相鄰鏡頭後可調整間隔。	隣り合うズームをつなぐと間隔を調整できます。	인접한 줌을 연결하면 간격을 조절할 수 있습니다.	Conecta los zooms para ajustar el intervalo.	Reliez les zooms pour régler l’intervalle.
+开始录制|Start recording	開始錄製	録画開始	녹화 시작	Iniciar grabación	Démarrer la capture
+弹簧|Spring	彈簧	ばね	스프링	Resorte	Ressort
+强度|Intensity	強度	強さ	강도	Intensidad	Intensité
+当前版本|Current version	目前版本	現在のバージョン	현재 버전	Versión actual	Version actuelle
+录制帧率|Recording frame rate	錄製影格率	録画フレームレート	녹화 프레임률	Fotogramas/s de grabación	Cadence de capture
+录制快捷键|Recording shortcuts	錄製快速鍵	録画ショートカット	녹화 단축키	Atajos de grabación	Raccourcis de capture
+录制控制快捷键保持不变。|Recording shortcuts are separate.	錄製控制快速鍵不變。	録画用ショートカットは変わりません。	녹화 단축키는 그대로 유지됩니다.	Los atajos de grabación no cambian.	Les raccourcis de capture restent inchangés.
+录制提示|Recording details	錄製提示	録画について	녹화 안내	Detalles de grabación	Détails de la capture
+录制时会保存单键和组合键的键名，最小化时暂停保存普通键名。|Saves key names and shortcuts. Minimize to pause saving ordinary keys.	錄製時會儲存單鍵與組合鍵的鍵名。最小化時暫停記錄一般鍵名。	録画中は単独キーと組み合わせのキー名を保存します。最小化中は通常キー名の保存を停止します。	녹화 중 개별 키와 조합 키의 이름을 저장합니다. 최소화하면 일반 키 이름 저장이 중지됩니다.	Se guardan las teclas y los atajos. Al minimizar, se pausa el registro de teclas simples.	Les touches et les raccourcis sont enregistrés. Réduisez la fenêtre pour suspendre la mémorisation des touches simples.
+录制未能完成|Recording interrupted	無法完成錄製	録画が中断されました	녹화가 중단되었습니다	Grabación interrumpida	Capture interrompue
+录制来源|Source	錄製來源	録画対象	녹화 소스	Fuente	Source
+录制的光标靠近时小窗放大并模糊淡出，离开后恢复。|The inset enlarges, blurs and fades as the recorded cursor approaches. It returns when the cursor leaves.	錄影中的游標接近時，小窗會放大並模糊淡出，離開後恢復。	録画時のカーソルが近づくと小窓が拡大し、ぼけて消えます。離れると元に戻ります。	녹화된 커서가 다가오면 작은 창이 커지며 흐려져 사라지고, 멀어지면 복원됩니다.	Al acercarse el cursor grabado, la ventana se amplía, se desenfoca y se desvanece. Vuelve al alejarse.	L’incrustation s’agrandit, se floute et s’efface à l’approche du curseur enregistré. Elle revient quand il s’éloigne.
+录制的工具光标|Captured tools	錄製的工具游標	録画したツールカーソル	녹화된 도구 커서	Cursores grabados	Curseurs capturés
+录制选项|Recording options	錄製選項	録画オプション	녹화 옵션	Opciones de grabación	Options de capture
+快捷键|Keyboard shortcuts	快速鍵	ショートカット	단축키	Atajos de teclado	Raccourcis clavier
+快捷键显示|Shortcut display	快速鍵顯示	ショートカット表示	단축키 표시	Mostrar atajos	Affichage des raccourcis
+快捷键记录|Recorded shortcuts	快速鍵記錄	記録したショートカット	기록된 단축키	Atajos grabados	Raccourcis enregistrés
+快速|Fast	快速	高速	빠르게	Rápido	Rapide
+快速入门|Quick start	快速入門	クイックスタート	빠른 시작	Inicio rápido	Démarrage rapide
+快速变焦，接近目标时平稳减速。|Zoom quickly and settle gently.	快速變焦，接近目標時平穩減速。	素早くズームし、目標の手前で滑らかに減速します。	빠르게 확대하고 목표에 가까워지면 부드럽게 감속합니다.	Zoom rápido con desaceleración suave al final.	Zoom rapide avec ralentissement progressif à l’arrivée.
+快速跟随光标，适合连续操作。|Follow fast pointer movements closely.	快速跟隨游標，適合連續操作。	カーソルを素早く追い、連続操作に適します。	커서를 빠르게 따라가 연속 작업에 적합합니다.	Sigue de cerca los movimientos rápidos del cursor.	Suit au plus près les mouvements rapides du curseur.
+恢复|Unmute	取消靜音	ミュート解除	음소거 해제	Activar sonido	Rétablir le son
+恢复全局时长|Use global timing	還原全域長度	全体の時間設定に戻す	전체 시간 설정 복원	Usar duración global	Durée globale
+恢复原摄像头|Restore original	還原攝影機畫面	元のカメラに戻す	원래 카메라 복원	Restaurar cámara original	Rétablir la caméra d’origine
+恢复当前预设的三组参数。|Restore all three groups to their preset values.	還原目前預設的三組參數。	3 グループを現在のプリセット値に戻します。	세 그룹 모두 현재 프리셋 값으로 복원합니다.	Restaura los tres grupos de valores del preajuste.	Rétablit les trois groupes de valeurs du préréglage.
+恢复录制时的位置和大小|Restore recorded position and size	還原錄製時的位置和大小	録画時の位置とサイズに戻す	녹화 당시 위치와 크기 복원	Restaurar posición y tamaño de la grabación	Rétablir la position et la taille de la capture
+恢复未保存的工程|Recover autosave	還原未儲存的專案	自動保存から復元	자동 저장본 복구	Recuperar autoguardado	Récupérer la sauvegarde auto
+恢复未保存的工程|Recover unsaved project	還原未儲存的專案	未保存のプロジェクトを復元	저장하지 않은 프로젝트 복구	Recuperar proyecto sin guardar	Récupérer le projet non enregistré
+恢复监听|Restore	恢復監聽	モニターを再開	모니터링 재개	Reanudar escucha	Rétablir l’écoute
+恢复预设曲线，保留变焦时长与跟随参数。|Restore the preset response and keep timing and tracking.	還原預設曲線，保留變焦時間與跟隨參數。	時間と追従設定を残し、プリセットの曲線に戻します。	시간과 추적 설정은 유지하고 프리셋 곡선을 복원합니다.	Restaura la curva sin cambiar la duración del zoom ni el seguimiento.	Rétablit la courbe sans changer la durée du zoom ni le suivi.
+恢复默认位置和大小|Reset position and size	還原預設位置和大小	位置とサイズを初期化	위치와 크기 초기화	Restablecer posición y tamaño	Réinitialiser la position et la taille
+意见反馈|Feedback	意見回饋	フィードバック	의견 보내기	Comentarios	Votre avis
+感谢你使用它，欢迎把遇到的问题和改进建议|editing easier. Thanks for using it. I'd love to	感謝您的使用，歡迎將遇到的問題和建議	Recorduo を作りました。ご利用いただき	Recorduo를 만들었습니다. 사용해 주셔서	y edición de pantalla. Gracias por usarlo.	et le montage vidéo. Merci de l’utiliser.
+成片|Result	成品	仕上がり	결과물	Resultado	Résultat
+我做了 Recorduo，希望让录屏和剪辑更简单。|I built Recorduo to make screen recording and	我開發 Recorduo，希望讓螢幕錄製和剪輯更簡單。	録画と編集をもっと手軽にするため、	녹화와 편집을 더 쉽게 하려고	Creé Recorduo para simplificar la grabación	J’ai créé Recorduo pour simplifier la capture
+手动|Manual	手動	手動	수동	Manual	Manuel
+手形|Hand	手形	手のひら	손 모양	Mano	Main
+打字时光标淡出，停止输入或移动鼠标时淡入。|The cursor fades out as you type and back in when you pause or move the mouse.	打字時游標淡出，停止輸入或移動滑鼠時淡入。	入力中はカーソルが徐々に消え、入力を止めるかマウスを動かすと徐々に現れます。	입력할 때 커서가 서서히 사라지고, 입력을 멈추거나 마우스를 움직이면 다시 나타납니다.	El cursor se desvanece al escribir y reaparece gradualmente al parar o mover el ratón.	Le curseur s’estompe pendant la saisie et réapparaît progressivement quand vous arrêtez de taper ou bougez la souris.
+打字时隐藏光标|Hide cursor while typing	打字時隱藏游標	入力中はカーソルを隠す	입력 중 커서 숨기기	Ocultar cursor al escribir	Masquer le curseur pendant la saisie
+循环光标|Loop cursor	循環游標	カーソルをループ	커서 반복	Bucle del cursor	Curseur en boucle
+片尾时，光标平滑回到首帧的位置。|At the end of the video, the cursor glides back to its first-frame position.	影片結尾時，游標會平滑回到第一幀的位置。	動画の最後にカーソルが最初のフレームの位置へ滑らかに戻ります。	영상이 끝날 때 커서가 첫 프레임의 위치로 부드럽게 돌아갑니다.	Al final del vídeo, el cursor vuelve suavemente a su posición inicial.	À la fin de la vidéo, le curseur revient en douceur à sa position initiale.
+打开|Open	開啟	開く	열기	Abrir	Ouvrir
+打开工程|Open project	開啟專案	プロジェクトを開く	프로젝트 열기	Abrir proyecto	Ouvrir un projet
+打开工程或视频|Open project or video	開啟專案或影片	プロジェクトまたは動画を開く	프로젝트 또는 동영상 열기	Abrir proyecto o vídeo	Ouvrir un projet ou une vidéo
+新建窗口|New window	新增視窗	新規ウインドウ	새 창	Nueva ventana	Nouvelle fenêtre
+此工程已在另一个窗口打开，请另存为副本。|Open in another window. Save a copy to keep your edits.	此專案已在另一個視窗開啟，請另存副本。	別のウインドウで開いています。コピーを保存してください。	다른 창에서 열려 있습니다. 사본을 저장하세요.	Abierto en otra ventana. Guarda una copia.	Ouvert dans une autre fenêtre. Enregistrez une copie.
+工程正在编辑，请先关闭对应窗口。|This project is open. Close it first.	專案正在編輯，請先關閉對應視窗。	編集中です。先にプロジェクトを閉じてください。	프로젝트를 먼저 닫으세요.	Primero cierra el proyecto abierto.	Fermez d’abord le projet ouvert.
+打开文件夹|Show in folder	在資料夾中顯示	フォルダーを開く	폴더 열기	Abrir carpeta	Ouvrir le dossier
+扩大安全区可以减少镜头移动。|Increase the safe area to reduce camera movement.	加大安全區可減少鏡頭移動。	セーフエリアを広げるとカメラの動きが減ります。	안전 영역을 넓히면 카메라 이동이 줄어듭니다.	Amplía la zona segura para reducir el movimiento de cámara.	Agrandissez la zone de sécurité pour limiter les mouvements de caméra.
+找不到工程引用的本地素材|The project refers to a missing media file.	找不到專案使用的本機素材。	プロジェクトのメディアが見つかりません。	프로젝트에서 참조하는 미디어를 찾을 수 없습니다.	Falta un archivo del proyecto.	Un fichier du projet est introuvable.
+拆分|Split	分割	分割	분할	Dividir	Scinder
+拆分字幕|Split caption	分割字幕	字幕を分割	자막 분할	Dividir subtítulo	Scinder le sous-titre
+拉满为圆形|Set to 100% for a circle	調到最大即為圓形	100% で円形になります	100%에서 원형이 됩니다	Al 100 % se forma un círculo	À 100 %, forme un cercle
+拖入视频或工程，开始编辑|Drop a video or project here	拖入影片或專案即可開始編輯	動画やプロジェクトをドロップして編集	동영상이나 프로젝트를 끌어다 놓고 편집하세요	Arrastra aquí un vídeo o proyecto	Déposez ici une vidéo ou un projet
+拖入视频或打开工程，开始编辑|Drop a video or open a project to start	拖入影片或開啟專案即可開始編輯	動画をドロップするかプロジェクトを開いて開始	동영상을 끌어 놓거나 프로젝트를 열어 시작하세요	Arrastra un vídeo o abre un proyecto para empezar	Déposez une vidéo ou ouvrez un projet pour commencer
+拖动两端裁剪，删除后自动衔接。|Drag edges to trim. Deleting closes the gap.	拖曳兩端修剪，刪除後會自動銜接。	両端をドラッグしてトリミング。削除後の隙間は自動で詰まります。	양끝을 끌어 다듬으세요. 삭제하면 빈 구간이 자동으로 닫힙니다.	Arrastra los bordes para recortar. Al eliminar se cierra el hueco.	Glissez les bords pour ajuster. La suppression referme l’intervalle.
+拖动任一滑块也会改用弹簧。|Moving any slider also replaces the fitted curve with a spring.	拖曳任一滑桿也會切換為彈簧模式。	スライダーを動かすと近似曲線がばねに切り替わります。	슬라이더를 움직여도 맞춤 곡선이 스프링으로 바뀝니다.	Mover un deslizador sustituye la curva ajustada por un resorte.	Déplacer un curseur remplace la courbe ajustée par un ressort.
+拖动光圈或控制点固定位置|Drag the light or a handle to pin it.	拖曳光圈或控制點即可固定位置	光の輪かハンドルをドラッグして固定	빛 테두리나 핸들을 끌어 위치를 고정하세요	Arrastra el foco o un tirador para fijarlo.	Glissez le spot ou une poignée pour le fixer.
+拖动光源，按住 Shift 每次 15°|Drag the light, hold Shift for 15° steps	拖曳光源，按住 Shift 每次調整 15°	光源をドラッグ。Shift で 15° 刻み	광원을 드래그하세요. Shift를 누르면 15°씩 이동합니다	Arrastra la luz. Mayús para pasos de 15°	Déplacez la lumière. Maj pour des pas de 15°
+拖动小窗定位，滚轮调大小。开录时隐藏。|Drag to position, scroll to resize. Hidden during recording.	拖曳小窗定位，用滾輪調整大小。錄製時隱藏。	小窓をドラッグで移動、ホイールでサイズ変更。 録画中は非表示。	드래그로 위치, 휠로 크기를 조절하세요. 녹화 중에는 숨겨집니다.	Arrastra para mover, rueda para ajustar el tamaño. Se oculta al grabar.	Glissez pour déplacer, molette pour redimensionner. Masquée pendant la capture.
+拖动端点调整方向和长度。|Drag either end to change direction and length.	拖曳端點調整方向和長度。	端点をドラッグして向きと長さを調整。	끝점을 끌어 방향과 길이를 조절하세요.	Arrastra un extremo para cambiar la dirección y la longitud.	Déplacez une extrémité pour régler le sens et la longueur.
+拖动调整轨道高度，双击恢复默认|Drag to resize track · Double-click to reset	拖曳調整軌道高度，按兩下還原預設值	ドラッグでトラックの高さを変更 · ダブルクリックでリセット	끌어서 트랙 높이 조절 · 더블 클릭하여 초기화	Arrastra para ajustar la altura · Doble clic para restablecer	Glissez pour régler la hauteur · Double-clic pour réinitialiser
+拖动边角调整大小，按 Shift 保持比例。|Resize at an edge. Shift preserves proportions.	拖曳邊角調整大小，按住 Shift 維持比例。	端や角をドラッグしてサイズ変更。Shift で縦横比を固定。	모서리를 끌어 크기를 조절하세요. Shift로 비율을 유지합니다.	Arrastra un borde para cambiar el tamaño. Mayús mantiene la proporción.	Glissez un bord pour redimensionner. Maj conserve les proportions.
+拖动镜片固定位置，拖动控制点调整直径|Drag to pin, drag a handle to resize.	拖曳鏡片定位，拖曳控制點調整直徑	レンズをドラッグで固定、ハンドルで直径を調整	렌즈를 끌어 위치 고정, 핸들을 끌어 지름 조절	Arrastra la lente para fijarla y un tirador para ajustar el diámetro.	Glissez la loupe pour la fixer, une poignée pour régler son diamètre.
+拖拽松手后，光标放大再平滑缩回原大小。|After a drag, the cursor enlarges then smoothly returns to its original size.	拖曳放開後，游標會放大再平順地縮回原本大小。	ドラッグを終えると、カーソルが大きくなり、滑らかに元のサイズに戻ります。	드래그를 마치면 커서가 커졌다가 원래 크기로 부드럽게 돌아옵니다.	Al soltar después de arrastrar, el cursor se amplía y vuelve suavemente a su tamaño original.	À la fin du glissement, le curseur s’agrandit puis reprend doucement sa taille initiale.
+拖拽松手缩放|Scale on drag release	拖曳放開時縮放	ドラッグ終了時に拡大	드래그 종료 시 확대	Ampliar al soltar	Agrandir au relâchement
+拟合曲线|Fitted curve	擬合曲線	近似曲線	맞춤 곡선	Curva ajustada	Courbe ajustée
+点击缩放幅度|Click scale	點擊縮放幅度	クリック時の縮小量	클릭 시 축소 강도	Escala al hacer clic	Amplitude du clic
+点击缩放|Click scaling	點按縮放	クリック時の拡縮	클릭 시 크기 조절	Escala al pulsar	Échelle au clic
+按住 Shift 绘制正方形或正圆。|Hold Shift for a square or circle.	按住 Shift 繪製正方形或正圓。	Shift を押しながら正方形や正円を描画。	Shift를 누른 채 정사각형이나 원을 그리세요.	Mantén Mayús para dibujar un cuadrado o un círculo.	Maintenez Maj pour tracer un carré ou un cercle.
+按帧定位|Go to frame	逐格定位	フレームに移動	프레임으로 이동	Ir al fotograma	Aller à l’image
+按画布短边 1080 像素换算，设为 0 即可贴边。|Scaled from a 1080 px short edge. Set to 0 for flush edges.	以畫布短邊 1080 像素換算，設為 0 即可貼齊邊緣。	短辺 1080 px を基準に換算。0 で端に密着します。	짧은 변 1080px 기준입니다. 0이면 가장자리에 붙습니다.	Escala basada en un lado corto de 1080 px. Usa 0 para eliminar el margen.	Échelle basée sur un petit côté de 1080 px. Réglez à 0 pour supprimer la marge.
+按键|Keys	按鍵	キー	키	Teclas	Touches
+排列方式|Sort projects	排列方式	並べ替え	정렬 방식	Ordenar proyectos	Trier les projets
+描边|Outline	外框	輪郭線	테두리	Contorno	Contour
+描边不透明度|Opacity	外框不透明度	線の不透明度	테두리 불투명도	Opacidad	Opacité
+描边粗细|Width	外框粗細	線の太さ	테두리 두께	Grosor	Épaisseur
+插入位置|Insert at	插入位置	挿入位置	삽입 위치	Insertar en	Insérer à
+搜索工程|Find projects	搜尋專案	プロジェクトを検索	프로젝트 찾기	Buscar proyectos	Rechercher des projets
+搜索工程|Search	搜尋專案	検索	검색	Buscar	Rechercher
+搜索工程|Search projects	搜尋專案	プロジェクトを検索	프로젝트 검색	Buscar proyectos	Rechercher des projets
+摄像头 · 叠加|Camera overlay	攝影機 · 疊加	カメラオーバーレイ	카메라 오버레이	Cámara superpuesta	Caméra incrustée
+摄像头|Camera	攝影機	カメラ	카메라	Cámara	Caméra
+摄像头|Webcam	攝影機	ウェブカメラ	웹캠	Cámara web	Webcam
+摄像头正在连接，请稍候或关闭摄像头。|Wait for the camera to connect or turn it off.	正在連接攝影機，請稍候或關閉攝影機。	カメラ接続中です。しばらく待つか、カメラをオフにしてください。	카메라 연결 중입니다. 잠시 기다리거나 카메라를 끄세요.	Espera a que se conecte la cámara o desactívala.	Attendez la connexion de la caméra ou désactivez-la.
+撤销|Undo	復原	元に戻す	실행 취소	Deshacer	Annuler
+播放 / 暂停|Play / pause	播放 / 暫停	再生／一時停止	재생/일시 중지	Reproducir / Pausa	Lecture / Pause
+播放|Play	播放	再生	재생	Reproducir	Lecture
+播放与定位|Playback	播放與定位	再生と移動	재생 및 이동	Reproducción	Lecture
+播放或暂停|Play or pause	播放或暫停	再生・一時停止	재생 또는 일시 중지	Reproducir o pausar	Lire ou mettre en pause
+播放速度|Speed	播放速度	再生速度	재생 속도	Velocidad	Vitesse
+操作未完成|Could not finish	操作未完成	操作を完了できませんでした	작업을 완료하지 못했습니다	Operación incompleta	Opération inachevée
+操作音效|Action sounds	操作音效	操作音	조작 효과음	Sonidos de acciones	Sons des actions
+收起录音波形|Collapse recorded audio	收合錄音波形	録音波形を折りたたむ	녹음 파형 접기	Contraer onda de audio	Réduire la forme d’onde
+收起面板|Collapse panel	收合面板	パネルを折りたたむ	패널 접기	Contraer panel	Réduire le panneau
+放大倍率|Magnification	放大倍率	拡大倍率	확대 배율	Aumento	Grossissement
+放大时间轴|Zoom in	放大時間軸	拡大	확대	Ampliar	Zoom avant
+放大时间轴|Zoom timeline in	放大時間軸	タイムラインを拡大	타임라인 확대	Ampliar línea de tiempo	Zoom avant sur la timeline
+放大点击位置和文字输入区域，可一次撤销。|Zoom in on clicks and typing. Undo all shots in one step.	放大滑鼠點選處和文字輸入區域，可一次復原。	クリック位置と入力箇所を拡大します。まとめて元に戻せます。	클릭 및 입력 영역을 확대합니다. 모든 줌을 한 번에 취소할 수 있습니다.	Acerca los clics y la escritura. Deshaz todos los zooms en un paso.	Zoomez sur les clics et la saisie. Annulez tous les zooms en une fois.
+放弃本段并重录？|Discard and restart?	捨棄這段錄影並重錄？	この録画を破棄してやり直しますか？	이 녹화를 버리고 다시 녹화할까요?	¿Descartar la toma y volver a grabar?	Supprimer la prise et recommencer ?
+整片|All	全片	全体	전체	Todo	Tout
+文件|Files	檔案	ファイル	파일	Archivos	Fichiers
+文件已移动或丢失|File missing	檔案已移動或遺失	ファイルが見つかりません	파일이 이동되었거나 없습니다	Archivo movido o ausente	Fichier déplacé ou manquant
+文件缺失 · 重新链接|Missing · Relink	檔案遺失 · 重新連結	不明 · 再リンク	누락 · 다시 연결	Falta archivo · Revincular	Fichier absent · Relier
+文件缺失，按 Enter 重新链接|Missing file. Press Enter to relink	檔案遺失，按 Enter 重新連結	ファイルがありません。Enter で再リンク	파일이 없습니다. Enter로 다시 연결하세요	Archivo ausente. Pulsa Enter para revincular	Fichier manquant. Appuyez sur Entrée pour le relier
+文字|Text	文字	テキスト	텍스트	Texto	Texte
+新建录制|New recording	新增錄影	新規録画	새 녹화	Nueva grabación	Nouvelle capture
+新建预设|New preset	建立預設	新規プリセット	새 프리셋	Nuevo preajuste	Nouveau préréglage
+方向摆动|Sway	方向擺動	方向の揺れ	방향 흔들림	Balanceo	Oscillation
+无光效|None	無光效	効果なし	없음	Ninguno	Aucun
+无可用录制来源|No source available	沒有可用的錄製來源	録画対象がありません	녹화할 소스 없음	No hay fuentes disponibles	Aucune source disponible
+无法写入设置，原预设已保留。|Save failed. Presets unchanged.	無法寫入設定，原預設已保留。	設定を保存できません。元のプリセットは保持されます。	설정을 저장하지 못했습니다. 기존 프리셋은 유지됩니다.	No se pudo guardar. Preajustes intactos.	Échec de l’enregistrement. Préréglages inchangés.
+无法打开邮件应用，请复制邮箱地址。|Unable to open mail. Copy the address instead.	無法開啟郵件應用程式，請複製信箱地址。	メールを開けません。アドレスをコピーしてください。	메일 앱을 열 수 없습니다. 이메일 주소를 복사하세요.	No se pudo abrir el correo. Copia la dirección.	Échec de l’ouverture. Copiez l’adresse e-mail.
+无法显示录制控制条|Cannot display recording controls	無法顯示錄製控制列	録画コントロールを表示できません	녹화 제어 막대를 표시할 수 없습니다	No se pueden mostrar los controles de grabación	Impossible d’afficher les commandes de capture
+无法核实工程文件，请重新选择|Cannot verify the project. Select it again.	無法驗證專案檔，請重新選擇	プロジェクトを確認できません。選び直してください	프로젝트를 확인할 수 없습니다. 다시 선택하세요	No se pudo verificar el proyecto. Vuelve a elegirlo.	Projet non vérifiable. Sélectionnez-le à nouveau.
+无法读取画面|Frame unavailable	無法讀取畫面	フレームを読み込めません	프레임을 읽을 수 없습니다	Fotograma no disponible	Image indisponible
+无独立光标数据|No cursor track	沒有獨立的游標資料	独立したカーソルデータなし	별도 커서 데이터 없음	Sin pista de cursor	Aucune piste de curseur
+旧录制仅有组合键音效。|Only recorded shortcuts have sounds.	舊版錄影僅支援組合鍵音效。	以前の録画ではショートカットにのみ音が付きます。	이전 녹화에는 조합 키 효과음만 있습니다.	En grabaciones antiguas solo suenan los atajos.	Seuls les raccourcis sont sonorisés dans les anciennes captures.
+时间|Time	時間	時間	시간	Tiempo	Temps
+时间线位置|Timeline position	時間軸位置	タイムライン位置	타임라인 위치	Posición en la línea de tiempo	Position dans la timeline
+时间线缩放|Timeline zoom	時間軸縮放	タイムライン倍率	타임라인 배율	Zoom de la línea de tiempo	Zoom de la timeline
+时间轴  1/2|Timeline  1/2	時間軸  1/2	タイムライン  1/2	타임라인  1/2	Línea de tiempo  1/2	Timeline  1/2
+时间轴  2/2|Timeline  2/2	時間軸  2/2	タイムライン  2/2	타임라인  2/2	Línea de tiempo  2/2	Timeline  2/2
+时间轴|Timeline	時間軸	タイムライン	타임라인	Línea de tiempo	Timeline
+昨天|Yesterday	昨天	昨日	어제	Ayer	Hier
+显示光标|Cursor	顯示游標	カーソルを表示	커서 표시	Mostrar cursor	Afficher le curseur
+显示快捷键|Show shortcuts	顯示快速鍵	ショートカットを表示	단축키 표시	Mostrar atajos	Afficher les raccourcis
+显示所有按键|Show all keys	顯示所有按鍵	全キーを表示	모든 키 표시	Mostrar todas las teclas	Afficher toutes les touches
+显示摄像头|Show webcam	顯示攝影機	カメラを表示	웹캠 표시	Mostrar cámara	Afficher la caméra
+普通阴影|Shadow	一般陰影	通常の影	일반 그림자	Sombra	Ombre
+智能口播剪辑|Smart speech cut	智慧口白剪輯	スマート音声編集	스마트 음성 편집	Corte inteligente de voz	Montage vocal intelligent
+智能避让光标|Avoid cursor	自動避開游標	カーソルを避ける	커서 자동 회피	Evitar el cursor	Éviter le curseur
+暂停 / 继续|Pause / Resume	暫停 / 繼續	一時停止／再開	일시 중지/계속	Pausa / Reanudar	Pause / Reprendre
+暂停|Pause	暫停	一時停止	일시 중지	Pausa	Pause
+暂停时在设置与镜头面板显示辅助线|Guides appear while paused in Settings and Zoom.	暫停時在設定與鏡頭面板顯示輔助線	一時停止中、設定とズームのパネルにガイドを表示	일시 중지 시 설정과 줌 패널에 안내선 표시	Al pausar, se muestran guías en Ajustes y Zoom.	En pause, les guides apparaissent dans Réglages et Zoom.
+暂停时拖动取景框，播放查看运镜。|Drag while paused. Play to preview.	暫停時拖曳取景框，播放即可預覽運鏡。	一時停止中に枠をドラッグし、再生して動きを確認。	일시 중지 상태에서 프레임을 끌고 재생해 확인하세요.	Arrastra el marco en pausa. Reproduce para ver el movimiento.	En pause, déplacez le cadre. Lancez la lecture pour voir le mouvement.
+暗部强度|Dimming	暗部強度	暗さ	어둡게	Oscurecimiento	Assombrissement
+更多|More	更多	その他	더 보기	Más	Plus
+更多光标设置|More cursor settings	更多游標設定	カーソルの詳細設定	커서 추가 설정	Más ajustes del cursor	Autres réglages du curseur
+更换图片|Replace image	更換圖片	画像を変更	이미지 교체	Cambiar imagen	Remplacer l’image
+更新为当前设置|Update from project	更新為目前設定	現在の設定で更新	현재 설정으로 업데이트	Usar ajustes actuales	Actualiser depuis le projet
+设为默认|Set as default	設為預設	デフォルトに設定	기본값으로 설정	Establecer como predeterminado	Définir par défaut
+取消默认|Clear default	取消預設	デフォルト設定を解除	기본값 해제	Quitar predeterminado	Retirer le réglage par défaut
+替换|Replace	替換	置換	교체	Reemplazar	Remplacer
+替换为 {n} 个自动镜头？|Replace with {n} camera moves?	替換為 {n} 個自動鏡頭？	自動ズーム {n} 件に置き換えますか？	자동 줌 {n}개로 교체할까요?	¿Reemplazar por {n} zooms automáticos?	Remplacer par {n} zooms automatiques ?
+替换画面|Replace	替換畫面	映像を変更	영상 교체	Reemplazar imagen	Remplacer l’image
+最后修改|Last modified	最後修改	更新日時	마지막 수정	Modificación	Modification
+最大化或还原|Maximize or restore	最大化或還原	最大化／元に戻す	최대화 또는 이전 크기로	Maximizar o restaurar	Agrandir ou restaurer
+最小化 / 恢复控制窗|Minimize / restore controls	最小化 / 還原控制視窗	操作パネルを最小化／復元	제어 창 최소화/복원	Minimizar / Restaurar controles	Réduire / Rétablir les commandes
+最小化|Hide	最小化	隠す	숨기기	Ocultar	Masquer
+最小化|Minimize	最小化	最小化	최소화	Minimizar	Réduire
+最小化到任务栏，点击 Recorduo 恢复|Minimize to the taskbar. Click Recorduo to restore.	最小化到工作列，按一下 Recorduo 即可還原	タスクバーに最小化。Recorduo をクリックして復元	작업 표시줄로 최소화합니다. Recorduo를 클릭하면 복원됩니다.	Minimizar a la barra de tareas. Haz clic en Recorduo para volver.	Réduire dans la barre des tâches. Cliquez sur Recorduo pour revenir.
+最小化时暂停保存普通键名。|Saving ordinary key names pauses while minimized.	最小化時暫停記錄一般鍵名。	最小化中は通常キー名の保存を停止します。	최소화하면 일반 키 이름 저장이 중지됩니다.	Al minimizar, se pausa el registro de teclas simples.	La mémorisation des touches simples est suspendue en mode réduit.
+最短停顿|Minimum	最短停頓	最短時間	최소 길이	Mínimo	Minimum
+最短停顿|Minimum pause	最短停頓	最短無音時間	최소 무음 길이	Pausa mínima	Pause minimale
+最近 30 天|Last 30 days	最近 30 天	過去 30 日間	최근 30일	Últimos 30 días	30 derniers jours
+最近 7 天|Last 7 days	最近 7 天	過去 7 日間	최근 7일	Últimos 7 días	7 derniers jours
+最近工程|Recent projects	最近的專案	最近のプロジェクト	최근 프로젝트	Proyectos recientes	Projets récents
+最近打开|Last opened	最近開啟	最近開いた順	최근 열어본 순	Última apertura	Ouverture
+未下载|Not downloaded	未下載	未ダウンロード	다운로드 안 됨	Sin descargar	Non téléchargé
+未找到文件|File missing	找不到檔案	ファイルが見つかりません	파일 없음	Archivo no encontrado	Fichier introuvable
+未检测到人声|No speech detected	未偵測到人聲	音声が検出されませんでした	음성이 감지되지 않았습니다	No se detectó voz	Aucune voix détectée
+未检测到可用设备，请检查连接。|No device available. Check the connection.	找不到可用的裝置，請檢查連線。	デバイスがありません。接続を確認してください。	사용할 수 있는 장치가 없습니다. 연결을 확인하세요.	No hay dispositivos disponibles. Comprueba la conexión.	Aucun périphérique disponible. Vérifiez la connexion.
+未检测到设备|No device available	未偵測到裝置	デバイス未検出	장치 없음	Sin dispositivos	Aucun périphérique
+未能写入，请重试|Save failed. Try again.	未能寫入，請重試	保存できません。再試行してください	저장하지 못했습니다. 다시 시도하세요	Error al guardar. Inténtalo de nuevo.	Échec de l’enregistrement. Réessayez.
+未识别到人声，已保留原字幕。|No speech. Captions unchanged.	未辨識出人聲，已保留原字幕。	音声が見つからないため字幕を維持しました。	음성이 없어 기존 자막을 유지했습니다.	Sin voz detectada. Subtítulos intactos.	Aucune voix détectée. Sous-titres inchangés.
+本地文件…|Local file…	本機檔案…	ローカルファイル…	로컬 파일…	Archivo local…	Fichier local…
+本地识别|Transcribing	本機辨識	文字起こし中	받아쓰기 중	Transcribiendo en local	Transcription locale
+本机检测到人声时自动压低配乐。|Lower music during speech.	在本機偵測到人聲時降低配樂音量。	声を検出すると音楽の音量を自動で下げます。	기기에서 음성을 감지하면 음악 볼륨을 자동으로 낮춥니다.	Baja la música al detectar voz en este equipo.	Atténue la musique quand une voix est détectée en local.
+本机识别混音，替换字幕可撤销。|Transcribe this mix. Undo to restore.	在本機辨識混音，取代字幕後可復原。	この端末でミックス音声を認識。字幕の置換は元に戻せます。	기기에서 믹스된 음성을 인식합니다. 자막 교체는 취소할 수 있습니다.	Transcribe la mezcla en local. Puedes recuperar los subtítulos anteriores.	Transcrit le mixage en local. Annulez pour rétablir les sous-titres.
+机械|Mechanical	機械	メカニカル	기계식	Mecánico	Mécanique
+构图|Framing	構圖	構図	구도	Encuadre	Cadrage
+柔和度|Softness	柔和度	柔らかさ	부드러움	Suavidad	Douceur
+柔度|Softness	柔和度	柔らかさ	부드러움	Suavidad	Douceur
+查看 {name} 的全部形态和 {n} 张录制原图|Browse {name} variants and {n} captured assets	檢視 {name} 的所有樣式和 {n} 張錄製原圖	{name} のバリエーションと録画時の画像 {n} 枚を表示	{name} 변형과 캡처 이미지 {n}개 보기	Ver variantes de {name} y {n} capturas	Voir les variantes de {name} et {n} captures
+标准|Standard	標準	標準	표준	Estándar	Standard
+标注|Annotations	標註	注釈	주석	Anotaciones	Annotations
+标注|Mark	標註	注釈	주석	Marca	Repère
+标注|Markup	標註	注釈	주석	Anotar	Annoter
+标注工具|Annotation tools	標註工具	注釈ツール	주석 도구	Herramientas de anotación	Outils d’annotation
+展开标注工具|Show annotation tools	展開標註工具	注釈ツールを表示	주석 도구 펼치기	Mostrar herramientas de anotación	Afficher les outils d’annotation
+收起标注工具|Hide annotation tools	收起標註工具	注釈ツールを隠す	주석 도구 접기	Ocultar herramientas de anotación	Masquer les outils d’annotation
+标注样式|Annotation style	標註樣式	注釈スタイル	주석 스타일	Estilo de anotación	Style d’annotation
+标注颜色|Annotation color	標註顏色	注釈の色	주석 색상	Color de anotación	Couleur d’annotation
+校验中…|Checking…	驗證中…	確認中…	확인 중…	Verificando…	Vérification…
+校验失败|Invalid file	驗證失敗	検証失敗	검증 실패	Archivo no válido	Fichier invalide
+校验模型|Checking model	驗證模型	モデルを確認中	모델 확인 중	Verificando modelo	Vérification du modèle
+校验模型|Verify model	驗證模型	モデルを検証	모델 검증	Verificar modelo	Vérifier le modèle
+样式预设|Styles	樣式預設	スタイル	스타일	Estilos	Styles
+椭圆|Ellipse	橢圓	楕円	타원	Elipse	Ellipse
+椭圆|Oval	橢圓	楕円	타원	Óvalo	Ovale
+模型不可用|Model unavailable	無法使用模型	モデルが使えません	모델 사용 불가	Modelo no disponible	Modèle indisponible
+模型已就绪|Model ready	模型已備妥	モデル準備完了	모델 준비 완료	Modelo listo	Modèle prêt
+模型缺失或校验失败，请重新下载。|Model missing or invalid. Download again.	找不到模型或驗證失敗，請重新下載。	モデルがないか無効です。再ダウンロードしてください。	모델이 없거나 올바르지 않습니다. 다시 다운로드하세요.	Falta el modelo o no es válido. Vuelve a descargarlo.	Modèle absent ou invalide. Téléchargez-le à nouveau.
+模糊|Blur	模糊	ぼかし	흐림	Desenfoque	Flou
+模糊程度|Blur strength	模糊程度	ぼかしの強さ	흐림 강도	Intensidad del desenfoque	Intensité du flou
+横拖调整，按住 Shift 微调，单击编辑|Drag, Shift for fine control, click to edit	左右拖曳調整，按住 Shift 微調，按一下編輯	横ドラッグで調整、Shift で微調整、クリックで編集	좌우로 끌어 조절, Shift로 미세 조절, 클릭하여 편집	Arrastra para ajustar, Mayús para afinar, clic para editar	Glissez pour régler, Maj pour affiner, clic pour modifier
+正在保存|Saving	正在儲存	保存中	저장 중	Guardando	Enregistrement
+正在准备录制…|Preparing…	正在準備錄製…	録画を準備中…	녹화 준비 중…	Preparando grabación…	Préparation de la capture…
+正在准备画面…|Preparing preview…	正在準備畫面…	プレビューを準備中…	미리보기 준비 중…	Preparando vista previa…	Préparation de l’aperçu…
+正在准备编辑器|Preparing editor	正在準備編輯器	エディタを準備中	편집기 준비 중	Preparando editor	Préparation de l’éditeur
+正在取消…|Cancelling…	正在取消…	キャンセル中…	취소 중…	Cancelando…	Annulation…
+正在处理，请稍候|Please wait for the current operation	正在處理，請稍候	処理中です。お待ちください	처리 중입니다. 잠시 기다려 주세요	Espera a que termine la operación	Veuillez attendre la fin de l’opération
+正在导出|Exporting	正在匯出	書き出し中	내보내는 중	Exportando	Export en cours
+正在恢复|Recovering	正在還原	復元中	복구 중	Recuperando	Récupération
+正在检查音轨…|Checking audio tracks…	正在檢查音軌…	音声トラックを確認中…	오디오 트랙 확인 중…	Verificando pistas de audio…	Vérification des pistes audio…
+正在读取…|Loading…	正在讀取…	読み込み中…	불러오는 중…	Cargando…	Chargement…
+正在读取画面…|Reading frame…	正在讀取畫面…	フレームを読み込み中…	프레임 읽는 중…	Leyendo fotograma…	Lecture de l’image…
+正在重新录制|Restarting	正在重新錄製	録画を再開中	다시 녹화하는 중	Reiniciando grabación	Reprise de la capture
+此处含点击、拖拽或输入，点击切换裁剪。|Contains recorded actions. Toggle cut.	此處有點選、拖曳或輸入操作。按一下切換剪除。	クリック、ドラッグ、入力があります。クリックでカットを切り替えます。	클릭, 드래그 또는 입력이 있습니다. 클릭하여 자르기를 전환하세요.	Hay acciones grabadas. Haz clic para alternar el corte.	Actions enregistrées. Cliquez pour activer ou retirer la coupe.
+此工程保留旧版平滑曲线。|This project retains the earlier Smooth curve.	這個專案保留了舊版的平滑曲線。	このプロジェクトでは旧版の滑らかな曲線を維持します。	이 프로젝트는 이전 버전의 부드러운 곡선을 유지합니다.	Este proyecto conserva la curva suave anterior.	Ce projet conserve l’ancienne courbe de lissage.
+此轨迹没有录制原图。|No original cursor images.	這段軌跡沒有原始游標圖示。	録画時のカーソル画像がありません。	이 트랙에는 녹화된 커서 원본이 없습니다.	Sin imágenes originales del cursor.	Aucune image d’origine du curseur.
+水平|Horizontal	水平	横	가로	Horizontal	Horizontal
+水平镜像|Mirror horizontally	水平翻轉	左右反転	좌우 반전	Reflejar horizontalmente	Miroir horizontal
+没有匹配的工程|No matching projects	沒有符合的專案	一致するプロジェクトなし	일치하는 프로젝트 없음	No hay proyectos coincidentes	Aucun projet correspondant
+没有可分析的人声轨道|No source audio	沒有可分析的人聲音軌	解析できる音声なし	분석할 음성 없음	Sin audio de voz para analizar	Aucune voix à analyser
+没有可分析的人声轨道。|No narration track available.	沒有可分析的人聲音軌。	解析できる音声トラックがありません。	분석할 음성 트랙이 없습니다.	No hay pista de voz para analizar.	Aucune piste vocale à analyser.
+没有可录制的屏幕|No display available	沒有可錄製的螢幕	録画できる画面がありません	녹화할 화면 없음	No hay pantallas para grabar	Aucun écran disponible
+没有可录制的窗口|No window available	沒有可錄製的視窗	録画できるウィンドウがありません	녹화할 창 없음	No hay ventanas para grabar	Aucune fenêtre disponible
+没有可用的运镜建议|No suggestions available	沒有可用的運鏡建議	ズームの提案はありません	추천할 카메라 이동 없음	Sin sugerencias de zoom	Aucune suggestion de zoom
+没有失效的工程|No missing projects	沒有遺失的專案	リンク切れはありません	누락된 프로젝트 없음	No faltan proyectos	Aucun projet manquant
+没有对应操作记录的音效不可用。|Sounds require recorded actions.	未記錄相關操作，無法使用對應音效。	操作の記録がない効果音は使えません。	해당 조작 기록이 없으면 효과음을 사용할 수 없습니다.	Los sonidos requieren acciones grabadas.	Les sons nécessitent des actions enregistrées.
+没有按键记录|No recorded shortcuts	沒有按鍵記錄	キー入力の記録なし	기록된 키 입력 없음	Sin teclas grabadas	Aucune touche enregistrée
+没有足够长的停顿|No long pauses	沒有足夠長的停頓	十分な長さの無音区間がありません	충분히 긴 무음 구간 없음	No hay pausas largas	Aucune pause assez longue
+沿用工程音效|Keep project sounds	沿用專案音效	プロジェクトの効果音を維持	프로젝트 효과음 유지	Conservar sonidos del proyecto	Conserver les sons du projet
+浅色|Light	淺色	ライト	라이트	Claro	Clair
+消散|Drift	消散	拡散	흩어짐	Dispersión	Dispersion
+涟漪|Ripple	漣漪	波紋	물결	Ondas	Ondes
+淡入淡出|Fade	淡入淡出	フェード	페이드	Fundido	Fondu
+深色|Dark	深色	ダーク	다크	Oscuro	Sombre
+添加图层  1/2|Add layers  1/2	新增圖層  1/2	レイヤー追加  1/2	레이어 추가  1/2	Añadir capas  1/2	Ajouter des calques  1/2
+添加图层  2/2|Add layers  2/2	新增圖層  2/2	レイヤー追加  2/2	레이어 추가  2/2	Añadir capas  2/2	Ajouter des calques  2/2
+添加图层|Add layer	新增圖層	レイヤー追加	레이어 추가	Añadir capa	Ajouter un calque
+添加图层|Add layers	新增圖層	レイヤー追加	레이어 추가	Añadir capas	Ajouter des calques
+添加字幕|Add caption	新增字幕	字幕を追加	자막 추가	Añadir subtítulo	Ajouter un sous-titre
+添加小窗|Add inset	新增小窗	小窓を追加	작은 창 추가	Añadir ventana	Ajouter une incrustation
+添加文字|Add text	新增文字	テキストを追加	텍스트 추가	Añadir texto	Ajouter du texte
+添加文字|Your text	新增文字	ここに入力	텍스트 입력	Tu texto	Votre texte
+添加自动运镜|Add auto zoom	新增自動運鏡	自動ズームを追加	자동 줌 추가	Añadir zoom auto	Ajouter un zoom auto
+添加镜头|Add zoom	新增鏡頭	ズームを追加	줌 추가	Añadir zoom	Ajouter un zoom
+清空此样式预设？|Clear this style preset?	要清除這個樣式預設嗎？	このスタイルプリセットを消去しますか？	이 스타일 프리셋을 지울까요?	¿Borrar este preajuste de estilo?	Effacer ce préréglage de style ?
+清空预设|Clear style	清除預設	プリセットを消去	프리셋 지우기	Borrar estilo	Effacer le style
+清除|Clear	清除	クリア	지우기	Borrar	Effacer
+清除区间|Clear range	清除區段	範囲を解除	구간 해제	Borrar intervalo	Effacer la plage
+清除快捷键|Clear shortcut	清除快速鍵	ショートカットを解除	단축키 지우기	Borrar atajo	Effacer le raccourci
+清除搜索|Clear search	清除搜尋	検索をクリア	검색 지우기	Borrar búsqueda	Effacer la recherche
+清除选区|Clear range	清除選取範圍	選択範囲を解除	선택 영역 해제	Quitar selección	Effacer la sélection
+渐变|Blend	漸層	グラデ	그라데이션	Degradado	Dégradé
+源视频未找到|The source video could not be found.	找不到來源影片。	元の動画が見つかりません。	원본 동영상을 찾을 수 없습니다.	No se encuentra el vídeo original.	La vidéo source est introuvable.
+滑动字幕|Sliding	滑動字幕	スライド字幕	슬라이드 자막	Deslizamiento	Défilement
+灰线为预设|Preset in gray	灰線代表預設值	灰色の線はプリセット	회색 선은 프리셋	Preajuste en gris	Préréglage en gris
+灵动岛|Island	動態島	アイランド	아일랜드	Isla dinámica	Îlot dynamique
+灵敏|Responsive	靈敏	高感度	민감하게	Ágil	Réactif
+点击 机械|Mechanical clicks	點按 · 機械	メカニカルクリック	기계식 클릭	Clics mecánicos	Clics mécaniques
+点击 经典|Classic clicks	點按 · 經典	クラシッククリック	클래식 클릭	Clics clásicos	Clics classiques
+点击关闭|Clicks off	按一下關閉	クリック音オフ	클릭음 끔	Clics sin sonido	Clics muets
+点击图像设置热点|Click to set hotspot	按一下圖片設定熱點	画像をクリックしてホットスポットを設定	이미지를 클릭하여 핫스폿 설정	Haz clic en la imagen para fijar el punto activo	Cliquez sur l’image pour définir le point actif
+点击按键修改，点击 × 清除。|Click a shortcut to change it or × to clear it.	按一下修改按鍵，按 × 清除。	キーをクリックして変更、× で解除します。	단축키를 클릭하여 변경하고 ×로 지우세요.	Haz clic en un atajo para editarlo o en × para borrarlo.	Cliquez sur un raccourci pour le modifier ou sur × pour l’effacer.
+点击效果|Click effects	點按效果	クリック効果	클릭 효과	Efectos de clic	Effets de clic
+点击时间定位，红色裁剪，绿色保留。|Tap time to seek. Red cuts, green keeps.	按一下時間定位，紅色剪除，綠色保留。	時刻をクリックして移動。赤はカット、緑は保持。	시간을 클릭해 이동합니다. 빨강은 자르기, 초록은 유지입니다.	Pulsa el tiempo para ir al punto. Rojo corta, verde conserva.	Cliquez sur le temps pour vous déplacer. Rouge pour couper, vert pour garder.
+点击文字即可在画面中心输入。聚光灯和玻璃放大可直接添加，其他工具在预览中绘制。|Click Text to type in the center. Click Spotlight or Glass Loupe to insert. Draw other marks in the preview.	按一下文字即可在畫面中央輸入。聚光燈和玻璃放大鏡可直接新增，其他工具請在預覽中繪製。	テキストをクリックすると画面中央に入力できます。スポットライトとガラスルーペはクリックで追加し、ほかのツールはプレビューに描画します。	텍스트를 클릭하면 화면 중앙에 입력할 수 있습니다. 스포트라이트와 유리 돋보기는 클릭하여 추가하고 나머지는 미리보기에서 그리세요.	Haz clic en Texto para escribir en el centro. Haz clic en Foco o Lupa para insertarlos. Dibuja las demás marcas en la vista previa.	Cliquez sur Texte pour écrire au centre. Cliquez sur Spot ou Loupe pour les insérer. Dessinez les autres annotations dans l’aperçu.
+点击设置热点|Set hotspot	按一下設定熱點	ホットスポットを設定	핫스폿 설정	Fijar punto activo	Définir le point actif
+点击邮箱写邮件，或复制邮箱地址。|Send an email or copy the address.	按一下信箱寫信，或複製信箱地址。	メールを送るか、アドレスをコピーできます。	메일을 보내거나 이메일 주소를 복사하세요.	Envía un correo o copia la dirección.	Envoyez un e-mail ou copiez l’adresse.
+点击音量|Click volume	點按音量	クリック音量	클릭음 볼륨	Volumen de clics	Volume des clics
+烧录字幕|Burn captions	燒錄字幕	字幕を焼き込む	자막 입히기	Incrustar subtítulos	Incruster les sous-titres
+热点|Hotspot	熱點	ホットスポット	핫스폿	Punto activo	Point actif
+片段|Clip	片段	クリップ	클립	Clip	Plan
+物理阴影|Physical shadow	物理陰影	物理シャドウ	물리 그림자	Sombra física	Ombre physique
+玻璃放大|Glass Loupe	玻璃放大鏡	ガラスルーペ	유리 돋보기	Lupa	Loupe
+玻璃放大|Glass loupe	玻璃放大鏡	ガラスルーペ	유리 돋보기	Lupa	Loupe
+生成字幕|Generate captions	產生字幕	字幕を生成	자막 생성	Generar subtítulos	Générer les sous-titres
+画布|Canvas	畫布	キャンバス	캔버스	Lienzo	Canevas
+画布与背景|Canvas	畫布與背景	キャンバスと背景	캔버스 및 배경	Lienzo y fondo	Canevas et fond
+画幅|Aspect	畫面比例	画角	화면비	Formato	Format
+画幅|Ratio	畫面比例	比率	비율	Proporción	Ratio
+画质|Quality	畫質	画質	화질	Calidad	Qualité
+画面放大时缩小|Shrink on zoom	畫面放大時縮小	ズーム時に縮小	확대 시 축소	Reducir al ampliar	Réduire lors du zoom
+界面缩放|Interface scale	介面縮放	表示倍率	화면 배율	Escala de interfaz	Échelle de l’interface
+留白|Padding	留白	余白	여백	Margen interior	Marge interne
+略过移动时的短暂样式变化，保留点击和稳定停留的指针。|Skip brief icon changes while moving. Keep deliberate clicks and sustained changes.	略過移動時短暫變化的游標樣式，保留按一下或停留時的樣式。	移動中の一瞬の変化を省き、クリック時や静止中のカーソルは残します。	이동 중 잠깐 바뀌는 모양은 건너뛰고 클릭하거나 머물 때의 커서는 유지합니다.	Ignora cambios breves del cursor al moverse. Conserva los clics y los cambios duraderos.	Ignore les brefs changements de curseur en mouvement. Conserve les clics et les changements durables.
+监听音量|Monitor volume	監聽音量	モニター音量	모니터링 볼륨	Volumen de escucha	Volume d’écoute
+直径|Diameter	直徑	直径	지름	Diámetro	Diamètre
+直线|Line	直線	直線	직선	Línea	Ligne
+相接的动画镜片会平滑移到下一处|Adjacent animated lenses glide together.	相鄰的動畫鏡片會平順移到下一個位置	連続するルーペは次の位置へ滑らかに移動します	이어지는 렌즈는 다음 위치로 부드럽게 이동합니다	Las lupas animadas contiguas se enlazan suavemente.	Les loupes animées successives s’enchaînent en douceur.
+真实光标|Real cursor	原始游標	実際のカーソル	실제 커서	Cursor real	Curseur réel
+知道了|OK	知道了	了解	확인	Entendido	Compris
+矩形|Rectangle	矩形	四角形	사각형	Rectángulo	Rectangle
+确定|OK	確定	OK	확인	Aceptar	OK
+确认删除|Delete	確認刪除	削除	삭제	Eliminar	Supprimer
+确认更新|Update	確認更新	更新	업데이트	Actualizar	Actualiser
+秒|seconds	秒	秒	초	segundos	secondes
+移动|Move	移動	移動	이동	Mover	Déplacer
+移动效果|Movement	移動效果	移動効果	이동 효과	Movimiento	Mouvement
+移至回收站|Move to Recycle Bin	移至資源回收筒	ごみ箱に移動	휴지통으로 이동	Mover a la papelera	Mettre à la corbeille
+移除小窗|Remove inset	移除小窗	小窓を削除	작은 창 제거	Quitar ventana	Retirer l’incrustation
+空位，点击保存|Empty · Click to save	尚未使用，按一下儲存	空き · クリックして保存	비어 있음 · 클릭하여 저장	Vacío · Clic para guardar	Vide · Cliquer pour enregistrer
+窗口|Window	視窗	ウィンドウ	창	Ventana	Fenêtre
+单击选择窗口，或按住拖到目标窗口|Click to choose a window or drag onto one	按一下選擇視窗，或按住拖曳到目標視窗	クリックしてウィンドウを選択するか、目的のウィンドウにドラッグ	클릭해서 창을 선택하거나 원하는 창으로 드래그하세요	Haz clic para elegir una ventana o arrastra hasta ella	Cliquez pour choisir une fenêtre ou faites glisser le pointeur dessus
+等待按键…|Press keys…	等待按鍵…	キーを入力…	키 입력 대기 중…	Pulsa las teclas…	Appuyez sur les touches…
+管理|Manage	管理	管理	관리	Gestionar	Gérer
+管理工程|Manage project	管理專案	プロジェクトを管理	프로젝트 관리	Gestionar proyecto	Gérer le projet
+箭头|Arrow	箭頭	矢印	화살표	Flecha	Flèche
+粘贴|Paste	貼上	貼り付け	붙여넣기	Pegar	Coller
+系统声音|System	系統聲音	システム音	시스템 소리	Sistema	Système
+系统声音|System audio	系統聲音	システム音声	시스템 오디오	Audio del sistema	Son système
+系统录音|System recording	系統錄音	システム録音	시스템 녹음	Grabación del sistema	Capture du son système
+系统音频中断|System audio lost	系統音訊中斷	システム音声の中断	시스템 오디오 끊김	Audio del sistema interrumpido	Son système interrompu
+紧凑|Compact	精簡	コンパクト	간결하게	Compacto	Compact
+紧凑轨道|Compact	精簡軌道	コンパクト表示	좁은 트랙	Pistas compactas	Pistes compactes
+纯色|Solid	單色	単色	단색	Color liso	Uni
+线宽|Stroke	線寬	線幅	선 굵기	Grosor	Épaisseur
+线条|Line	線條	線	선	Línea	Ligne
+终点|End	終點	終点	끝점	Fin	Fin
+经典|Classic	經典	クラシック	클래식	Clásico	Classique
+简洁|Clean	簡潔	シンプル	심플	Simple	Épuré
+纸白|Paper	紙白	白紙	흰 종이	Papel	Papier
+结束|Finish	結束	終了	종료	Finalizar	Terminer
+结束录制|Finish recording	結束錄製	録画を終了	녹화 종료	Finalizar grabación	Terminer la capture
+结束录制|Stop	結束錄製	録画停止	녹화 중지	Detener	Arrêter
+继续|Resume	繼續	再開	계속	Reanudar	Reprendre
+编辑字幕文字|Edit caption text	編輯字幕文字	字幕テキストを編集	자막 텍스트 편집	Editar subtítulo	Modifier le sous-titre
+编辑快捷键|Editor shortcuts	編輯快速鍵	編集ショートカット	편집 단축키	Atajos del editor	Raccourcis de l’éditeur
+编辑文字|Edit text	編輯文字	テキストを編集	텍스트 편집	Editar texto	Modifier le texte
+缩小时间轴|Zoom out	縮小時間軸	縮小	축소	Reducir	Zoom arrière
+缩小时间轴|Zoom timeline out	縮小時間軸	タイムラインを縮小	타임라인 축소	Reducir línea de tiempo	Zoom arrière sur la timeline
+缩放倍率|Magnification	縮放倍率	ズーム倍率	줌 배율	Aumento	Grossissement
+缩放响应曲线|Zoom response	縮放反應曲線	ズーム応答曲線	줌 응답 곡선	Respuesta del zoom	Réponse du zoom
+缩略图|Filmstrip	縮圖	サムネイル	썸네일	Miniaturas	Vignettes
+缩短 {removed} · 成片 {duration}|Removed {removed} · Final {duration}	縮短 {removed} · 成品 {duration}	短縮 {removed} · 完成 {duration}	단축 {removed} · 최종 {duration}	Recortado {removed} · Final {duration}	Retiré {removed} · Durée finale {duration}
+网格视图|Grid view	格狀檢視	グリッド表示	격자 보기	Vista de cuadrícula	Vue en grille
+置顶|Pin	釘選	ピン留め	고정	Fijar	Épingler
+置顶优先|Pinned first	釘選優先	ピン留めを優先	고정 항목 우선	Fijados primero	Épinglés en premier
+美化强度|Enhancement strength	美化強度	補正の強さ	보정 강도	Intensidad del retoque	Niveau de retouche
+羽化|Feather	羽化	ぼかし幅	페더	Calado	Contour progressif
+聚光灯|Spotlight	聚光燈	スポットライト	스포트라이트	Foco	Spot
+背景|Background	背景	背景	배경	Fondo	Fond
+背景不透明度|Background opacity	背景不透明度	背景の不透明度	배경 불투명도	Opacidad del fondo	Opacité du fond
+自动|Auto	自動	自動	자동	Auto	Auto
+自动保存失败，请手动保存|Auto-save failed. Save manually.	自動儲存失敗，請手動儲存	自動保存できません。手動で保存してください	자동 저장 실패. 직접 저장하세요	Error de autoguardado. Guarda manualmente.	Échec de la sauvegarde auto. Enregistrez manuellement.
+自动运镜|Auto camera	自動運鏡	自動カメラ	자동 카메라	Cámara auto	Caméra auto
+自动运镜|Auto zoom	自動運鏡	自動ズーム	자동 줌	Zoom auto	Zoom auto
+自动配色|Automatic contrast	自動配色	自動配色	자동 배색	Contraste automático	Contraste automatique
+自定义|Custom	自訂	カスタム	사용자 지정	Personalizado	Personnalisé
+自由比例|Free	自由比例	自由	자유 비율	Libre	Libre
+滚轮切换比例|Scroll to switch ratios	滾輪切換比例	ホイールで比率を変更	휠로 비율 변경	Rueda para cambiar la proporción	Molette pour changer le format
+色相|Hue	色相	色相	색조	Tono	Teinte
+虚化|Blur	虛化	ぼかし	흐림	Desenfoque	Flou
+虚线框|Dashed	虛線框	破線枠	점선 틀	Discontinuo	Pointillés
+虚线框|Dashed box	虛線框	破線枠	점선 상자	Marco discontinuo	Cadre en pointillés
+裁剪|Cut	剪除	カット	자르기	Cortar	Couper
+裁剪|Trim	修剪	トリミング	다듬기	Recortar	Rogner
+裁剪停顿|Trim pause	剪除停頓	無音をカット	무음 자르기	Recortar pausa	Couper la pause
+裁剪右侧|Trim end	修剪右側	右側をカット	오른쪽 자르기	Recortar final	Couper la fin
+裁剪左侧|Trim start	修剪左側	左側をカット	왼쪽 자르기	Recortar inicio	Couper le début
+裁剪画面|Crop	裁切畫面	切り抜き	화면 자르기	Recortar imagen	Recadrer
+裁剪画面|Crop source	裁切畫面	映像を切り抜く	원본 자르기	Recortar original	Recadrer la source
+裁剪画面|Crop video	裁切畫面	動画を切り抜く	동영상 자르기	Recortar vídeo	Recadrer la vidéo
+裁掉右侧|Trim end	剪除右側	右側を削除	오른쪽 제거	Recortar final	Couper la fin
+裁掉左侧|Trim start	剪除左側	左側を削除	왼쪽 제거	Recortar inicio	Couper le début
+覆盖为当前样式|Overwrite with current style	以目前樣式覆寫	現在のスタイルで上書き	현재 스타일로 덮어쓰기	Sobrescribir con el estilo actual	Remplacer par le style actuel
+视频|Video	影片	動画	동영상	Vídeo	Vidéo
+视频不足 2.2 秒，无法生成自动镜头|Auto camera needs at least 2.2 seconds	影片短於 2.2 秒，無法產生自動鏡頭	自動ズームには 2.2 秒以上の動画が必要です	자동 줌에는 2.2초 이상의 동영상이 필요합니다	El zoom automático necesita al menos 2,2 segundos	Le zoom auto nécessite au moins 2,2 secondes
+视频原声 · 全片|Video audio · full timeline	影片原音 · 全片	動画の元音声 · 全編	동영상 원음 · 전체	Audio original · Todo el vídeo	Son d’origine · Toute la vidéo
+视频原声|Source audio	影片原音	元の音声	원본 오디오	Audio original	Son d’origine
+视频片段|Video clip	影片片段	動画クリップ	동영상 클립	Clip de vídeo	Plan vidéo
+设备不可用，请重新选择。|Device unavailable. Choose another device.	無法使用這個裝置，請重新選擇。	デバイスが使えません。選び直してください。	장치를 사용할 수 없습니다. 다시 선택하세요.	Dispositivo no disponible. Elige otro.	Périphérique indisponible. Choisissez-en un autre.
+设置|Settings	設定	設定	설정	Ajustes	Réglages
+设置入点|Mark in	設定入點	イン点を設定	시작점 설정	Marcar entrada	Point d’entrée
+设置出点|Mark out	設定出點	アウト点を設定	종료점 설정	Marcar salida	Point de sortie
+试试镜头缩放、标注与剪辑|Explore zoom, markup and editing	試試鏡頭縮放、標註與剪輯	ズーム、注釈、カットを試してみましょう	줌과 주석, 편집을 사용해 보세요	Prueba el zoom, las anotaciones y el montaje	Explorez le zoom, les annotations et le montage
+语言|Language	語言	言語	언어	Idioma	Langue
+语音模型|Speech model	語音模型	音声認識モデル	음성 모델	Modelo de voz	Modèle vocal
+语音语言|Spoken language	語音語言	音声の言語	음성 언어	Idioma hablado	Langue parlée
+请从菜单选择要启用的设备。|Choose a device from the menu.	請從選單選擇要啟用的裝置。	メニューで使うデバイスを選んでください。	메뉴에서 사용할 장치를 선택하세요.	Elige un dispositivo en el menú.	Choisissez un périphérique dans le menu.
+请使用带原声或麦克风分轨的视频。|Use video with sound or a mic track.	請使用含原音或獨立麥克風音軌的影片。	元の音声かマイク音声がある動画を使ってください。	원음 또는 마이크 트랙이 있는 동영상을 사용하세요.	Usa un vídeo con sonido o con una pista de micrófono.	Utilisez une vidéo avec du son ou une piste micro.
+请先按 Ctrl+Enter 确认文字，或按 Esc 取消编辑|Press Ctrl+Enter to apply the text or Esc to cancel editing	請先按 Ctrl+Enter 確認文字，或按 Esc 取消編輯	Ctrl+Enter で文字を確定するか、Esc で編集を取り消してください	Ctrl+Enter로 텍스트를 적용하거나 Esc로 편집을 취소하세요	Pulsa Ctrl+Enter para aplicar el texto o Esc para cancelar la edición	Appuyez sur Ctrl+Entrée pour valider le texte ou Échap pour annuler
+请先校验所选模型|Verify the model first	請先驗證所選模型	先にモデルを検証してください	먼저 모델을 검증하세요	Verifica primero el modelo	Vérifiez d’abord le modèle
+请按下新快捷键，按 Esc 取消录入。|Press a new shortcut or Esc to cancel.	請按下新的快速鍵，按 Esc 取消設定。	新しいショートカットを入力。Esc でキャンセル。	새 단축키를 입력하세요. Esc로 취소합니다.	Pulsa el nuevo atajo o Esc para cancelar.	Saisissez le nouveau raccourci ou appuyez sur Échap pour annuler.
+请稍后再试|Please try again shortly	請稍後再試	しばらくしてから再試行してください	잠시 후 다시 시도하세요	Inténtalo de nuevo en unos momentos	Réessayez dans un instant
+请输入有效数字|Enter a valid number	請輸入有效數字	有効な数値を入力してください	올바른 숫자를 입력하세요	Introduce un número válido	Saisissez un nombre valide
+请选择个人工程目录|Save your project in a personal folder.	請將專案儲存到個人資料夾。	個人用フォルダーに保存してください。	개인 폴더에 저장하세요.	Guarda el proyecto en una carpeta personal.	Enregistrez le projet dans un dossier personnel.
+请选择录制来源|Select a source	請選擇錄製來源	録画対象を選んでください	녹화 소스를 선택하세요	Elige una fuente de grabación	Choisissez une source de capture
+请选择有效的本地 GGML 模型|Choose a valid local GGML model	請選擇有效的本機 GGML 模型	有効なローカル GGML モデルを選んでください	올바른 로컬 GGML 모델을 선택하세요	Elige un modelo GGML local válido	Choisissez un modèle GGML local valide
+请选择本地工程或视频|Choose a local Recorduo project or video.	請選擇本機專案或影片。	ローカルのプロジェクトまたは動画を選択してください。	로컬 프로젝트나 동영상을 선택하세요.	Elige un proyecto o vídeo local.	Sélectionnez un projet ou une vidéo locale.
+调整参数|Settings	調整參數	パラメータ調整	매개변수 조절	Parámetros	Paramètres
+质量|Mass	質量	質量	질량	Masa	Masse
+起点|Start	起點	始点	시작점	Inicio	Début
+距离|Distance	距離	距離	거리	Distancia	Distance
+跟随|Follow	跟隨	追従	추적	Seguir	Suivre
+跟随光标|Follow cursor	跟隨游標	カーソルを追従	커서 따라가기	Seguir cursor	Suivre le curseur
+跟随系统|System	跟隨系統	システム	시스템	Sistema	Système
+跟随速度|Response	跟隨速度	追従速度	반응 속도	Respuesta	Réactivité
+跟随速度|Tracking	跟隨速度	追従速度	추적 속도	Velocidad de seguimiento	Vitesse de suivi
+路径无效|The file path is invalid.	檔案路徑無效。	ファイルパスが無効です。	파일 경로가 잘못되었습니다.	La ruta del archivo no es válida.	Le chemin du fichier est invalide.
+跳到开头|Go to start	跳到開頭	先頭へ	처음으로	Ir al inicio	Aller au début
+跳到结尾|Go to end	跳到結尾	末尾へ	끝으로	Ir al final	Aller à la fin
+轨迹平滑|Smoothing	軌跡平滑	軌跡補正	경로 보정	Suavizado	Lissage
+轨道视图|Track view	軌道檢視	トラック表示	트랙 보기	Vista de pistas	Vue des pistes
+输入数值|Enter a value	輸入數值	数値を入力	값 입력	Introduce un valor	Saisissez une valeur
+输入时对准文字，光标移出安全区后跟随。|Tracks typing and follows outside the safe area.	輸入時對準文字，游標移出安全區後再跟隨。	入力中は文字に合わせ、カーソルがセーフエリアを出ると追従します。	입력 중에는 텍스트에 맞추고 커서가 안전 영역을 벗어나면 따라갑니다.	Sigue el texto al escribir y el cursor al salir de la zona segura.	Suit le texte à la saisie, puis le curseur hors de la zone de sécurité.
+边缘折射|Edge refraction	邊緣折射	縁の屈折	가장자리 굴절	Refracción del borde	Réfraction du bord
+过去 30 天内修改的工程|Modified in the last 30 days	過去 30 天內修改的專案	過去 30 日間に変更したプロジェクト	최근 30일간 수정한 프로젝트	Modificados en los últimos 30 días	Modifiés ces 30 derniers jours
+过去 7 天内修改的工程|Modified in the last 7 days	過去 7 天內修改的專案	過去 7 日間に変更したプロジェクト	최근 7일간 수정한 프로젝트	Modificados en los últimos 7 días	Modifiés ces 7 derniers jours
+过滤光标闪烁|Filter cursor flicker	濾除游標閃爍	カーソルのちらつきを抑制	커서 깜박임 방지	Filtrar parpadeo del cursor	Filtrer le scintillement du curseur
+运动模糊|Motion blur	動態模糊	モーションブラー	모션 블러	Desenfoque de movimiento	Flou de mouvement
+运动设置|Motion settings	動態設定	モーション設定	모션 설정	Ajustes de movimiento	Réglages du mouvement
+返回口播设置|Back to settings	返回口白設定	音声設定に戻る	음성 설정으로 돌아가기	Volver a ajustes de voz	Retour aux réglages de voix
+返回录制|Back	返回錄製	録画に戻る	녹화로 돌아가기	Volver	Retour
+返回录制工具栏|Back to recorder	返回錄製工具列	録画ツールバーに戻る	녹화 도구 모음으로 돌아가기	Volver a la barra de grabación	Retour aux commandes de capture
+返回重新录制|Back to capture	返回重錄	録画に戻る	녹화로 돌아가기	Volver a grabar	Retour à la capture
+还原|Reset	還原	戻す	복원	Restablecer	Réinitialiser
+还原原图|Restore	還原原圖	原画に戻す	원본 복원	Restaurar original	Rétablir l’original
+还没有保存的预设|No saved presets	尚未儲存任何預設	保存したプリセットはありません	저장된 프리셋 없음	No hay preajustes guardados	Aucun préréglage enregistré
+这个时间段内没有修改的工程|No projects modified in this period	這段期間沒有修改過的專案	この期間に更新したプロジェクトはありません	이 기간에 수정한 프로젝트가 없습니다	No se modificaron proyectos en este periodo	Aucun projet modifié sur cette période
+进入时长|Zoom in	進場時間	ズームイン時間	확대 시간	Duración de entrada	Durée d’entrée
+进出动画可延伸至图层外，短镜头保持原速。|Short shots keep the full transition speed.	進退場動畫可延伸到圖層之外，短鏡頭維持原速。	アニメーションはレイヤーの外にも続き、短いズームでも速度を保ちます。	애니메이션은 레이어 밖까지 이어져 짧은 줌도 속도가 유지됩니다.	La animación puede superar la capa. Los zooms breves mantienen su velocidad.	L’animation peut dépasser le calque. Les zooms courts gardent leur vitesse.
+进度|Zoom progress	進度	進行度	진행률	Progreso	Progression
+连接中|Starting	連線中	接続中	연결 중	Conectando	Connexion
+连接中…|Connecting…	連線中…	接続中…	연결 중…	Conectando…	Connexion…
+连接相邻镜头|Connect nearby zooms	連接相鄰鏡頭	隣り合うズームをつなぐ	인접한 줌 연결	Unir zooms cercanos	Relier les zooms proches
+连接间隔不超过此时长的镜头。|Connect shots separated by at most this duration.	連接間隔不超過此時間的鏡頭。	間隔がこの時間以内のズームをつなぎます。	간격이 이 시간 이하인 줌을 연결합니다.	Une zooms separados por este intervalo como máximo.	Relie les zooms séparés au plus par cette durée.
+退出时长|Zoom out	退場時間	ズームアウト時間	축소 시간	Duración de salida	Durée de sortie
+适应时间轴|Fit timeline	顯示完整時間軸	タイムライン全体を表示	타임라인 맞춤	Ajustar línea de tiempo	Ajuster la timeline
+选区|Range	選取範圍	範囲	범위	Intervalo	Plage
+选择位置并导出|Export to…	選擇位置並匯出	保存先を選んで書き出す	위치 선택 후 내보내기	Exportar a…	Exporter vers…
+选择可信的 GGML 模型|Choose a trusted GGML file	請選擇來源可信的 GGML 模型	信頼できる GGML モデルを選択	신뢰할 수 있는 GGML 모델 선택	Elige un modelo GGML de confianza	Choisissez un fichier GGML de confiance
+选择图片或视频作为摄像头小窗。|Choose an image or video for the inset.	選擇圖片或影片作為攝影機小窗。	カメラの小窓に使う画像か動画を選んでください。	작은 카메라 창에 쓸 이미지나 동영상을 선택하세요.	Elige una imagen o un vídeo para la ventana de cámara.	Choisissez une image ou une vidéo pour l’incrustation.
+选择录制来源|Select source	選擇錄製來源	録画対象を選択	녹화 소스 선택	Elegir fuente de grabación	Choisir la source de capture
+选择本地图片，最大 64 MiB、4000 万像素。|Choose a local image up to 64 MiB and 40 megapixels.	選擇本機圖片，上限 64 MiB、4,000 萬像素。	64 MiB、4000 万画素以下の画像を選択してください。	64MiB, 4천만 화소 이하의 로컬 이미지를 선택하세요.	Elige una imagen local de hasta 64 MiB y 40 megapíxeles.	Choisissez une image locale de 64 Mio et 40 mégapixels maximum.
+选择来源|Choose source	選擇來源	ソースを選択	소스 선택	Elegir fuente	Choisir la source
+选择设备|Choose device	選擇裝置	デバイスを選択	장치 선택	Elegir dispositivo	Choisir le périphérique
+拾取窗口 · 单击后选取或拖到窗口|Pick window · Click then select, or drag to a window	拾取視窗 · 按一下後選取或拖曳至視窗	ウィンドウ選択 · クリックして選択、またはドラッグ	창 선택 · 클릭한 뒤 선택하거나 창으로 드래그	Elegir ventana · Haz clic y elige o arrastra sobre ella	Choisir une fenêtre · Cliquez puis sélectionnez ou faites glisser
+右键选择设备|Right-click to choose a device	按右鍵選擇裝置	右クリックでデバイスを選択	우클릭하여 장치 선택	Clic derecho para elegir dispositivo	Clic droit pour choisir un périphérique
+拖动调整轨道顺序|Drag to reorder track	拖曳調整軌道順序	ドラッグしてトラックを並べ替える	드래그하여 트랙 순서 변경	Arrastra para reordenar la pista	Faire glisser pour réorganiser la piste
+透明 PNG · ≤512 × 512 · ≤2 MiB|PNG · ≤512 × 512 · ≤2 MiB	透明 PNG · ≤512 × 512 · ≤2 MiB	透過 PNG · ≤512 × 512 · ≤2 MiB	투명 PNG · ≤512 × 512 · ≤2 MiB	PNG transparente · ≤512 × 512 · ≤2 MiB	PNG transparent · ≤512 × 512 · ≤2 Mio
+逐词显现|Word reveal	逐詞顯現	単語ごとに表示	단어별 표시	Revelar por palabra	Apparition mot à mot
+逐词滑动|Word slide	逐詞滑動	単語ごとにスライド	단어별 슬라이드	Palabra a palabra	Mot par mot
+通用设置|General	一般設定	一般設定	일반 설정	General	Général
+配乐|Music	配樂	音楽	음악	Música	Musique
+配乐片段|Music clip	配樂片段	音楽クリップ	음악 클립	Clip de música	Extrait musical
+配乐自动避让人声|Auto-duck music	有人聲時降低配樂音量	声に合わせて音楽を下げる	음성에 맞춰 음악 줄이기	Atenuar música al hablar	Atténuer la musique sous la voix
+重做|Redo	取消復原	やり直す	다시 실행	Rehacer	Rétablir
+重命名|Rename	重新命名	名前を変更	이름 바꾸기	Renombrar	Renommer
+重录|Restart	重錄	録り直す	다시 녹화	Regrabar	Recommencer
+重新下载 Silero VAD（{size}）？|Redownload Silero VAD ({size})?	重新下載 Silero VAD（{size}）？	Silero VAD（{size}）を再ダウンロードしますか？	Silero VAD({size})를 다시 다운로드할까요?	¿Volver a descargar Silero VAD ({size})?	Retélécharger Silero VAD ({size}) ?
+重新下载|Download again	重新下載	再ダウンロード	다시 다운로드	Volver a descargar	Retélécharger
+重新录制|Restart	重新錄製	録り直す	다시 녹화	Volver a grabar	Recommencer
+重新录制|Restart recording	重新錄製	録画をやり直す	녹화 다시 시작	Reiniciar grabación	Relancer la capture
+重新选择文件|Locate file	重新選擇檔案	ファイルを再選択	파일 다시 선택	Localizar archivo	Localiser le fichier
+重新链接|Relink	重新連結	再リンク	다시 연결	Revincular	Relier
+重置|Reset	重設	リセット	초기화	Restablecer	Réinitialiser
+重置弹簧|Reset spring	重設彈簧	ばねをリセット	스프링 초기화	Restablecer resorte	Réinitialiser le ressort
+重试预览|Retry preview	重試預覽	プレビューを再試行	미리보기 재시도	Reintentar vista previa	Relancer l’aperçu
+键盘|Typing	鍵盤	キー入力	키보드	Teclado	Clavier
+键盘关闭|Typing off	關閉按鍵音	キー入力音オフ	키보드 소리 끔	Teclado en silencio	Clavier muet
+键盘快捷键|Keyboard shortcuts	鍵盤快速鍵	キーボードショートカット	키보드 단축키	Atajos de teclado	Raccourcis clavier
+键盘输入|Typing	鍵盤輸入	キー入力	키보드 입력	Escritura	Saisie
+键盘音量|Typing volume	鍵盤音量	キー入力音量	입력음 볼륨	Volumen del teclado	Volume du clavier
+镜头 {}|Zoom {}	鏡頭 {}	ズーム {}	줌 {}	Zoom {}	Zoom {}
+镜头|Camera	鏡頭	カメラ	카메라	Cámara	Caméra
+镜头|Zoom	鏡頭	ズーム	줌	Zoom	Zoom
+镜头运动模糊|Camera blur	鏡頭動態模糊	カメラのモーションブラー	카메라 모션 블러	Desenfoque de cámara	Flou de caméra
+镜头连接间隔|Max gap between zooms	鏡頭連接間隔	ズームの接続間隔	줌 연결 간격	Intervalo máx. entre zooms	Écart max. entre zooms
+长度|Length	長度	長さ	길이	Longitud	Longueur
+阴影|Shadow	陰影	影	그림자	Sombra	Ombre
+阴影柔和度|Shadow softness	陰影柔和度	影の柔らかさ	그림자 부드러움	Suavidad de sombra	Douceur de l’ombre
+阴影距离|Shadow distance	陰影距離	影の距離	그림자 거리	Distancia de sombra	Distance de l’ombre
+阻尼|Damping	阻尼	減衰	감쇠	Amortiguación	Amortissement
+阻尼比 {ratio:.2}|Damping ratio {ratio:.2}	阻尼比 {ratio:.2}	減衰比 {ratio:.2}	감쇠비 {ratio:.2}	Factor de amortiguación {ratio:.2}	Taux d’amortissement {ratio:.2}
+隐藏停记|Hide = off	隱藏時停記	非表示で記録停止	숨기면 기록 중지	Pausa al ocultar	Pause si masqué
+静帧模糊|Blur when paused	靜態影格模糊	一時停止中もぼかす	일시 중지 시 흐림	Desenfoque en pausa	Flou en pause
+静音|Mute	靜音	ミュート	음소거	Silenciar	Couper le son
+静音|Muted	靜音	ミュート中	음소거됨	Silenciado	Son coupé
+音轨音量|Track volume	音軌音量	トラック音量	트랙 볼륨	Volumen de pista	Volume de piste
+音频|Audio	音訊	音声	오디오	Audio	Audio
+音频仅在本机处理。|Audio stays on this device.	音訊僅在本機處理。	音声はこの端末でのみ処理します。	오디오는 이 기기에서만 처리합니다.	El audio se procesa solo en este equipo.	Le son est traité uniquement sur cet appareil.
+音频设备未就绪，请稍候或切换设备。|Wait for audio or choose another device.	音訊裝置尚未就緒，請稍候或切換裝置。	音声デバイスを準備中です。待つか、別のデバイスを選んでください。	오디오 장치가 준비될 때까지 기다리거나 다른 장치를 선택하세요.	Espera a que el audio esté listo o cambia de dispositivo.	Attendez que le son soit prêt ou changez de périphérique.
+顶部居中|Top center	頂部置中	上中央	상단 중앙	Arriba, al centro	En haut au centre
+顶部边距|Top margin	頂端邊距	上の余白	상단 여백	Margen superior	Marge supérieure
+项目名称|Project name	專案名稱	プロジェクト名	프로젝트 이름	Nombre	Nom du projet
+预览不可用|Preview unavailable	無法預覽	プレビューできません	미리보기 사용 불가	Vista previa no disponible	Aperçu indisponible
+预览分辨率|Preview resolution	預覽解析度	プレビュー解像度	미리보기 해상도	Resolución de vista previa	Résolution de l’aperçu
+预览剪辑|Review	預覽剪輯	編集を確認	편집 검토	Revisar cortes	Vérifier les coupes
+预览区域|Preview area	預覽區域	プレビュー領域	미리보기 영역	Área de vista previa	Zone d’aperçu
+预览安全区|Show safe area	預覽安全區	セーフエリアを表示	안전 영역 표시	Mostrar zona segura	Afficher la zone de sécurité
+预览帧率|Preview frame rate	預覽影格率	プレビューフレームレート	미리보기 프레임률	Fotogramas/s de vista previa	Cadence de l’aperçu
+预览设置|Preview	預覽設定	プレビュー設定	미리보기 설정	Vista previa	Aperçu
+预览静音|Mute preview	預覽靜音	プレビューをミュート	미리보기 음소거	Silenciar vista previa	Couper le son de l’aperçu
+预览音量，不影响导出|Monitor volume, does not affect export	預覽音量，不影響匯出結果	モニター音量。書き出しには影響しません	모니터링 볼륨은 내보내기에 영향을 주지 않습니다	El volumen de escucha no afecta a la exportación	Le volume d’écoute n’affecte pas l’export
+预设|Presets	預設	プリセット	프리셋	Ajustes	Styles
+预设名称|Preset name	預設名稱	プリセット名	프리셋 이름	Nombre del preajuste	Nom du préréglage
+预设已更新，请重新打开。|Presets have changed. Reopen the panel.	預設已更新，請重新開啟。	プリセットが更新されました。パネルを開き直してください。	프리셋이 변경되었습니다. 패널을 다시 여세요.	Los preajustes han cambiado. Vuelve a abrir el panel.	Préréglages modifiés. Rouvrez le panneau.
+颜色|Color	顏色	色	색상	Color	Couleur
+饱和度与亮度|Saturation and brightness	飽和度與亮度	彩度と明度	채도 및 밝기	Saturación y brillo	Saturation et luminosité
+首次下载|Download	首次下載	初回ダウンロード	첫 다운로드	Descargar	Télécharger
+首次开启下载 Silero VAD（{size}）|First download: Silero VAD ({size})	首次開啟時下載 Silero VAD（{size}）	初回使用時に Silero VAD（{size}）をダウンロード	처음 켤 때 Silero VAD({size}) 다운로드	Primera descarga: Silero VAD ({size})	Premier téléchargement : Silero VAD ({size})
+高度|Height	高度	高さ	높이	Altura	Hauteur
+高画质|High	高畫質	高画質	고화질	Alta	Haute
+高精度|Accurate	高精度	高精度	고정밀	Preciso	Précis
+麦克风 · 全片|Microphone · full timeline	麥克風 · 全片	マイク · 全編	마이크 · 전체	Micrófono · Todo el vídeo	Micro · Toute la vidéo
+麦克风|Mic	麥克風	マイク	마이크	Micro	Micro
+麦克风|Microphone	麥克風	マイク	마이크	Micrófono	Microphone
+麦克风中断|Mic interrupted	麥克風中斷	マイクの中断	마이크 끊김	Micrófono interrumpido	Micro interrompu
+麦克风人声美化|Enhance microphone	麥克風人聲增強	マイクの音声を補正	마이크 음성 향상	Mejorar voz del micrófono	Améliorer la voix du micro
+麦克风和系统音中断|Mic + system lost	麥克風與系統音訊中斷	マイクとシステム音声の中断	마이크 및 시스템 소리 끊김	Micrófono y sistema interrumpidos	Micro et son système interrompus
+麦克风录音|Microphone recording	麥克風錄音	マイク録音	마이크 녹음	Grabación de micrófono	Enregistrement micro
+默认|Default	預設	既定	기본값	Predeterminado	Par défaut
+默认保留含点击、拖拽或输入的停顿。|Keep pauses with recorded actions.	預設保留含點選、拖曳或輸入操作的停頓。	クリック、ドラッグ、入力のある無音区間は既定で残します。	클릭, 드래그, 입력이 있는 무음 구간은 기본적으로 유지합니다.	Se conservan por defecto las pausas con clics, arrastres o escritura.	Les pauses avec clics, glissements ou saisie sont conservées par défaut.
+鼠标点击|Mouse clicks	滑鼠點按	マウスクリック	마우스 클릭	Clics del ratón	Clics de souris
+＋ 导入图片|＋ Import image	＋ 匯入圖片	＋ 画像を読み込む	＋ 이미지 가져오기	＋ Importar imagen	＋ Importer une image
+＋ 导入音频|＋ Import audio	＋ 匯入音訊	＋ 音声を読み込む	＋ 오디오 가져오기	＋ Importar audio	＋ Importer du son
+＋ 添加镜头|＋ Add zoom	＋ 新增鏡頭	＋ ズームを追加	＋ 줌 추가	＋ Añadir zoom	＋ Ajouter un zoom
+跟随全局|Use global	跟隨全域	全体に合わせる	전체 설정	Usar global	Réglages globaux
+添加画面|Add source	新增畫面	映像を追加	소스 추가	Añadir fuente	Ajouter une source
+本段摄像头|Clip camera	片段攝影機	クリップのカメラ	클립 카메라	Cámara del clip	Caméra du clip
+本段使用全局摄像头设置|Use project camera settings for this clip	此片段使用專案的攝影機設定	このクリップにプロジェクトのカメラ設定を使う	이 클립에 프로젝트 카메라 설정 사용	Usar los ajustes de cámara del proyecto en este clip	Appliquer les réglages de caméra du projet à ce clip
+摄像头全屏|Full camera	攝影機全螢幕	カメラ全画面	카메라 전체 화면	Solo cámara	Caméra seule
+分屏|Split view	分割畫面	分割表示	분할 화면	Vista dividida	Écran partagé
+画中画|Overlay	子母畫面	ピクチャインピクチャ	화면 속 화면	Superposición	Incrustation
+仅屏幕|Screen only	僅螢幕	画面のみ	화면만	Solo pantalla	Écran seul
+摄像头在左侧|Camera on left	攝影機靠左	カメラを左に配置	카메라를 왼쪽에 배치	Cámara a la izquierda	Caméra à gauche
+摄像头宽度|Camera width	攝影機寬度	カメラの幅	카메라 너비	Ancho de cámara	Largeur de la caméra
+自定义位置|Custom position	自訂位置	任意の位置	사용자 지정 위치	Posición personalizada	Position personnalisée
+格式|Format	格式	形式	형식	Formato	Format
+已用时间|Elapsed	已用時間	経過時間	경과 시간	Transcurrido	Temps écoulé
+视频时长|Duration	影片長度	動画の長さ	동영상 길이	Duración	Durée
+正在准备导出|Preparing export	正在準備匯出	書き出しを準備中	내보내기 준비 중	Preparando la exportación	Préparation de l’export
+正在处理音频|Processing audio	正在處理音訊	音声を処理中	오디오 처리 중	Procesando el audio	Traitement audio
+正在准备编码器|Preparing encoder	正在準備編碼器	エンコーダーを準備中	인코더 준비 중	Preparando el codificador	Préparation de l’encodeur
+正在渲染画面|Rendering video	正在算繪影片	映像をレンダリング中	동영상 렌더링 중	Renderizando el vídeo	Rendu de la vidéo
+正在写入文件|Finalizing file	正在寫入檔案	ファイルを保存中	파일 저장 중	Finalizando el archivo	Finalisation du fichier
+正在处理|Processing	正在處理	処理中	처리 중	Procesando	Traitement en cours
+AI 超分辨率|AI super resolution	AI 超解析度	AI 超解像	AI 초해상도	Superresolución con IA	Super-résolution par IA
+画面超分辨率|Video super resolution	畫面超解析度	映像の超解像	영상 초해상도	Superresolución de vídeo	Super-résolution vidéo
+光标超分辨率|Cursor super resolution	游標超解析度	カーソルの超解像	커서 초해상도	Superresolución del cursor	Super-résolution du curseur
+首次启用时按需下载模型。|The model downloads on first use.	首次啟用時下載模型。	初回使用時にモデルをダウンロードします。	처음 사용할 때 모델을 다운로드합니다.	El modelo se descarga al usarlo por primera vez.	Le modèle se télécharge à la première utilisation.
+放大时增强暂停预览与导出。播放和拖动时使用原画面。|Enhance zooms when paused or exporting. Playback and scrubbing use the original frames.	放大時增強暫停預覽與匯出。播放和拖曳時使用原畫面。	一時停止と書き出し時に拡大部分を鮮明にします。再生中とスクラブ中は元の映像を表示します。	일시 정지 및 내보내기 시 확대 부분을 선명하게 합니다. 재생 및 스크러빙 중에는 원본을 표시합니다.	Mejora el zoom en pausa y al exportar. Al reproducir o arrastrar el cabezal, se usa la imagen original.	Les zooms sont améliorés en pause et à l’export. La lecture et le défilement utilisent les images d’origine.
+仅增强「真实光标」中的录制原图。|Enhance recorded icons only when Real cursor is enabled.	僅在開啟「原始游標」時增強錄製的原圖。	「実際のカーソル」がオンの場合のみ、記録したアイコンを鮮明にします。	실제 커서를 켰을 때 녹화된 아이콘만 선명하게 합니다.	Solo mejora los iconos grabados si está activado el cursor real.	Améliore uniquement les icônes enregistrées lorsque le curseur réel est activé.
+优先使用 RTX，无法使用时切换到通用 AI。|Use RTX when available, otherwise use the general AI model.	優先使用 RTX，無法使用時切換到通用 AI。	RTX を優先し、利用できない場合は汎用 AI に切り替えます。	RTX를 우선 사용하며, 지원되지 않으면 범용 AI로 전환합니다.	Usa RTX si está disponible. En caso contrario, usa IA general.	Utilise RTX si disponible, sinon le modèle d’IA général.
+通用 AI|General AI	通用 AI	汎用 AI	범용 AI	IA general	IA générale
+使用通用 AI 增强画面。|Use the general AI model for video.	使用通用 AI 增強畫面。	汎用 AI で映像を鮮明にします。	범용 AI로 영상을 선명하게 합니다.	Usa el modelo de IA general para el vídeo.	Utilise le modèle d’IA général pour la vidéo.
+重试|Retry	重試	再試行	다시 시도	Reintentar	Réessayer
+上次画面增强 · RTX|Last video enhancement · RTX	上次畫面增強 · RTX	前回の映像処理 · RTX	최근 영상 처리 · RTX	Última mejora · RTX	Dernier traitement · RTX
+上次画面增强 · 通用 AI|Last video enhancement · General AI	上次畫面增強 · 通用 AI	前回の映像処理 · 汎用 AI	최근 영상 처리 · 범용 AI	Última mejora · IA general	Dernier traitement · IA générale
+RTX 不可用，已切换到通用 AI|RTX unavailable. Using general AI.	RTX 無法使用，已切換到通用 AI	RTX 非対応のため汎用 AI を使用中	RTX 미지원 · 범용 AI 사용 중	RTX no disponible. Se usa IA general.	RTX indisponible. IA générale activée.
+正在加载模型…|Loading model…	正在載入模型…	モデルを読み込み中…	모델 불러오는 중…	Cargando el modelo…	Chargement du modèle…
+显存不足或设备不兼容，使用原画面|GPU or memory unavailable. Using original video.	顯示卡或記憶體不足，使用原始畫面	GPU またはメモリ不足のため元の映像を使用します	GPU 또는 메모리 부족으로 원본 영상 사용	GPU o memoria no disponibles. Vídeo original.	GPU ou mémoire indisponible. Vidéo d’origine.

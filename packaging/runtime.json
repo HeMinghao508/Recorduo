@@ -1,0 +1,94 @@
+[
+  {
+    "url": "https://www.gyan.dev/ffmpeg/builds/packages/ffmpeg-9.1-essentials_build.zip",
+    "sha256": "b9bbbb3acece000cbeec994f856649354e52c773807841e78908374b24d658fd",
+    "files": [
+      {
+        "entry": "ffmpeg-9.1-essentials_build/bin/ffmpeg.exe",
+        "file": "ffmpeg/ffmpeg.exe",
+        "sha256": "ed8f66cb877087a96f5bbb40a2944f0e764f2ad8870d5cb647360d912e62bc07",
+        "bytes": 110590976
+      },
+      {
+        "entry": "ffmpeg-9.1-essentials_build/bin/ffprobe.exe",
+        "file": "ffmpeg/ffprobe.exe",
+        "sha256": "df0199f606faa88e9ad192732a7c3987acfb647663534c297772e17730611a08",
+        "bytes": 110374912
+      },
+      {
+        "entry": "ffmpeg-9.1-essentials_build/LICENSE",
+        "file": "ffmpeg/LICENSE",
+        "sha256": "8ceb4b9ee5adedde47b31e975c1d90c73ad27b6b165a1dcd80c7c545eb65b903",
+        "bytes": 35147
+      },
+      {
+        "entry": "ffmpeg-9.1-essentials_build/README.txt",
+        "file": "ffmpeg/README.txt",
+        "sha256": "693a04eb542211fceb84169b073578311c0fed751d716ff90806e0818c71e780",
+        "bytes": 43002
+      }
+    ],
+    "bytes": 119467219,
+    "delivery": "first-run"
+  },
+  {
+    "url": "https://api.nuget.org/v3-flatcontainer/microsoft.ml.onnxruntime/1.32.0/microsoft.ml.onnxruntime.1.32.0.nupkg",
+    "sha256": "a9150bc2992cbbb6722070da9910e1ffa989a8bfc67bdd5bb8e745ca755641db",
+    "files": [
+      {
+        "entry": "runtimes/win-x64/native/onnxruntime.dll",
+        "file": "Speech/onnxruntime.dll",
+        "sha256": "348c3d29d6995eee37e3451825eaddb7ea7400be3afda6ca2286b12bc775f042",
+        "bytes": 20602168
+      }
+    ],
+    "bytes": 184391411,
+    "delivery": "bundled"
+  },
+  {
+    "url": "https://api.nuget.org/v3-flatcontainer/skiasharp.nativeassets.win32/3.119.4/skiasharp.nativeassets.win32.3.119.4.nupkg",
+    "sha256": "5a5698b1b4e1fdc9ffe9868df6874db5fa69f21a4de76ba71a01a542e9b43391",
+    "files": [
+      {
+        "entry": "runtimes/win-x64/native/libSkiaSharp.dll",
+        "file": "SceneCompat/libSkiaSharp.dll",
+        "sha256": "7dec3ba900ab353491e6446f0083739924c6f8dd668832e2f09d38ebffdbbe1c",
+        "bytes": 11628896
+      }
+    ],
+    "bytes": 76963437,
+    "delivery": "first-run"
+  },
+  {
+    "url": "https://api.nuget.org/v3-flatcontainer/whisper.net.runtime/1.9.1/whisper.net.runtime.1.9.1.nupkg",
+    "sha256": "b5224f0dad44d5eb8233e5d83f4333a8a3fccadc77095f50f361f06d65e0736b",
+    "files": [
+      {
+        "entry": "build/win-x64/ggml-base-whisper.dll",
+        "file": "Speech/ggml-base-whisper.dll",
+        "sha256": "e6c362421b6d5a5c1b52341f88d3d72764de29f05141748cc3faad2f6348063f",
+        "bytes": 636928
+      },
+      {
+        "entry": "build/win-x64/ggml-cpu-whisper.dll",
+        "file": "Speech/ggml-cpu-whisper.dll",
+        "sha256": "480a23afc6deea301c5cda66cf462fa2f2eb7ff9bca63b8f4f933a0e8dc5d4dd",
+        "bytes": 782848
+      },
+      {
+        "entry": "build/win-x64/ggml-whisper.dll",
+        "file": "Speech/ggml-whisper.dll",
+        "sha256": "2e0ac238c2bc178a5c1f09b3bde2421904b191bce1cc1c13dc64309ca3b9cb36",
+        "bytes": 67072
+      },
+      {
+        "entry": "build/win-x64/whisper.dll",
+        "file": "Speech/whisper.dll",
+        "sha256": "07ec2fac4946005ba7380f2c2e9ccfa3ad23007592d074aa698ed5df6bfb4938",
+        "bytes": 484864
+      }
+    ],
+    "bytes": 18482556,
+    "delivery": "bundled"
+  }
+]

@@ -1,0 +1,13 @@
+[package]
+license = "MIT"
+name = "mio-nvenc"
+version = "0.1.0"
+publish = false
+edition = "2024"
+
+[dependencies]
+mio-gpu = { path = "../gpu" }
+windows = { version = "0.62", features = ["Win32_Foundation","Win32_Graphics_Direct3D11"] }
+
+[build-dependencies]
+sha2 = "0.10"

@@ -1,0 +1,14 @@
+[package]
+license = "MIT"
+name="mio-runtime"
+version="0.1.0"
+edition="2024"
+publish=false
+
+[dependencies]
+mio-request={path="../request"}
+getrandom="0.4"
+sha2="0.10"
+zip={version="6",default-features=false,features=["deflate-flate2-zlib-rs"]}
+windows-sys={version="0.61",features=["Win32_Storage_FileSystem","Win32_Foundation"]}
+

@@ -1,0 +1,29 @@
+#define AS_STRING_IMPL(value) #value
+#define AS_STRING(value) AS_STRING_IMPL(value)
+
+1 ICON "../../Program/Recorduo.ico"
+1 24 "recorduo.manifest"
+
+1 VERSIONINFO
+FILEVERSION APP_VERSION_NUM
+PRODUCTVERSION APP_VERSION_NUM
+FILEOS 0x40004
+FILETYPE 1
+BEGIN
+    BLOCK "StringFileInfo"
+    BEGIN
+        BLOCK "040904B0"
+        BEGIN
+            VALUE "FileDescription", "Recorduo"
+            VALUE "FileVersion", AS_STRING(APP_VERSION_TEXT)
+            VALUE "InternalName", "Recorduo"
+            VALUE "OriginalFilename", "Recorduo.exe"
+            VALUE "ProductName", "Recorduo"
+            VALUE "ProductVersion", AS_STRING(APP_VERSION_TEXT)
+        END
+    END
+    BLOCK "VarFileInfo"
+    BEGIN
+        VALUE "Translation", 0x0409, 1200
+    END
+END

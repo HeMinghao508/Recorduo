@@ -1,0 +1,23 @@
+[package]
+license = "MIT"
+name = "mio-transcription"
+version = "0.1.0"
+edition = "2024"
+publish = false
+
+[dependencies]
+mio-core = { path = "../core" }
+mio-audio = { path = "../audio" }
+mio-media = { path = "../media" }
+mio-export = { path = "../export" }
+mio-pointer = { path = "../pointer" }
+mio-captions = { path = "../captions" }
+serde_json = { version = "1", features = ["float_roundtrip"] }
+sha2 = "0.10"
+uuid = {version = "1", features = ["v4"]}
+
+[target.'cfg(windows)'.dependencies]
+mio-request = { path = "../request" }
+windows-sys = { version = "0.61", features = ["Win32_System_LibraryLoader","Win32_Foundation"] }
+
+

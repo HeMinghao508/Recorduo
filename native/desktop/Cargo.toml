@@ -1,0 +1,52 @@
+[package]
+license = "MIT"
+name = "recorduo-desktop"
+version = "0.1.0"
+edition = "2024"
+publish = false
+
+[features]
+ui-check = []
+motion-probe = ["windows-sys/Win32_System_ProcessStatus"]
+acceptance = ["windows-sys/Win32_System_Diagnostics_ProcessSnapshotting"]
+first-run = []
+capture-check = ["mio-capture/generated-audio"]
+
+[[test]]
+name = "recorder_hud"
+path = "src/recorder_hud.rs"
+harness = false
+required-features = ["capture-check"]
+
+[dependencies]
+macstyle-ui-native = { path = "../../shared/macstyle-native" }
+windows-numerics = "0.3"
+windows-core = "0.62.2"
+windows = {version="0.62",features=["Win32_System_Com","Win32_System_Ole","Win32_System_Variant","Win32_UI_Accessibility","Win32_UI_Shell","Win32_UI_Shell_Common","Win32_UI_WindowsAndMessaging","Win32_Graphics_Direct2D_Common","Win32_Graphics_Direct2D","Win32_Graphics_DirectWrite","Win32_Graphics_DirectComposition","Win32_Graphics_Direct3D11","Win32_Graphics_Direct3D","Win32_Graphics_Dxgi_Common","Win32_Graphics_Gdi","Win32_Graphics_Dwm","Win32_System_WinRT","Win32_System_WinRT_Graphics_Capture","Win32_System_WinRT_Direct3D11","Graphics_Capture","Graphics_DirectX_Direct3D11","Foundation"]}
+mio-runtime = { path = "../crates/runtime" }
+mio-capture = { path = "../crates/capture" }
+getrandom="0.4"
+sha2="0.10"
+png="0.18"
+same-file="1"
+mio-transcription={path="../crates/transcription"}
+serde = {version = "1", features = ["derive"]}
+serde_json = {version = "1",features=["float_roundtrip"]}
+windows-sys = {version="0.61",features=["Win32_System_LibraryLoader","Win32_System_Registry","Win32_UI_Shell","Win32_System_ProcessStatus","Win32_Graphics_Gdi","Win32_UI_Controls","Win32_UI_Input_Ime","Win32_Security","Win32_System_Threading","Win32_Storage_FileSystem","Win32_System_SystemInformation","Win32_UI_Shell_Common","Win32_System_Com","Win32_UI_WindowsAndMessaging","Win32_UI_Input_KeyboardAndMouse","Win32_UI_HiDpi"]}
+mio-core = { path = "../crates/core" }
+mio-gpu = { path = "../crates/gpu" }
+mio-nvenc = { path = "../crates/nvenc" }
+mio-media = { path = "../crates/media" }
+mio-captions = {path="../crates/captions"}
+mio-pointer = {path="../crates/pointer"}
+
+mio-player={path="../crates/player",features=["desktop-native"]}
+mio-export={path="../crates/export"}
+mio-audio={path="../crates/audio"}
+mio-listener={path="../crates/listener"}
+
+mio-scene={path="../crates/scene"}
+mio-skia={path="../crates/skia"}
+
+[dev-dependencies]
+windows-sys = {version="0.61", features=["Win32_System_StationsAndDesktops","Win32_Security_Authorization","Win32_System_Memory","Win32_Graphics_Gdi"]}

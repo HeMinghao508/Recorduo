@@ -1,0 +1,1938 @@
+{
+  "source": "MioStudio 0.7.70",
+  "sources": [
+    {
+      "name": "CursorGlyphs.cs",
+      "sha256": "492225C64B2BE44EABC6457736C75EC9F29EC0B067D2B24C048CD040C0FAD114"
+    },
+    {
+      "name": "CursorCatalog.cs",
+      "sha256": "1E0C71CC1B9A14F1ED48FABBFBBBFBDD8AB39076BDB1C755E0EE6731CDF62FBC"
+    }
+  ],
+  "density": 8,
+  "storage": "BGRA8888 premultiplied, raw deflate per sprite",
+  "sha256": "CC717F1A2C90FDF35014E3B039812688C27986BC26D7034BD27B342BF373BD38",
+  "sprites": [
+    {
+      "style": "macos",
+      "shape": "arrow",
+      "shadow": false,
+      "offset": 0,
+      "length": 3969,
+      "w": 184,
+      "h": 272,
+      "rect": [
+        -2.55,
+        -1.5695853,
+        20.45,
+        32.430416
+      ],
+      "sha256": "F763B1F9E9A9BFFF3A1780F52BEB8C687C574F4C78B2AAF929E12BB12FFFEEC6"
+    },
+    {
+      "style": "macos",
+      "shape": "arrow",
+      "shadow": true,
+      "offset": 3969,
+      "length": 13031,
+      "w": 256,
+      "h": 370,
+      "rect": [
+        -7.05,
+        -7.6945853,
+        24.95,
+        38.555416
+      ],
+      "sha256": "A844FE726A707C34DBB5390A1CEF728371E0F042C930ABC3DD8D8C4D6A729E66"
+    },
+    {
+      "style": "macos",
+      "shape": "text",
+      "shadow": false,
+      "offset": 17000,
+      "length": 2680,
+      "w": 304,
+      "h": 304,
+      "rect": [
+        -19,
+        -19,
+        19,
+        19
+      ],
+      "sha256": "DE5EEA747FD966B639FF03C0D2114FABD3211D0A244C84894A519DA8CDFF2191"
+    },
+    {
+      "style": "macos",
+      "shape": "text",
+      "shadow": true,
+      "offset": 19680,
+      "length": 9849,
+      "w": 376,
+      "h": 402,
+      "rect": [
+        -23.5,
+        -25.125,
+        23.5,
+        25.125
+      ],
+      "sha256": "FDA5EFFAE181F6727941814428FD27A9A74F177723103744D7B051DF4D6D5A95"
+    },
+    {
+      "style": "macos",
+      "shape": "hand",
+      "shadow": false,
+      "offset": 29529,
+      "length": 3372,
+      "w": 264,
+      "h": 272,
+      "rect": [
+        -13,
+        -5,
+        20,
+        29
+      ],
+      "sha256": "5B7947D81DFFD59E02C62EE9DED8353AA05E8C5F331EDF4A33C00B301BCED414"
+    },
+    {
+      "style": "macos",
+      "shape": "hand",
+      "shadow": true,
+      "offset": 32901,
+      "length": 11261,
+      "w": 336,
+      "h": 370,
+      "rect": [
+        -17.5,
+        -11.125,
+        24.5,
+        35.125
+      ],
+      "sha256": "95DA1E424F14AD379C25517189521FE3EAE2E79ECB36E97CA39AA053A32EB9E1"
+    },
+    {
+      "style": "macos",
+      "shape": "cross",
+      "shadow": false,
+      "offset": 44162,
+      "length": 887,
+      "w": 304,
+      "h": 304,
+      "rect": [
+        -19,
+        -19,
+        19,
+        19
+      ],
+      "sha256": "222DD44D1CD408F0AB28A40ECDFA57316C6B460599C34CBD455AE9142F40837D"
+    },
+    {
+      "style": "macos",
+      "shape": "cross",
+      "shadow": true,
+      "offset": 45049,
+      "length": 9109,
+      "w": 376,
+      "h": 402,
+      "rect": [
+        -23.5,
+        -25.125,
+        23.5,
+        25.125
+      ],
+      "sha256": "003CFF571188DEAB95BB017AA9BF0C49F1C72E0AB5DE9FC0ACC8961E5870FB38"
+    },
+    {
+      "style": "macos",
+      "shape": "sizeall",
+      "shadow": false,
+      "offset": 54158,
+      "length": 3122,
+      "w": 304,
+      "h": 304,
+      "rect": [
+        -19,
+        -19,
+        19,
+        19
+      ],
+      "sha256": "4AD708335E7D7CE83031B7A319F0C7DDE243A910D949E295020FFB51AE51D5A3"
+    },
+    {
+      "style": "macos",
+      "shape": "sizeall",
+      "shadow": true,
+      "offset": 57280,
+      "length": 15436,
+      "w": 376,
+      "h": 402,
+      "rect": [
+        -23.5,
+        -25.125,
+        23.5,
+        25.125
+      ],
+      "sha256": "32ED0D6CA3171E60D0D43F8FCBB3DD8BEE10CD3A86A5CF6CD2AAFDC7DA83B15B"
+    },
+    {
+      "style": "macos",
+      "shape": "sizewe",
+      "shadow": false,
+      "offset": 72716,
+      "length": 3516,
+      "w": 304,
+      "h": 304,
+      "rect": [
+        -19,
+        -19,
+        19,
+        19
+      ],
+      "sha256": "DACEDD1463A76E4FF3314823BEF14F2C15C0BC573B594A93DC358A0875DC5897"
+    },
+    {
+      "style": "macos",
+      "shape": "sizewe",
+      "shadow": true,
+      "offset": 76232,
+      "length": 12415,
+      "w": 376,
+      "h": 402,
+      "rect": [
+        -23.5,
+        -25.125,
+        23.5,
+        25.125
+      ],
+      "sha256": "038C06A0A515FBB44B02BA30528B265D55FB145CCD9DAE79CB6E5A076C86D313"
+    },
+    {
+      "style": "macos",
+      "shape": "sizens",
+      "shadow": false,
+      "offset": 88647,
+      "length": 3437,
+      "w": 304,
+      "h": 304,
+      "rect": [
+        -19,
+        -19,
+        19,
+        19
+      ],
+      "sha256": "56C49D48E372E27D050F1AE044FF27EB33174FC139FC55369EDA1B051852908C"
+    },
+    {
+      "style": "macos",
+      "shape": "sizens",
+      "shadow": true,
+      "offset": 92084,
+      "length": 12452,
+      "w": 376,
+      "h": 402,
+      "rect": [
+        -23.5,
+        -25.125,
+        23.5,
+        25.125
+      ],
+      "sha256": "58D4F0446E31E813AB562D0D2335D8BC7C7EDC31962826F6F4D01CB31B4F4E1F"
+    },
+    {
+      "style": "macos",
+      "shape": "sizenwse",
+      "shadow": false,
+      "offset": 104536,
+      "length": 4023,
+      "w": 304,
+      "h": 304,
+      "rect": [
+        -19,
+        -19,
+        19,
+        19
+      ],
+      "sha256": "229CF7E9D0564A0417041299EB9561467443558003DE06253ED52A2403F120E4"
+    },
+    {
+      "style": "macos",
+      "shape": "sizenwse",
+      "shadow": true,
+      "offset": 108559,
+      "length": 13862,
+      "w": 376,
+      "h": 402,
+      "rect": [
+        -23.5,
+        -25.125,
+        23.5,
+        25.125
+      ],
+      "sha256": "5CD2ACD1F54C0C1E0F8587B4BDF9404624E9C2349229A323D597335366BE634F"
+    },
+    {
+      "style": "macos",
+      "shape": "sizenesw",
+      "shadow": false,
+      "offset": 122421,
+      "length": 4030,
+      "w": 304,
+      "h": 304,
+      "rect": [
+        -19,
+        -19,
+        19,
+        19
+      ],
+      "sha256": "AC8DE677D942BFB2BE94E313F7A62F370FA0CEA6E31F27CB683E6E8EA468BE72"
+    },
+    {
+      "style": "macos",
+      "shape": "sizenesw",
+      "shadow": true,
+      "offset": 126451,
+      "length": 13843,
+      "w": 376,
+      "h": 402,
+      "rect": [
+        -23.5,
+        -25.125,
+        23.5,
+        25.125
+      ],
+      "sha256": "9DC7B69AB63503C651F125CE9227DBE340534D20F25CC00264D2B53A21CF9E66"
+    },
+    {
+      "style": "macos",
+      "shape": "up",
+      "shadow": false,
+      "offset": 140294,
+      "length": 1510,
+      "w": 240,
+      "h": 296,
+      "rect": [
+        -15,
+        -6,
+        15,
+        31
+      ],
+      "sha256": "4B7F4CAE139B648E3228B994FD2B044A09A6136E68041EB49F1A776B233F5CB4"
+    },
+    {
+      "style": "macos",
+      "shape": "up",
+      "shadow": true,
+      "offset": 141804,
+      "length": 8659,
+      "w": 312,
+      "h": 394,
+      "rect": [
+        -19.5,
+        -12.125,
+        19.5,
+        37.125
+      ],
+      "sha256": "204DB1E45052685575EC668A6EC2A51029E21B6F30C008AE42F187C285A70EF0"
+    },
+    {
+      "style": "tahoe",
+      "shape": "arrow",
+      "shadow": false,
+      "offset": 150463,
+      "length": 3336,
+      "w": 184,
+      "h": 272,
+      "rect": [
+        -4,
+        -5,
+        19,
+        29
+      ],
+      "sha256": "19501743FEE73A23C58EE5334237F54D3598468F9C5FC2FE1FFA99009B5BD0B5"
+    },
+    {
+      "style": "tahoe",
+      "shape": "arrow",
+      "shadow": true,
+      "offset": 153799,
+      "length": 10655,
+      "w": 256,
+      "h": 370,
+      "rect": [
+        -8.5,
+        -11.125,
+        23.5,
+        35.125
+      ],
+      "sha256": "549CDB0F1323FD8FBA1F4A3F1E04741CA2570E3828176E6810A45D8BF7EAE961"
+    },
+    {
+      "style": "tahoe",
+      "shape": "text",
+      "shadow": false,
+      "offset": 164454,
+      "length": 4155,
+      "w": 304,
+      "h": 304,
+      "rect": [
+        -19,
+        -19,
+        19,
+        19
+      ],
+      "sha256": "A7F4D2DCE183CB5DE329443A2D045A454AE6AE673535E8EA2FB2AEC8208C01DE"
+    },
+    {
+      "style": "tahoe",
+      "shape": "text",
+      "shadow": true,
+      "offset": 168609,
+      "length": 12255,
+      "w": 376,
+      "h": 402,
+      "rect": [
+        -23.5,
+        -25.125,
+        23.5,
+        25.125
+      ],
+      "sha256": "8ECA056A3403318FD0168FE9D509DF92B2CF6CD949DF2D943D58DA9DDC09E74B"
+    },
+    {
+      "style": "tahoe",
+      "shape": "hand",
+      "shadow": false,
+      "offset": 180864,
+      "length": 3372,
+      "w": 264,
+      "h": 272,
+      "rect": [
+        -13,
+        -5,
+        20,
+        29
+      ],
+      "sha256": "5B7947D81DFFD59E02C62EE9DED8353AA05E8C5F331EDF4A33C00B301BCED414"
+    },
+    {
+      "style": "tahoe",
+      "shape": "hand",
+      "shadow": true,
+      "offset": 184236,
+      "length": 11261,
+      "w": 336,
+      "h": 370,
+      "rect": [
+        -17.5,
+        -11.125,
+        24.5,
+        35.125
+      ],
+      "sha256": "95DA1E424F14AD379C25517189521FE3EAE2E79ECB36E97CA39AA053A32EB9E1"
+    },
+    {
+      "style": "tahoe",
+      "shape": "cross",
+      "shadow": false,
+      "offset": 195497,
+      "length": 2321,
+      "w": 304,
+      "h": 304,
+      "rect": [
+        -19,
+        -19,
+        19,
+        19
+      ],
+      "sha256": "03756A2861F288592686C4FFD8AC6461C0D2E9BDB9EAFB6CD263F240AC893E70"
+    },
+    {
+      "style": "tahoe",
+      "shape": "cross",
+      "shadow": true,
+      "offset": 197818,
+      "length": 11476,
+      "w": 376,
+      "h": 402,
+      "rect": [
+        -23.5,
+        -25.125,
+        23.5,
+        25.125
+      ],
+      "sha256": "2CF20748519EEDF465A354C6BA1EEAFAF81A27EFC07CCEA23DDE1EFE2F590182"
+    },
+    {
+      "style": "tahoe",
+      "shape": "sizeall",
+      "shadow": false,
+      "offset": 209294,
+      "length": 5239,
+      "w": 304,
+      "h": 304,
+      "rect": [
+        -19,
+        -19,
+        19,
+        19
+      ],
+      "sha256": "7BA4EB943670384837993FE5B6D6F21D7CA8D4C8D54A4A2645DA2EA3BDA42F7F"
+    },
+    {
+      "style": "tahoe",
+      "shape": "sizeall",
+      "shadow": true,
+      "offset": 214533,
+      "length": 17163,
+      "w": 376,
+      "h": 402,
+      "rect": [
+        -23.5,
+        -25.125,
+        23.5,
+        25.125
+      ],
+      "sha256": "09E717AB4256FF0F204B20E2513949C30FF8705F03AFBF2A6574BE8B8055D847"
+    },
+    {
+      "style": "tahoe",
+      "shape": "sizewe",
+      "shadow": false,
+      "offset": 231696,
+      "length": 3666,
+      "w": 304,
+      "h": 304,
+      "rect": [
+        -19,
+        -19,
+        19,
+        19
+      ],
+      "sha256": "79BC1DA3A5F7FC35771F90E5B78596921BBC63736D6703305CF7ED2A2DD909FD"
+    },
+    {
+      "style": "tahoe",
+      "shape": "sizewe",
+      "shadow": true,
+      "offset": 235362,
+      "length": 12369,
+      "w": 376,
+      "h": 402,
+      "rect": [
+        -23.5,
+        -25.125,
+        23.5,
+        25.125
+      ],
+      "sha256": "5C0AE955489F9E9BEEBC69965B3F6160F6F7847A7BEA59170CC33C639E2351C7"
+    },
+    {
+      "style": "tahoe",
+      "shape": "sizens",
+      "shadow": false,
+      "offset": 247731,
+      "length": 4109,
+      "w": 304,
+      "h": 304,
+      "rect": [
+        -19,
+        -19,
+        19,
+        19
+      ],
+      "sha256": "6DD619DF03A262A3EEC5CD1E56AD0BF9CFE0D7B93829AC939224124DFAA88281"
+    },
+    {
+      "style": "tahoe",
+      "shape": "sizens",
+      "shadow": true,
+      "offset": 251840,
+      "length": 13324,
+      "w": 376,
+      "h": 402,
+      "rect": [
+        -23.5,
+        -25.125,
+        23.5,
+        25.125
+      ],
+      "sha256": "6807D4C326D657329DF8F3341143694515987A1F9EFCE1BC458D56D699C19CF6"
+    },
+    {
+      "style": "tahoe",
+      "shape": "sizenwse",
+      "shadow": false,
+      "offset": 265164,
+      "length": 3593,
+      "w": 304,
+      "h": 304,
+      "rect": [
+        -19,
+        -19,
+        19,
+        19
+      ],
+      "sha256": "1D6C52F32F8D8C526EB18221F422595B8C54C574BD8E083284F41834C8D0F102"
+    },
+    {
+      "style": "tahoe",
+      "shape": "sizenwse",
+      "shadow": true,
+      "offset": 268757,
+      "length": 12852,
+      "w": 376,
+      "h": 402,
+      "rect": [
+        -23.5,
+        -25.125,
+        23.5,
+        25.125
+      ],
+      "sha256": "7534E4C36B27CC7A401377258C23E1D6B27AC019E276768EF2FF7BED4C5A4EED"
+    },
+    {
+      "style": "tahoe",
+      "shape": "sizenesw",
+      "shadow": false,
+      "offset": 281609,
+      "length": 3497,
+      "w": 304,
+      "h": 304,
+      "rect": [
+        -19,
+        -19,
+        19,
+        19
+      ],
+      "sha256": "CDFD98A1D7BD1CE56843B13FFE2D56BA7D570A63E30CA098530B0D76D56144FD"
+    },
+    {
+      "style": "tahoe",
+      "shape": "sizenesw",
+      "shadow": true,
+      "offset": 285106,
+      "length": 12807,
+      "w": 376,
+      "h": 402,
+      "rect": [
+        -23.5,
+        -25.125,
+        23.5,
+        25.125
+      ],
+      "sha256": "B9A69F98EDF8AF9A3D2B6DB727FA1E20CA188664420AB2955A1657A070C6403D"
+    },
+    {
+      "style": "tahoe",
+      "shape": "up",
+      "shadow": false,
+      "offset": 297913,
+      "length": 3132,
+      "w": 240,
+      "h": 296,
+      "rect": [
+        -15,
+        -6,
+        15,
+        31
+      ],
+      "sha256": "2120EA21930780A314CD265D94E6F3AF39AF2AE43B5C1014FF7D2EF8ABB3F952"
+    },
+    {
+      "style": "tahoe",
+      "shape": "up",
+      "shadow": true,
+      "offset": 301045,
+      "length": 11317,
+      "w": 312,
+      "h": 394,
+      "rect": [
+        -19.5,
+        -12.125,
+        19.5,
+        37.125
+      ],
+      "sha256": "77048CFB1855A245407F034408F623E7485845C75E855BD9460498745E9B8C5A"
+    },
+    {
+      "style": "tahoe-inverted",
+      "shape": "arrow",
+      "shadow": false,
+      "offset": 312362,
+      "length": 3446,
+      "w": 184,
+      "h": 272,
+      "rect": [
+        -4,
+        -5,
+        19,
+        29
+      ],
+      "sha256": "FA253505FC2086B8D17D15C7E97E1D854834584C4A0AA02DDB9042A9B304AEE8"
+    },
+    {
+      "style": "tahoe-inverted",
+      "shape": "arrow",
+      "shadow": true,
+      "offset": 315808,
+      "length": 10613,
+      "w": 256,
+      "h": 370,
+      "rect": [
+        -8.5,
+        -11.125,
+        23.5,
+        35.125
+      ],
+      "sha256": "4CDBF9F9F230FE0A127BBCA52C754BDEE5485722188F5DAF20F2B23F3410B483"
+    },
+    {
+      "style": "tahoe-inverted",
+      "shape": "text",
+      "shadow": false,
+      "offset": 326421,
+      "length": 4676,
+      "w": 304,
+      "h": 304,
+      "rect": [
+        -19,
+        -19,
+        19,
+        19
+      ],
+      "sha256": "04C6DE919F3F10CC1BA3FB806E069BD417CD74C66D258C63308C4E28ED49B551"
+    },
+    {
+      "style": "tahoe-inverted",
+      "shape": "text",
+      "shadow": true,
+      "offset": 331097,
+      "length": 11829,
+      "w": 376,
+      "h": 402,
+      "rect": [
+        -23.5,
+        -25.125,
+        23.5,
+        25.125
+      ],
+      "sha256": "C9799E575485CCDFDFC15A531C675340521C4E5A10FE9508D13FF8A7766B4EB3"
+    },
+    {
+      "style": "tahoe-inverted",
+      "shape": "hand",
+      "shadow": false,
+      "offset": 342926,
+      "length": 4545,
+      "w": 264,
+      "h": 272,
+      "rect": [
+        -13,
+        -5,
+        20,
+        29
+      ],
+      "sha256": "2ACD516437F428B365B077A30544019788F3AB3B715DA9071C86DD9A6053048A"
+    },
+    {
+      "style": "tahoe-inverted",
+      "shape": "hand",
+      "shadow": true,
+      "offset": 347471,
+      "length": 12889,
+      "w": 336,
+      "h": 370,
+      "rect": [
+        -17.5,
+        -11.125,
+        24.5,
+        35.125
+      ],
+      "sha256": "E8838BD50CCC712C7031326EA0475E51639FB6DDBF4126CF3BBA10EA0F10F4FA"
+    },
+    {
+      "style": "tahoe-inverted",
+      "shape": "cross",
+      "shadow": false,
+      "offset": 360360,
+      "length": 2657,
+      "w": 304,
+      "h": 304,
+      "rect": [
+        -19,
+        -19,
+        19,
+        19
+      ],
+      "sha256": "DE8D7D7003D5E16782C7C93FE2A61ABE60BF6713BEA19D9F815BDFE42BBD6B9B"
+    },
+    {
+      "style": "tahoe-inverted",
+      "shape": "cross",
+      "shadow": true,
+      "offset": 363017,
+      "length": 11158,
+      "w": 376,
+      "h": 402,
+      "rect": [
+        -23.5,
+        -25.125,
+        23.5,
+        25.125
+      ],
+      "sha256": "8BAE9CE4C78B33895B0FEFE89C2AF30DBDB3345F243E63F3C379241F0F90879B"
+    },
+    {
+      "style": "tahoe-inverted",
+      "shape": "sizeall",
+      "shadow": false,
+      "offset": 374175,
+      "length": 5651,
+      "w": 304,
+      "h": 304,
+      "rect": [
+        -19,
+        -19,
+        19,
+        19
+      ],
+      "sha256": "ACCD8BC2BA9036D06D151B6FF18DFA91E7140E754A56A99EBD40582605E361BF"
+    },
+    {
+      "style": "tahoe-inverted",
+      "shape": "sizeall",
+      "shadow": true,
+      "offset": 379826,
+      "length": 16495,
+      "w": 376,
+      "h": 402,
+      "rect": [
+        -23.5,
+        -25.125,
+        23.5,
+        25.125
+      ],
+      "sha256": "EE31D43EBF7345479327844B5E7DB4BCAB5D955A797EF9F743669EF9580E56A5"
+    },
+    {
+      "style": "tahoe-inverted",
+      "shape": "sizewe",
+      "shadow": false,
+      "offset": 396321,
+      "length": 4092,
+      "w": 304,
+      "h": 304,
+      "rect": [
+        -19,
+        -19,
+        19,
+        19
+      ],
+      "sha256": "BFFE8747C343D8211DE2D9DEE8D5DE6EE47E7C1F42F4F821430D46622BF25C4F"
+    },
+    {
+      "style": "tahoe-inverted",
+      "shape": "sizewe",
+      "shadow": true,
+      "offset": 400413,
+      "length": 11782,
+      "w": 376,
+      "h": 402,
+      "rect": [
+        -23.5,
+        -25.125,
+        23.5,
+        25.125
+      ],
+      "sha256": "693454949445DF10B4BCA0F1923D7B000092CDB7E79AC1EF852A140C0705C61D"
+    },
+    {
+      "style": "tahoe-inverted",
+      "shape": "sizens",
+      "shadow": false,
+      "offset": 412195,
+      "length": 4599,
+      "w": 304,
+      "h": 304,
+      "rect": [
+        -19,
+        -19,
+        19,
+        19
+      ],
+      "sha256": "BB2B937582D634E3FAEB2303D1997D7E6C64563E3B5E1ECDBE90F8F97116A4C1"
+    },
+    {
+      "style": "tahoe-inverted",
+      "shape": "sizens",
+      "shadow": true,
+      "offset": 416794,
+      "length": 12814,
+      "w": 376,
+      "h": 402,
+      "rect": [
+        -23.5,
+        -25.125,
+        23.5,
+        25.125
+      ],
+      "sha256": "F14061C51ADFED8ADD30BB3BD653C2521F49203EAA8A24BA2FD4D2DFB7BF496B"
+    },
+    {
+      "style": "tahoe-inverted",
+      "shape": "sizenwse",
+      "shadow": false,
+      "offset": 429608,
+      "length": 4128,
+      "w": 304,
+      "h": 304,
+      "rect": [
+        -19,
+        -19,
+        19,
+        19
+      ],
+      "sha256": "E9284ACE7A8A6CB67CFC18A0BEB80D7AE31F5BBE2B909E1737130D47B5DEF127"
+    },
+    {
+      "style": "tahoe-inverted",
+      "shape": "sizenwse",
+      "shadow": true,
+      "offset": 433736,
+      "length": 12317,
+      "w": 376,
+      "h": 402,
+      "rect": [
+        -23.5,
+        -25.125,
+        23.5,
+        25.125
+      ],
+      "sha256": "AECC6AF8D74A3213CD865F9BB9198C1DD3EBE72CBC56557905DC4B15C817E32B"
+    },
+    {
+      "style": "tahoe-inverted",
+      "shape": "sizenesw",
+      "shadow": false,
+      "offset": 446053,
+      "length": 4056,
+      "w": 304,
+      "h": 304,
+      "rect": [
+        -19,
+        -19,
+        19,
+        19
+      ],
+      "sha256": "DF807D0852384C410BED3DB156D35291EBCB088393261D032C8571D2C2A9F915"
+    },
+    {
+      "style": "tahoe-inverted",
+      "shape": "sizenesw",
+      "shadow": true,
+      "offset": 450109,
+      "length": 12239,
+      "w": 376,
+      "h": 402,
+      "rect": [
+        -23.5,
+        -25.125,
+        23.5,
+        25.125
+      ],
+      "sha256": "0130AD58BF79C6715DF66F7836A488E6F54A62A2271D5390F5D8B80631A37E9F"
+    },
+    {
+      "style": "tahoe-inverted",
+      "shape": "up",
+      "shadow": false,
+      "offset": 462348,
+      "length": 3172,
+      "w": 240,
+      "h": 296,
+      "rect": [
+        -15,
+        -6,
+        15,
+        31
+      ],
+      "sha256": "7A3F3AEA0E2BA332D0B13CFB70C7C728EA942D5E1FDF5D64318FCE8A91A56EAD"
+    },
+    {
+      "style": "tahoe-inverted",
+      "shape": "up",
+      "shadow": true,
+      "offset": 465520,
+      "length": 11251,
+      "w": 312,
+      "h": 394,
+      "rect": [
+        -19.5,
+        -12.125,
+        19.5,
+        37.125
+      ],
+      "sha256": "4AA8761270AE84A4426B901D065A6037BD512EE9FC42447940EF6A43EC178328"
+    },
+    {
+      "style": "dot",
+      "shape": "arrow",
+      "shadow": false,
+      "offset": 476771,
+      "length": 3591,
+      "w": 176,
+      "h": 176,
+      "rect": [
+        -11,
+        -11,
+        11,
+        11
+      ],
+      "sha256": "D2F54377F237566BCC9DF1BC8B77694D2C3613555C3B327B201EE5F8D52BBF66"
+    },
+    {
+      "style": "dot",
+      "shape": "arrow",
+      "shadow": true,
+      "offset": 480362,
+      "length": 9259,
+      "w": 248,
+      "h": 274,
+      "rect": [
+        -15.5,
+        -17.125,
+        15.5,
+        17.125
+      ],
+      "sha256": "D7DBF3CB5F1F2F14324FDC6FEB98A411292C8CC3CDF24060A2766A726D4F44F6"
+    },
+    {
+      "style": "dot",
+      "shape": "text",
+      "shadow": false,
+      "offset": 489621,
+      "length": 4464,
+      "w": 304,
+      "h": 304,
+      "rect": [
+        -19,
+        -19,
+        19,
+        19
+      ],
+      "sha256": "8752C546616665F7E1164580A8E584EF2EAAF8EA8FF815696EEB05EE6242F817"
+    },
+    {
+      "style": "dot",
+      "shape": "text",
+      "shadow": true,
+      "offset": 494085,
+      "length": 13096,
+      "w": 376,
+      "h": 402,
+      "rect": [
+        -23.5,
+        -25.125,
+        23.5,
+        25.125
+      ],
+      "sha256": "E1D2353A2B2ECF077DCECA4A5300E2752A8F3C8F4439664E8FBFBC001196520D"
+    },
+    {
+      "style": "dot",
+      "shape": "hand",
+      "shadow": false,
+      "offset": 507181,
+      "length": 5528,
+      "w": 264,
+      "h": 272,
+      "rect": [
+        -13,
+        -5,
+        20,
+        29
+      ],
+      "sha256": "8D12C57B8427F2C04FD95ADFA005BD40C714BB5BF6C1D1986FAF6AD76A506DFA"
+    },
+    {
+      "style": "dot",
+      "shape": "hand",
+      "shadow": true,
+      "offset": 512709,
+      "length": 13774,
+      "w": 336,
+      "h": 370,
+      "rect": [
+        -17.5,
+        -11.125,
+        24.5,
+        35.125
+      ],
+      "sha256": "425B8FD7ACACE4A425E12942E5612C08B758E0A1998D8DCA4EEF1CF963DF6F78"
+    },
+    {
+      "style": "dot",
+      "shape": "cross",
+      "shadow": false,
+      "offset": 526483,
+      "length": 4306,
+      "w": 304,
+      "h": 304,
+      "rect": [
+        -19,
+        -19,
+        19,
+        19
+      ],
+      "sha256": "CC141ECD64D16DDB75BEDC24D70FB62AD74D314C08328902EEF3288A3E7E4693"
+    },
+    {
+      "style": "dot",
+      "shape": "cross",
+      "shadow": true,
+      "offset": 530789,
+      "length": 13093,
+      "w": 376,
+      "h": 402,
+      "rect": [
+        -23.5,
+        -25.125,
+        23.5,
+        25.125
+      ],
+      "sha256": "3C96472F3B5D828738287445C850ABA2B7D12273CD4F58E6DBAF3EF536438979"
+    },
+    {
+      "style": "dot",
+      "shape": "sizeall",
+      "shadow": false,
+      "offset": 543882,
+      "length": 7006,
+      "w": 304,
+      "h": 304,
+      "rect": [
+        -19,
+        -19,
+        19,
+        19
+      ],
+      "sha256": "71A3B44D493C9E48E6E8BD9D712BA08FAED9CB9949214FA4757B7641D5C77AAD"
+    },
+    {
+      "style": "dot",
+      "shape": "sizeall",
+      "shadow": true,
+      "offset": 550888,
+      "length": 16301,
+      "w": 376,
+      "h": 402,
+      "rect": [
+        -23.5,
+        -25.125,
+        23.5,
+        25.125
+      ],
+      "sha256": "3C9A720CF6FD7F64A725E9C9A9CF35A0B23E303495671D2A2673CCDB23E7CE2D"
+    },
+    {
+      "style": "dot",
+      "shape": "sizewe",
+      "shadow": false,
+      "offset": 567189,
+      "length": 5672,
+      "w": 304,
+      "h": 304,
+      "rect": [
+        -19,
+        -19,
+        19,
+        19
+      ],
+      "sha256": "33717ABB793CD310BAFE8AC9B751501D642EE37940B823A557D151D39AF5411A"
+    },
+    {
+      "style": "dot",
+      "shape": "sizewe",
+      "shadow": true,
+      "offset": 572861,
+      "length": 13587,
+      "w": 376,
+      "h": 402,
+      "rect": [
+        -23.5,
+        -25.125,
+        23.5,
+        25.125
+      ],
+      "sha256": "FFA8F6EF7BA7D7C9700BD9193D3B5ABA529583649950A8FB05F86B53FB72970B"
+    },
+    {
+      "style": "dot",
+      "shape": "sizens",
+      "shadow": false,
+      "offset": 586448,
+      "length": 6218,
+      "w": 304,
+      "h": 304,
+      "rect": [
+        -19,
+        -19,
+        19,
+        19
+      ],
+      "sha256": "6EB146B5A089C01CC32CF22DB77D18421B9C67D26B0934B95F2679C87754E106"
+    },
+    {
+      "style": "dot",
+      "shape": "sizens",
+      "shadow": true,
+      "offset": 592666,
+      "length": 14658,
+      "w": 376,
+      "h": 402,
+      "rect": [
+        -23.5,
+        -25.125,
+        23.5,
+        25.125
+      ],
+      "sha256": "E71BC583F919CA5D8F273F26330D10032ECB489BD2AA14E9B567811B14D5771F"
+    },
+    {
+      "style": "dot",
+      "shape": "sizenwse",
+      "shadow": false,
+      "offset": 607324,
+      "length": 5816,
+      "w": 304,
+      "h": 304,
+      "rect": [
+        -19,
+        -19,
+        19,
+        19
+      ],
+      "sha256": "E2E4F1630D147BA7824A95986D572920628D99B2264DDD866F599C89A2604D5E"
+    },
+    {
+      "style": "dot",
+      "shape": "sizenwse",
+      "shadow": true,
+      "offset": 613140,
+      "length": 14271,
+      "w": 376,
+      "h": 402,
+      "rect": [
+        -23.5,
+        -25.125,
+        23.5,
+        25.125
+      ],
+      "sha256": "41EA54FEF71071F8AF1F9F47F71C7AD550F60B37A5602499CF04DE6883DCFB5F"
+    },
+    {
+      "style": "dot",
+      "shape": "sizenesw",
+      "shadow": false,
+      "offset": 627411,
+      "length": 5735,
+      "w": 304,
+      "h": 304,
+      "rect": [
+        -19,
+        -19,
+        19,
+        19
+      ],
+      "sha256": "FB9ABB245548B280E25D47FC9004531D591105B3D3DC31396F8BF34D77C22EC7"
+    },
+    {
+      "style": "dot",
+      "shape": "sizenesw",
+      "shadow": true,
+      "offset": 633146,
+      "length": 14140,
+      "w": 376,
+      "h": 402,
+      "rect": [
+        -23.5,
+        -25.125,
+        23.5,
+        25.125
+      ],
+      "sha256": "473E8D2F7D8BB969FC7204D08026B7EC82F721CEC0C2B236D870051BCB6BAED2"
+    },
+    {
+      "style": "dot",
+      "shape": "up",
+      "shadow": false,
+      "offset": 647286,
+      "length": 3394,
+      "w": 240,
+      "h": 296,
+      "rect": [
+        -15,
+        -6,
+        15,
+        31
+      ],
+      "sha256": "DBCE1066839F525DB6235A4CD1AA2EC4761C438378BA173960C580BD4B00D00D"
+    },
+    {
+      "style": "dot",
+      "shape": "up",
+      "shadow": true,
+      "offset": 650680,
+      "length": 11808,
+      "w": 312,
+      "h": 394,
+      "rect": [
+        -19.5,
+        -12.125,
+        19.5,
+        37.125
+      ],
+      "sha256": "23F9527276E362261F59445CCCEA2A0A40BFA30B7D312DE506D6D5E9795A95F0"
+    },
+    {
+      "style": "figma",
+      "shape": "arrow",
+      "shadow": false,
+      "offset": 662488,
+      "length": 4449,
+      "w": 272,
+      "h": 296,
+      "rect": [
+        -5,
+        -6,
+        29,
+        31
+      ],
+      "sha256": "882798392146EFE567D1B4121D44E15B4FC5501A644B66BEE5CFBFDFF37D52B8"
+    },
+    {
+      "style": "figma",
+      "shape": "arrow",
+      "shadow": true,
+      "offset": 666937,
+      "length": 11543,
+      "w": 344,
+      "h": 394,
+      "rect": [
+        -9.5,
+        -12.125,
+        33.5,
+        37.125
+      ],
+      "sha256": "14D43C91D2811F688494B240985DDC2FFCB9C88E673F3367746D9C5D96F7AEB9"
+    },
+    {
+      "style": "figma",
+      "shape": "text",
+      "shadow": false,
+      "offset": 678480,
+      "length": 985,
+      "w": 304,
+      "h": 304,
+      "rect": [
+        -19,
+        -19,
+        19,
+        19
+      ],
+      "sha256": "2CEBDEF8B73EEA111FC15366944FA7B5D5E7099E84A4C22732CB192B7C36F96C"
+    },
+    {
+      "style": "figma",
+      "shape": "text",
+      "shadow": true,
+      "offset": 679465,
+      "length": 7593,
+      "w": 376,
+      "h": 402,
+      "rect": [
+        -23.5,
+        -25.125,
+        23.5,
+        25.125
+      ],
+      "sha256": "043158C867014CB3794F8E9E43BECB8E655FF2E25B83B6065A962007755958D6"
+    },
+    {
+      "style": "figma",
+      "shape": "hand",
+      "shadow": false,
+      "offset": 687058,
+      "length": 3844,
+      "w": 264,
+      "h": 272,
+      "rect": [
+        -13,
+        -5,
+        20,
+        29
+      ],
+      "sha256": "EE9D20DF6661E2CC0A61671AD440624B19E84D8082E99DE39E6FE8CBF2953FFA"
+    },
+    {
+      "style": "figma",
+      "shape": "hand",
+      "shadow": true,
+      "offset": 690902,
+      "length": 11242,
+      "w": 336,
+      "h": 370,
+      "rect": [
+        -17.5,
+        -11.125,
+        24.5,
+        35.125
+      ],
+      "sha256": "274474B3D31D452425931CC2B6E90608B63DB5CB78361FF1FD138531230C50F3"
+    },
+    {
+      "style": "figma",
+      "shape": "cross",
+      "shadow": false,
+      "offset": 702144,
+      "length": 920,
+      "w": 304,
+      "h": 304,
+      "rect": [
+        -19,
+        -19,
+        19,
+        19
+      ],
+      "sha256": "4E8A9ED3A6460B2BACB041771B5D381FC3BA583B1C1F00DBE19EFC32A4157834"
+    },
+    {
+      "style": "figma",
+      "shape": "cross",
+      "shadow": true,
+      "offset": 703064,
+      "length": 9267,
+      "w": 376,
+      "h": 402,
+      "rect": [
+        -23.5,
+        -25.125,
+        23.5,
+        25.125
+      ],
+      "sha256": "6F9929336071074D86E0A960825F992BCB115BE8787580EB7CE39237E150448F"
+    },
+    {
+      "style": "figma",
+      "shape": "sizeall",
+      "shadow": false,
+      "offset": 712331,
+      "length": 2933,
+      "w": 304,
+      "h": 304,
+      "rect": [
+        -19,
+        -19,
+        19,
+        19
+      ],
+      "sha256": "D7DD43226BD607501DD15C719ADAFE0AE61599CB59719C1E5DF944589BDCC61F"
+    },
+    {
+      "style": "figma",
+      "shape": "sizeall",
+      "shadow": true,
+      "offset": 715264,
+      "length": 14574,
+      "w": 376,
+      "h": 402,
+      "rect": [
+        -23.5,
+        -25.125,
+        23.5,
+        25.125
+      ],
+      "sha256": "A85FD7BF87E66A949D6F72045F951C20B75C44A4BDEA28E5E5D72CEB9C700DD3"
+    },
+    {
+      "style": "figma",
+      "shape": "sizewe",
+      "shadow": false,
+      "offset": 729838,
+      "length": 1762,
+      "w": 304,
+      "h": 304,
+      "rect": [
+        -19,
+        -19,
+        19,
+        19
+      ],
+      "sha256": "8C35381B04A1BD1EC7E7F94BBCC4AB28CF83898A715759D58E54986206F04EFF"
+    },
+    {
+      "style": "figma",
+      "shape": "sizewe",
+      "shadow": true,
+      "offset": 731600,
+      "length": 8995,
+      "w": 376,
+      "h": 402,
+      "rect": [
+        -23.5,
+        -25.125,
+        23.5,
+        25.125
+      ],
+      "sha256": "076527D56BF4BC7B1E8F73B1E236A96343119955011F550E74F373890B11912F"
+    },
+    {
+      "style": "figma",
+      "shape": "sizens",
+      "shadow": false,
+      "offset": 740595,
+      "length": 2520,
+      "w": 304,
+      "h": 304,
+      "rect": [
+        -19,
+        -19,
+        19,
+        19
+      ],
+      "sha256": "A1FEF2BFEBB85F9E72F4A0F57811CC39C00224A3BCD5EC7A730BB88B265108ED"
+    },
+    {
+      "style": "figma",
+      "shape": "sizens",
+      "shadow": true,
+      "offset": 743115,
+      "length": 10001,
+      "w": 376,
+      "h": 402,
+      "rect": [
+        -23.5,
+        -25.125,
+        23.5,
+        25.125
+      ],
+      "sha256": "927B2B4C9F2CD69D82F14F0AB7CBB09B6FD31BC4D82C7385EDBF44B658BC76AF"
+    },
+    {
+      "style": "figma",
+      "shape": "sizenwse",
+      "shadow": false,
+      "offset": 753116,
+      "length": 1385,
+      "w": 304,
+      "h": 304,
+      "rect": [
+        -19,
+        -19,
+        19,
+        19
+      ],
+      "sha256": "51D73A912A5E6D28D117DA5AA29DF005FC337F560E168096B7EA40C809167D4E"
+    },
+    {
+      "style": "figma",
+      "shape": "sizenwse",
+      "shadow": true,
+      "offset": 754501,
+      "length": 9052,
+      "w": 376,
+      "h": 402,
+      "rect": [
+        -23.5,
+        -25.125,
+        23.5,
+        25.125
+      ],
+      "sha256": "F1C479F779E89CE8DF45E1095507706CC6E2730A94D70B53D3CFCF816CC8D311"
+    },
+    {
+      "style": "figma",
+      "shape": "sizenesw",
+      "shadow": false,
+      "offset": 763553,
+      "length": 1349,
+      "w": 304,
+      "h": 304,
+      "rect": [
+        -19,
+        -19,
+        19,
+        19
+      ],
+      "sha256": "44EB15C1B1DAFE69FEA9D1D18EEE4C0B980B9178A82E32888E9F73EA0B3E7079"
+    },
+    {
+      "style": "figma",
+      "shape": "sizenesw",
+      "shadow": true,
+      "offset": 764902,
+      "length": 9072,
+      "w": 376,
+      "h": 402,
+      "rect": [
+        -23.5,
+        -25.125,
+        23.5,
+        25.125
+      ],
+      "sha256": "D3ED7E1ADD409059F32A0102C8C1495B5B4F64314B66AD9983F60ADC10797B21"
+    },
+    {
+      "style": "figma",
+      "shape": "up",
+      "shadow": false,
+      "offset": 773974,
+      "length": 2804,
+      "w": 240,
+      "h": 296,
+      "rect": [
+        -15,
+        -6,
+        15,
+        31
+      ],
+      "sha256": "3DA3CB8A7C6EC8240AF650AF7ED63C3AA71AF37E8A4695E11679864BBEEA35E2"
+    },
+    {
+      "style": "figma",
+      "shape": "up",
+      "shadow": true,
+      "offset": 776778,
+      "length": 7934,
+      "w": 312,
+      "h": 394,
+      "rect": [
+        -19.5,
+        -12.125,
+        19.5,
+        37.125
+      ],
+      "sha256": "4ACC1FA8CFA9203BF38C4F3E4EC24471B27C9BD4F391EA3BDEFE0E9E27AEB967"
+    },
+    {
+      "style": "blue",
+      "shape": "arrow",
+      "shadow": false,
+      "offset": 784712,
+      "length": 3792,
+      "w": 184,
+      "h": 272,
+      "rect": [
+        -4,
+        -5,
+        19,
+        29
+      ],
+      "sha256": "7FCAB88CE2FCD0BF4674D6E53B50FA96C247902F25D00A883AA15AD7533841BE"
+    },
+    {
+      "style": "blue",
+      "shape": "arrow",
+      "shadow": true,
+      "offset": 788504,
+      "length": 12826,
+      "w": 256,
+      "h": 370,
+      "rect": [
+        -8.5,
+        -11.125,
+        23.5,
+        35.125
+      ],
+      "sha256": "584EE49BF09F5DD9A3A2E8E760B8557DB9AE056A8C8F492F29419E9E3FE931A7"
+    },
+    {
+      "style": "blue",
+      "shape": "text",
+      "shadow": false,
+      "offset": 801330,
+      "length": 2543,
+      "w": 304,
+      "h": 304,
+      "rect": [
+        -19,
+        -19,
+        19,
+        19
+      ],
+      "sha256": "C9E0D77022865FF5BE507113FFBA863DC0D4397B8D2732C4E28F75D22CF5B25D"
+    },
+    {
+      "style": "blue",
+      "shape": "text",
+      "shadow": true,
+      "offset": 803873,
+      "length": 9717,
+      "w": 376,
+      "h": 402,
+      "rect": [
+        -23.5,
+        -25.125,
+        23.5,
+        25.125
+      ],
+      "sha256": "29DE7B858B86C2EF4296823827A1E8E0B4C3DFFBA39494A63EC9DC480D019243"
+    },
+    {
+      "style": "blue",
+      "shape": "hand",
+      "shadow": false,
+      "offset": 813590,
+      "length": 4295,
+      "w": 264,
+      "h": 272,
+      "rect": [
+        -13,
+        -5,
+        20,
+        29
+      ],
+      "sha256": "32C2763763FE28D8F368255585E3FB14DFD1A59536029BED2F621AA737C9AE4C"
+    },
+    {
+      "style": "blue",
+      "shape": "hand",
+      "shadow": true,
+      "offset": 817885,
+      "length": 12641,
+      "w": 336,
+      "h": 370,
+      "rect": [
+        -17.5,
+        -11.125,
+        24.5,
+        35.125
+      ],
+      "sha256": "898E925FEA25DA0B6D127A82115DE62310F3CB1FF1117F3F61C41095798E4EFD"
+    },
+    {
+      "style": "blue",
+      "shape": "cross",
+      "shadow": false,
+      "offset": 830526,
+      "length": 888,
+      "w": 304,
+      "h": 304,
+      "rect": [
+        -19,
+        -19,
+        19,
+        19
+      ],
+      "sha256": "894D768868A1D7D32C960CE8A90797989271A034E60978C9D1313FF63C9EFD5E"
+    },
+    {
+      "style": "blue",
+      "shape": "cross",
+      "shadow": true,
+      "offset": 831414,
+      "length": 9115,
+      "w": 376,
+      "h": 402,
+      "rect": [
+        -23.5,
+        -25.125,
+        23.5,
+        25.125
+      ],
+      "sha256": "234A27A68F9CEC7F8184C2D8D7E02BD0E1FD352C9E8868AD75E06B5AFD0E725D"
+    },
+    {
+      "style": "blue",
+      "shape": "sizeall",
+      "shadow": false,
+      "offset": 840529,
+      "length": 3129,
+      "w": 304,
+      "h": 304,
+      "rect": [
+        -19,
+        -19,
+        19,
+        19
+      ],
+      "sha256": "AC34364CB8D87CCAFD7941D461E5696DEF2630269F688B365D0F3BB79847648E"
+    },
+    {
+      "style": "blue",
+      "shape": "sizeall",
+      "shadow": true,
+      "offset": 843658,
+      "length": 15467,
+      "w": 376,
+      "h": 402,
+      "rect": [
+        -23.5,
+        -25.125,
+        23.5,
+        25.125
+      ],
+      "sha256": "3CA94A6D8F670F4C14F61EAC43012B88735145C33890076270267292694363A1"
+    },
+    {
+      "style": "blue",
+      "shape": "sizewe",
+      "shadow": false,
+      "offset": 859125,
+      "length": 3434,
+      "w": 304,
+      "h": 304,
+      "rect": [
+        -19,
+        -19,
+        19,
+        19
+      ],
+      "sha256": "32BE021787077643D3B954C8990E30F9FF7B48012A7947738D3F5393DCC200E0"
+    },
+    {
+      "style": "blue",
+      "shape": "sizewe",
+      "shadow": true,
+      "offset": 862559,
+      "length": 12377,
+      "w": 376,
+      "h": 402,
+      "rect": [
+        -23.5,
+        -25.125,
+        23.5,
+        25.125
+      ],
+      "sha256": "81A9F02B1F684369ED6A29EE9BB2606ACA2B07411FAED043E1550C122FE3534F"
+    },
+    {
+      "style": "blue",
+      "shape": "sizens",
+      "shadow": false,
+      "offset": 874936,
+      "length": 3340,
+      "w": 304,
+      "h": 304,
+      "rect": [
+        -19,
+        -19,
+        19,
+        19
+      ],
+      "sha256": "FEF2681CFAADAE0F27C30D3E0B308372C197E73F2EE491D5329BA2C92ACD9FD6"
+    },
+    {
+      "style": "blue",
+      "shape": "sizens",
+      "shadow": true,
+      "offset": 878276,
+      "length": 12376,
+      "w": 376,
+      "h": 402,
+      "rect": [
+        -23.5,
+        -25.125,
+        23.5,
+        25.125
+      ],
+      "sha256": "381304D9F3075865E28A0F182E1439818B1DF444BD20482FFC47E615F74B8C91"
+    },
+    {
+      "style": "blue",
+      "shape": "sizenwse",
+      "shadow": false,
+      "offset": 890652,
+      "length": 3806,
+      "w": 304,
+      "h": 304,
+      "rect": [
+        -19,
+        -19,
+        19,
+        19
+      ],
+      "sha256": "422223E739E927AC0205D2FB813C7CB55E09C8CC386108D89EC0980818B9DE59"
+    },
+    {
+      "style": "blue",
+      "shape": "sizenwse",
+      "shadow": true,
+      "offset": 894458,
+      "length": 13671,
+      "w": 376,
+      "h": 402,
+      "rect": [
+        -23.5,
+        -25.125,
+        23.5,
+        25.125
+      ],
+      "sha256": "7C69BB40D987007BFB177BD99182C96A30E004C5358BB6F3FE43AD5064B7A834"
+    },
+    {
+      "style": "blue",
+      "shape": "sizenesw",
+      "shadow": false,
+      "offset": 908129,
+      "length": 3832,
+      "w": 304,
+      "h": 304,
+      "rect": [
+        -19,
+        -19,
+        19,
+        19
+      ],
+      "sha256": "7295A9189615277C41760A8BF12CFD5698FCCE8EEB4B26A359CF47DB0A7CFAEB"
+    },
+    {
+      "style": "blue",
+      "shape": "sizenesw",
+      "shadow": true,
+      "offset": 911961,
+      "length": 13674,
+      "w": 376,
+      "h": 402,
+      "rect": [
+        -23.5,
+        -25.125,
+        23.5,
+        25.125
+      ],
+      "sha256": "1D5808103DB02A7DF69B08AB8F41AEB94BF4C1707EF59769D93EB0B40060D1DC"
+    },
+    {
+      "style": "blue",
+      "shape": "up",
+      "shadow": false,
+      "offset": 925635,
+      "length": 1508,
+      "w": 240,
+      "h": 296,
+      "rect": [
+        -15,
+        -6,
+        15,
+        31
+      ],
+      "sha256": "6FF7B6FCF5BDBD770BBBB5D7F332FF20F87EE75CFC1443FFEF6213B57C0E881C"
+    },
+    {
+      "style": "blue",
+      "shape": "up",
+      "shadow": true,
+      "offset": 927143,
+      "length": 8667,
+      "w": 312,
+      "h": 394,
+      "rect": [
+        -19.5,
+        -12.125,
+        19.5,
+        37.125
+      ],
+      "sha256": "74799E2EE4BCE5D8F57A6F4FB4452D67E4374976474B316885F4FE641442A89E"
+    }
+  ]
+}

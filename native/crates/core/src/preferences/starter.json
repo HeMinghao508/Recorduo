@@ -1,0 +1,119 @@
+{
+  "Camera": {
+    "Blur": 3,
+    "Connect": true,
+    "Motion": 2,
+    "SafeArea": 0.32,
+    "Tuning": {
+      "Bias": 0,
+      "ConnectionGap": 1.35,
+      "Enabled": true,
+      "EnterScale": 1,
+      "ExitScale": 1,
+      "SafeArea": null,
+      "Tracking": 0.5
+    }
+  },
+  "Captions": {
+    "Background": 0.68,
+    "Card": {
+      "Background": 1,
+      "Color": "#19191B",
+      "Size": 56,
+      "Y": 0.8772853
+    },
+    "Color": "#FFFFFF",
+    "Size": 42,
+    "WordSlide": false,
+    "Y": 0.88
+  },
+  "Cursor": {
+    "Blur": 0.20000000298023224,
+    "DragReleaseScale": false,
+    "Effect": "none",
+    "FilterChanges": true,
+    "Library": [],
+    "OriginalPrimary": false,
+    "Press": 0.5,
+    "PressDurationMs": 670,
+    "Shadow": true,
+    "Sharpness": 0.0,
+    "ShowKeys": false,
+    "Size": 2,
+    "Smooth": 0.800000011920929,
+    "Style": "tahoe",
+    "Sway": 1.0,
+    "UseReal": false,
+    "Visible": true
+  },
+  "IncludesFraming": true,
+  "Name": "默认01",
+  "SavedOrder": 2,
+  "Scene": {
+    "Aspect": 0.0,
+    "Background": "wallpaper",
+    "Border": false,
+    "BorderColor": "#5C5C5C",
+    "BorderOpacity": 1.0,
+    "BorderWidth": 0.5,
+    "Color": "#FF93C2",
+    "Color2": "#5ABFFF",
+    "CropAspect": null,
+    "CropBottom": 0.0,
+    "CropLeft": 0.0,
+    "CropRight": 0.0,
+    "CropTop": 0.0,
+    "ImagePath": null,
+    "LightAngle": 320.0,
+    "Padding": 0.0,
+    "PhysicalShadow": true,
+    "Radius": 0.0,
+    "Shadow": 0.800000011920929,
+    "ShadowLength": 25.0,
+    "Softness": 2.0,
+    "Wallpaper": "Midnight"
+  },
+  "Shortcuts": {
+    "Animation": "island",
+    "Hold": 1.5,
+    "IslandColor": "#39393C",
+    "IslandStroke": true,
+    "IslandTopMargin": 10,
+    "Position": "auto",
+    "Size": 0.9
+  },
+  "Sounds": {
+    "Keyboard": false,
+    "KeyboardVolume": 0.8,
+    "Mouse": true,
+    "MouseVolume": 0.4000000059604645,
+    "Preset": "classic"
+  },
+  "Voice": null,
+  "Webcam": {
+    "AvoidCursor": true,
+    "Blur": 2,
+    "Fixed": null,
+    "LightAngle": 320.0,
+    "Margin": 25.0,
+    "Mirror": false,
+    "Outline": {
+      "Color": "#FFFFFF",
+      "Enabled": false,
+      "Opacity": 0.1,
+      "Width": 1
+    },
+    "PhysicalShadow": true,
+    "Roundness": 0.4099999964237213,
+    "Shadow": 0.699999988079071,
+    "Shrink": 0.3,
+    "Size": 0.25,
+    "Softness": 1.0
+  },
+  "WebcamBorder": {
+    "Color": "#FFFFFF",
+    "Enabled": false,
+    "Opacity": 0.1,
+    "Width": 1
+  }
+}
