@@ -2,7 +2,8 @@
   <img src="docs/release/recorduo.png" width="96" height="96" alt="Recorduo">
 </p>
 <h1 align="center">Recorduo</h1>
-<p align="center"><strong>Native screen recording and video editing for Windows</strong></p>
+<p align="center"><strong>Create polished videos in no time.</strong></p>
+<p align="center">Recorduo is a high-performance native screen recorder for Windows, built with Rust, Skia, and Direct3D 11.</p>
 <p align="center">
   English · <a href="README.zh-CN.md">简体中文</a>
 </p>

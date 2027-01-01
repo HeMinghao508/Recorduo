@@ -2,7 +2,8 @@
   <img src="docs/release/recorduo.png" width="96" height="96" alt="Recorduo">
 </p>
 <h1 align="center">Recorduo</h1>
-<p align="center"><strong>Windows 原生录屏与视频编辑软件</strong></p>
+<p align="center"><strong>用 Recorduo，短时间内就能制作出精美的视频。</strong></p>
+<p align="center">Recorduo 是一款基于 Rust、Skia 和 Direct3D 11 构建的高性能 Windows 原生录屏软件。</p>
 <p align="center">
   <a href="README.md">English</a> · 简体中文
 </p>
