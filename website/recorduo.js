@@ -36,7 +36,7 @@
     const en = text.data;
     onLanguage(() => { text.data = tr(en, el.dataset.zh); });
   }
-  for (const attr of ["aria-label", "title", "alt", "content", "href", "src"]) {
+  for (const attr of ["aria-label", "title", "alt", "content", "href"]) {
     for (const el of $$("[data-zh-" + attr + "]")) {
       const en = el.getAttribute(attr), zh = el.getAttribute("data-zh-" + attr);
       onLanguage(() => {
@@ -121,22 +121,245 @@
   });
 
 
-  // Inline and expanded players use the same reviewed video and cache key.
-  function createVideo(clip, parent) {
-    const video = element("video", "", parent);
+  // Browser lazy-load distances can span several screens on a slow connection.
+  // Reserve each box now but request only the artwork that is close to view.
+  const upcoming = new IntersectionObserver(entries => {
+    for (const entry of entries) {
+      if (!entry.isIntersecting) continue;
+      upcoming.unobserve(entry.target);
+      for (const image of $$("img[data-src]",entry.target)) image.src = image.dataset.src;
+    }
+  }, {rootMargin:"340px 0px"});
+
+  // A stable frame holds the still and the two decoders during a handoff.
+  // The original is also the fallback for existing scenes without a stream manifest.
+  const connection = navigator.connection;
+  const limited = () => connection?.saveData || /2g/.test(connection?.effectiveType);
+  const previews = new Set(["save","lite"]);
+  const decoded = new WeakMap();
+  // Some phones don't report network information. Estimate aggregate throughput
+  // from the first same-origin transfers, excluding assets served from cache.
+  function startupRate() {
+    const loads = performance.getEntriesByType("resource").filter(item =>
+      item.transferSize > 0 && /\/(?:styles\.css|scenes\.js|recorduo\.js|fonts\/manrope\.woff2|images\/recorduo\.png)(?:\?|$)/.test(item.name));
+    const bytes = loads.reduce((sum,item) => sum + item.transferSize,0);
+    if (bytes < 25000) return connection?.downlink || Infinity;
+    const start = Math.min(...loads.map(item => item.startTime));
+    const end = Math.max(...loads.map(item => item.responseEnd));
+    return bytes * .008 / Math.max(end - start,1);
+  }
+  let measuredRate = startupRate();
+  function mediaURL(clip, quality) {
+    const ext = quality === "still" ? ".webp" : ".mp4";
+    const hash = clip.stream?.[quality];
+    if (hash) return "media/stream/" + clip.file + "-" + quality + "-" + hash + ext;
+    return "media/" + clip.file + ext + (clip.revision ? "?v=" + encodeURIComponent(clip.revision) : "");
+  }
+  function decoder(frame, quality) {
+    const video = element("video", "", frame);
+    video.dataset.quality = quality;
     video.muted = video.defaultMuted = true;
     video.loop = video.playsInline = true;
     video.disablePictureInPicture = video.disableRemotePlayback = true;
     video.preload = "none";
-    video.width = clip.width || 1920;
-    video.height = clip.height || 1440;
-    const revision = clip.revision ? "?v=" + encodeURIComponent(clip.revision) : "";
-    video.poster = "media/" + clip.file + ".webp" + revision;
-    video.src = "media/" + clip.file + ".mp4" + revision;
-    video.setAttribute("aria-label", tr(clip.alt, clip.zh?.alt));
-    video.style.setProperty("--ratio", video.width / video.height);
-    corners.observe(video);
+    video.setAttribute("aria-hidden", "true");
     return video;
+  }
+  function releaseVideo(video) {
+    const src = video.src;
+    video.pause();
+    video.removeAttribute("src");
+    video.load();
+    video.remove();
+    if (src.startsWith("blob:")) URL.revokeObjectURL(src);
+  }
+
+  function createPlayer(clip, parent) {
+    const frame = $(".media-frame",parent) || element("div","media-frame",parent);
+    frame.style.setProperty("--ratio", (clip.width || 1920) / (clip.height || 1440));
+    frame.setAttribute("role","img");
+    frame.setAttribute("aria-label", tr(clip.alt, clip.zh?.alt));
+    corners.observe(frame);
+    const cover = $("img",frame) || element("img","",frame);
+    cover.alt = "";
+    const poster = mediaURL(clip,"still");
+    cover.onerror = () => {
+      cover.onerror = null;
+      cover.src = mediaURL({...clip, stream:null},"still");
+    };
+    if (parent === screen || parent.parentElement === stage) {
+      if (cover.getAttribute("src") !== poster) cover.src = poster;
+    } else {
+      cover.dataset.src = poster;
+      upcoming.observe(frame);
+    }
+
+    const quality = clip.stream && location.protocol !== "file:" ? "lite" : "original";
+    const video = decoder(frame,quality);
+    const player = {clip,frame,video,playing:false,rate:0};
+    const reveal = () => {
+      if (player.video === video && video.readyState >= 2 && !video.classList.contains("visible")) {
+        video.classList.add("visible");
+      }
+    };
+    if (video.requestVideoFrameCallback) video.requestVideoFrameCallback(reveal);
+    // Also covers suspended frame callbacks in power-saving modes.
+    video.addEventListener("playing", () => {
+      requestAnimationFrame(() => requestAnimationFrame(reveal));
+      planUpgrade(player);
+    });
+    video.addEventListener("loadedmetadata", () => {
+      if (player.resumeAt != null) {
+        video.currentTime = player.resumeAt;
+        player.resumeAt = null;
+      }
+      player.onMetadata?.();
+    });
+    const measure = () => {
+      if (player.rate || !previews.has(video.dataset.quality) || !video.buffered.length ||
+          !video.duration || video.buffered.start(0) > .05 ||
+          video.buffered.end(0) < video.duration - .06) return;
+      const request = performance.getEntriesByName(video.currentSrc).at(-1);
+      const ms = request?.duration || performance.now() - player.started;
+      // Use observed Mbps, including latency. Hints can describe an older network.
+      const bytes = video.dataset.quality === "save" ? clip.stream.saveBytes : clip.stream.bytes;
+      if (request?.transferSize !== 0 && ms >= 40) measuredRate = bytes * .008 / ms;
+      player.rate = Number.isFinite(measuredRate) ? measuredRate : 3;
+      planUpgrade(player);
+      scheduleCheck();
+    };
+    for (const ev of ["progress","canplaythrough","playing","suspend","timeupdate"]) video.addEventListener(ev,measure);
+    video.addEventListener("error", async () => {
+      if (video !== player.video || !frame.isConnected || !previews.has(video.dataset.quality)) return;
+      player.resumeAt = video.currentTime;
+      const preview = video.src;
+      video.dataset.quality = "fallback";
+      // A decoder that insists on byte ranges can still seek into a local Blob.
+      try {
+        const res = await fetch(preview);
+        if (!res.ok || !res.headers.get("content-type")?.includes("video/mp4")) throw Error("No preview");
+        const data = await res.blob();
+        if (!frame.isConnected) return;
+        video.src = URL.createObjectURL(data);
+      } catch {
+        if (!frame.isConnected) return;
+        video.src = mediaURL(clip,"hd");
+      }
+      if (player.playing) play(video);
+    });
+    return player;
+  }
+
+  function warm(player) {
+    const video = player.video;
+    if (video.hasAttribute("src")) return;
+    const cover = $("img[data-src]:not([src])",player.frame);
+    if (cover) {
+      upcoming.unobserve(player.frame);
+      cover.src = cover.dataset.src;
+    }
+    video.preload = "auto";
+    player.started = performance.now();
+    const ready = decoded.get(player.clip);
+    if (ready) {
+      video.dataset.quality = ready.quality;
+      video.src = URL.createObjectURL(ready.data);
+      return;
+    }
+    if (video.dataset.quality === "lite" && player.clip.stream.save && (limited() || measuredRate < .26)) {
+      video.dataset.quality = "save";
+    }
+    video.src = mediaURL(player.clip,video.dataset.quality);
+  }
+  function targetQuality(player) {
+    if (decoded.has(player.clip)) return decoded.get(player.clip).quality;
+    const speed = player.rate;
+    if (limited() || speed < 1.6 || (connection?.effectiveType === "3g" && speed < 3)) return null;
+    const width = player.frame.clientWidth;
+    const smallDevice = (navigator.deviceMemory || 8) <= 2 || (navigator.hardwareConcurrency || 4) <= 2;
+    const large = width >= 620 || width * devicePixelRatio >= 1344;
+    return large && !smallDevice && speed >= 8 ? "original" : "hd";
+  }
+  function cancelUpgrade(player) {
+    clearTimeout(player.timer);
+    player.timer = 0;
+    player.job?.abort();
+    player.job = null;
+  }
+  function planUpgrade(player) {
+    if (!player.playing || !previews.has(player.video.dataset.quality) || player.timer ||
+        player.job || player.failed || !targetQuality(player)) return;
+    player.timer = setTimeout(() => {
+      player.timer = 0;
+      const quality = targetQuality(player);
+      if (player.playing && !player.video.paused && quality) upgrade(player,quality);
+    },450);
+  }
+  // Pages may respond to a byte range with the entire MP4. Fetch once in the
+  // background, then seek locally. Never change the src of the playing preview.
+  async function upgrade(player,quality) {
+    const job = new AbortController();
+    player.job = job;
+    const {signal} = job;
+    const old = player.video;
+    try {
+      let data = decoded.get(player.clip)?.data;
+      if (!data) {
+        const res = await fetch(mediaURL(player.clip,quality),{signal,priority:"low"});
+        if (!res.ok || !res.headers.get("content-type")?.includes("video/mp4")) throw Error("No video");
+        data = await res.blob();
+      }
+      if (signal.aborted) return;
+      const next = decoder(player.frame,quality);
+      const timeout = setTimeout(fail,4000);
+      signal.addEventListener("abort", () => {
+        clearTimeout(timeout);
+        releaseVideo(next);
+      },{once:true});
+      function fail() {
+        if (signal.aborted) return;
+        player.failed = true;
+        cancelUpgrade(player);
+        if (player.playing) play(old);
+      }
+      next.addEventListener("error",fail,{once:true});
+      next.addEventListener("loadedmetadata", () => {
+        if (signal.aborted) return;
+        next.currentTime = old.currentTime;
+        next.play().catch(fail);
+      },{once:true});
+      // Wait for a matching decoded frame. Keep both streams at their natural
+      // speed, including while crossing a loop boundary or seeking the ruler.
+      let corrections = 0;
+      const align = () => {
+        if (signal.aborted) return;
+        if (old.seeking || next.seeking || next.readyState < 3 || old.readyState < 2 ||
+            old.paused || next.paused) return waitFrame();
+        const error = next.currentTime - old.currentTime;
+        if (error < -.017 || error > .04) {
+          if (++corrections > 4) return fail();
+          next.currentTime = (old.currentTime + .025) % next.duration;
+          return waitFrame();
+        }
+        clearTimeout(timeout);
+        next.removeEventListener("error",fail);
+        player.job = null;
+        player.video = next;
+        decoded.set(player.clip,{quality,data});
+        if (player.draw) followFrames(player,player.draw);
+        next.classList.add("visible");
+        setTimeout(() => releaseVideo(old),160);
+      };
+      const waitFrame = () => next.requestVideoFrameCallback ?
+        next.requestVideoFrameCallback(align) : requestAnimationFrame(align);
+      next.addEventListener("playing",waitFrame,{once:true});
+      next.preload = "auto";
+      next.src = URL.createObjectURL(data);
+    } catch {
+      if (signal.aborted) return;
+      player.failed = true;
+      cancelUpgrade(player);
+    }
   }
 
   // The editor and its time ruler share a single playhead.
@@ -196,12 +419,15 @@
   }
 
   // Drive the editor playhead and short layout cues from displayed frames.
-  function followFrames(video, draw) {
+  function followFrames(player, draw) {
+    player.draw = draw;
+    const video = player.video;
     if (!video.requestVideoFrameCallback) {
-      video.addEventListener("timeupdate", () => draw(video.currentTime));
+      video.addEventListener("timeupdate", () => { if (video === player.video) draw(video.currentTime); });
       return;
     }
     const frame = (_, info) => {
+      if (video !== player.video) return;
       draw(info.mediaTime);
       video.requestVideoFrameCallback(frame);
     };
@@ -243,10 +469,10 @@
       }
     }
     if (!lead) element("span", "story-target", container).id = anchor;
-    const article = element("article", "demo", container);
+    const article = lead ? $(".demo",container) : element("article", "demo", container);
     article.style.setProperty("--ratio", (clip.width || 1920) / (clip.height || 1440));
     article.setAttribute("aria-labelledby", anchor + "-title");
-    const video = createVideo(clip, article);
+    const player = createPlayer(clip, article);
     const caption = element("div", "caption " + clip.corner, article);
     const mist = element("div","caption-mist",caption);
     mist.setAttribute("aria-hidden","true");
@@ -269,16 +495,16 @@
     const expand = element("button", "expand", article);
     onLanguage(() => {
       const label = copy("label");
-      video.setAttribute("aria-label", copy("alt"));
+      player.frame.setAttribute("aria-label", copy("alt"));
       title.textContent = copy("headline") || label;
       description = copy("description") || "";
-      updateCaption(video.currentTime);
+      updateCaption(player.video.currentTime);
       expand.setAttribute("aria-label", tr("Watch from the start: " + label, "从头单独观看" + label));
     });
     expand.setAttribute("aria-haspopup", "dialog");
     expand.onclick = () => startScreening(clip);
     if (lead) {
-      editor.style.setProperty("--ratio", video.width / video.height);
+      editor.style.setProperty("--ratio", player.frame.style.getPropertyValue("--ratio"));
       // Keep the beginning and end visible even when narrow layouts omit alternate frames.
       const film = $(".thumbnails");
       for (let i = 0; i < 18; i++) {
@@ -286,7 +512,7 @@
       }
       const scrub = $(".scrub");
       const [reading, total] = $$("time", clock);
-      const duration = () => video.duration || clip.duration;
+      const duration = () => player.video.duration || clip.duration;
       const shots = clip.autoZoom || [];
       const lensPanel = $(".lens-panel");
       const lensName = $(".lens-name b");
@@ -351,14 +577,14 @@
         populateTrack(clip,length);
         $(".thumbnails em").textContent = length.toFixed(2) + "s　·　1×";
         highlighted = undefined;
-        updateLens(video.currentTime);
+        updateLens(player.video.currentTime);
       };
       onLanguage(() => {
         previousShot = undefined;
         buildTrack();
       });
-      video.addEventListener("loadedmetadata", buildTrack, {once:true});
-      followFrames(video, draw);
+      player.onMetadata = buildTrack;
+      followFrames(player, draw);
       // Only the ruler and explicit shot navigation can seek. Scrolling never seeks.
       function finishDrag() {
         if (!scrubbing) return;
@@ -368,7 +594,7 @@
       scrub.addEventListener("pointerdown", e => {
         scrub.setPointerCapture(e.pointerId);
         scrubbing = true;
-        video.pause();
+        setPlaying(player,false);
       });
       for (const type of ["pointerup","pointercancel","lostpointercapture","blur"]) scrub.addEventListener(type, finishDrag);
       function seek(t) {
@@ -377,14 +603,15 @@
         scrub.value = t;
         head.style.left = (100 * t / Number(scrub.max)) + "%";
         reading.textContent = timecode(t);
-        if (!video.readyState) video.preload = "auto";
-        video.currentTime = t;
+        warm(player);
+        if (!player.video.readyState) player.resumeAt = t;
+        else player.video.currentTime = t;
       }
       scrub.addEventListener("input", () => seek(Number(scrub.value)));
       $(".track-fit").onclick = () => startScreening(clip);
     }
-    if (clip.cues && !lead) followFrames(video, updateCaption);
-    return video;
+    if (clip.cues && !lead) followFrames(player, updateCaption);
+    return player;
   });
 
   const explore = $(".explore");
@@ -457,37 +684,44 @@
     }
   });
 
-  // Warm the next file just outside the viewport. Loading never starts playback.
-  // Use different thresholds on entry and exit to avoid flicker near the edge.
-  let current = null, queued = false;
+  // One playing clip. Preload at most the closest neighbour when the visible
+  // preview is buffered. Scrolling never rewinds the current frame.
+  let current = null, enlarged = null, queued = false;
   function chooseVideo() {
     queued = false;
     const height = window.innerHeight;
     const top = topbar.getBoundingClientRect().bottom + 4;
     const available = height - top;
-    const ahead = Math.min(560, height * .6);
-    let nearest = null, shortest = Infinity;
+    const ahead = Math.min(500, height * .55);
+    let nearest = null, shortest = Infinity, neighbour = null, gap = ahead;
     if (available > 0 && !document.hidden && !dialog.open && !reduce.matches) {
-      for (const video of players) {
-        const rect = video.getBoundingClientRect();
+      for (const player of players) {
+        const rect = player.frame.getBoundingClientRect();
         if (!rect.height || rect.top > height + ahead || rect.bottom < top - ahead) continue;
-        if (video.preload === "none" && !navigator.connection?.saveData) video.preload = "auto";
         const visible = Math.min(rect.bottom, height) - Math.max(top, rect.top);
         const fraction = visible / Math.min(rect.height, available);
-        const active = current === video;
-        if (fraction < (active ? .14 : .32)) continue;
-        // Prefer the scene already playing when two clips are almost equally close.
+        const active = current === player;
+        if (fraction < (active ? .14 : .32)) {
+          if (!player.video.hasAttribute("src") && -visible < gap) {
+            neighbour = player;
+            gap = -visible;
+          }
+          continue;
+        }
         const distance = Math.abs((rect.top + rect.bottom - height - top) / 2) - (active ? 28 : 0);
         if (distance < shortest) {
-          nearest = video;
+          nearest = player;
           shortest = distance;
         }
       }
     }
     topbar.classList.toggle("raised", scrollY > 18);
-    if (nearest === current) return;
-    current = nearest;
-    sync();
+    if (nearest !== current) {
+      current = nearest;
+      sync();
+    }
+    if (neighbour && !limited() && (measuredRate >= .26 || gap < 80) &&
+        (!current || (gap < 160 && (current.rate || decoded.has(current.clip))))) warm(neighbour);
   }
   function scheduleCheck() {
     if (queued) return;
@@ -495,17 +729,41 @@
     requestAnimationFrame(chooseVideo);
   }
   function play(video) {
-    if (video?.paused) video.play().catch(() => { /* Keep the poster if autoplay is blocked. */ });
+    if (video?.paused) video.play().catch(() => { /* Retain the visible still on autoplay denial. */ });
+  }
+  function setPlaying(player, active) {
+    player.playing = active;
+    if (active) {
+      warm(player);
+      play(player.video);
+      planUpgrade(player);
+    } else {
+      cancelUpgrade(player);
+      player.video.pause();
+    }
   }
   function sync() {
-    for (const video of players) {
-      if (video === current && !reduce.matches && !document.hidden && !dialog.open && !scrubbing) play(video);
-      else video.pause();
+    for (const player of players) {
+      setPlaying(player, player === current && !reduce.matches && !document.hidden && !dialog.open && !scrubbing);
     }
-    const enlarged = $("video", screen);
-    if (dialog.open && !document.hidden) play(enlarged);
-    else enlarged?.pause();
+    if (enlarged) setPlaying(enlarged,dialog.open && !document.hidden);
   }
+  let lastLink = connection?.effectiveType;
+  connection?.addEventListener("change", () => {
+    const recovered = lastLink !== "4g" && connection.effectiveType === "4g" && connection.downlink >= 2;
+    lastLink = connection.effectiveType;
+    if (recovered) measuredRate = connection.downlink;
+    for (const player of [...players,enlarged]) {
+      if (!player) continue;
+      if (recovered && player.rate) {
+        player.rate = measuredRate;
+        player.failed = false;
+      }
+      if (!player.playing) continue;
+      if (!targetQuality(player)) cancelUpgrade(player);
+      else planUpgrade(player);
+    }
+  });
 
   function initMarquee() {
     const viewport = $(".logo-viewport");
@@ -582,6 +840,8 @@
     dialog.addEventListener("toggle",update);
   }
   initMarquee();
+  upcoming.observe($(".logo-viewport"));
+  upcoming.observe($(".pointers"));
 
   window.addEventListener("scroll", scheduleCheck, {passive:true});
   window.addEventListener("resize", scheduleCheck);
@@ -686,8 +946,7 @@
   function startScreening(clip) {
     if (dialog.open || !clip) return;
     dialog.setAttribute("aria-label", tr(clip.label + " demo", (clip.zh?.label || clip.label) + "演示"));
-    const video = createVideo(clip, screen);
-    video.preload = "auto";
+    enlarged = createPlayer(clip, screen);
     dialog.showModal();
     sync();
   }
@@ -696,14 +955,14 @@
     if (event.target === screen || event.target === dialog) dialog.close();
   });
   dialog.addEventListener("close", () => {
-    const video = $("video", screen);
-    if (video) {
-      video.pause();
-      video.removeAttribute("src");
-      video.load();
-      corners.unobserve(video);
-      video.remove();
+    if (enlarged) {
+      setPlaying(enlarged,false);
+      corners.unobserve(enlarged.frame);
+      releaseVideo(enlarged.video);
+      enlarged.frame.remove();
+      enlarged = null;
     }
+
     refreshPlayback();
   });
 
@@ -808,7 +1067,7 @@
     }
 
     // An imported image stays in the browser and can be swapped with a preset.
-    let localURL, custom, revision = 0;
+    let localURL, custom, revision = 0, canvasReady = false;
     function describeSwatch(button) {
       const key = button.dataset.wallpaper;
       const name = key === "custom" ? tr("My image","我的图片") : tr(...stock[key]);
@@ -817,7 +1076,8 @@
     }
     function swatch(key,url) {
       const button = document.createElement("button");
-      button.style.backgroundImage = 'url("' + url + '")';
+      if (canvasReady) button.style.backgroundImage = 'url("' + url + '")';
+      else button.dataset.image = url;
       button.dataset.wallpaper = key;
       describeSwatch(button);
       button.onclick = () => {
@@ -907,6 +1167,9 @@
       const preset = stock[state.wallpaper];
       credit.hidden = state.paper !== "wallpaper" || !preset;
       if (!credit.hidden) $(".wallpaper-name",credit).textContent = tr(...preset);
+      if (!canvasReady) return;
+      const src = tr(frame.dataset.src,frame.dataset.zhSrc);
+      if (frame.getAttribute("src") !== src) frame.src = src;
       const blur = state.paper === "blur";
       const url = state.wallpaper === "custom" ? localURL : "images/" + state.wallpaper + ".webp";
       paper.classList.toggle("defocus",blur);
@@ -919,13 +1182,12 @@
 
     const frame = $("img",composition);
     const mask = $(".shadow-field",scene);
-    const context = mask.getContext("2d");
-    const light = context.createImageData(mask.width,mask.height);
+    let context, light;
     const w = Number(frame.getAttribute("width")), h = Number(frame.getAttribute("height"));
     let sceneWidth = 0, sceneHeight = 0;
     let drawPending = false, lastLight;
     function paint() {
-      if (drawPending) return;
+      if (!canvasReady || drawPending) return;
       drawPending = true;
       requestAnimationFrame(() => {
         drawPending = false;
@@ -1076,6 +1338,21 @@
       background();
     });
     refreshSettings();
+    // Reserve the complete panel now to keep FAQ and anchor positions stable.
+    // Fetch the screenshots and wallpapers only as the canvas approaches.
+    const canvasObserver = new IntersectionObserver(([entry]) => {
+      if (!entry.isIntersecting) return;
+      canvasObserver.disconnect();
+      canvasReady = true;
+      context = mask.getContext("2d");
+      light = context.createImageData(mask.width,mask.height);
+      background();
+      for (const button of $$("[data-image]",panel)) {
+        button.style.backgroundImage = 'url("' + button.dataset.image + '")';
+      }
+      paint();
+    }, {rootMargin:"650px 0px"});
+    canvasObserver.observe($(".canvas-lab"));
   }
   initCanvas();
   watchCurve = installCurveFallback();

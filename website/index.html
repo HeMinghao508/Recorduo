@@ -8,13 +8,12 @@
   <meta name="description" content="Download Recorduo, an open-source screen recorder for Windows 10 and 11. Edit automatic zooms, cursor effects and backgrounds after recording." data-zh-content="下载 Recorduo，适用于 Windows 10 和 11 的开源录屏软件。录完再调整自动运镜、光标效果和画面背景。">
   <link rel="icon" href="images/recorduo.ico" sizes="any">
   <link rel="apple-touch-icon" href="images/recorduo.png">
-  <link rel="preload" as="font" href="fonts/manrope.woff2" type="font/woff2" crossorigin>
-  <link rel="preload" as="font" href="fonts/noto-sc.woff2" type="font/woff2" crossorigin>
+  <link rel="preload" as="image" href="media/stream/01-still-18fe204a1c.webp" fetchpriority="high">
   <link rel="preload" as="image" href="images/recorduo.png" fetchpriority="high">
-  <link rel="preload" as="image" href="media/01.webp">
   <link rel="stylesheet" href="styles.css">
   <script defer src="scenes.js"></script>
-  <script defer src="recorduo.js"></script>
+  <script defer src="recorduo.js" fetchpriority="high"></script>
+  <link rel="preload" as="font" href="fonts/manrope.woff2" type="font/woff2" crossorigin>
 </head>
 <body>
   <svg xmlns="http://www.w3.org/2000/svg" aria-hidden="true" class="symbols">
@@ -158,7 +157,13 @@
               <path stroke="#b2b2b8" stroke-width="2" d="M82.125 188.25 85.875 192 82.125 195.75"/>
             </svg>
           </div>
-          <div class="stage"></div>
+          <div class="stage">
+            <article class="demo">
+              <div class="media-frame">
+                <img src="media/stream/01-still-18fe204a1c.webp" width="480" height="360" alt="" fetchpriority="high">
+              </div>
+            </article>
+          </div>
           <div class="editor-rail rail-right" aria-hidden="true"></div>
           <aside class="lens-panel" aria-label="Auto zoom preview" data-zh-aria-label="自动运镜预览">
             <div class="lens-heading"><b data-zh="自动运镜">Auto zoom</b><svg><use href="#ui-panel"/></svg></div>
@@ -200,13 +205,13 @@
         <div class="logo-viewport" role="group" aria-label="Technology logos" data-zh-aria-label="技术标识">
           <div class="logo-track">
             <ul class="technology-list" aria-label="Technologies used in Recorduo" data-zh-aria-label="Recorduo 使用的技术">
-              <li class="tech-rust"><img src="images/rust-logo.png" width="36" height="36" alt="">Rust</li>
+              <li class="tech-rust"><img fetchpriority="low" data-src="images/rust-logo.png" width="36" height="36" alt="">Rust</li>
               <li class="tech-win"><svg aria-hidden="true"><use href="#windows"/></svg>Windows Win32</li>
-              <li class="tech-skia"><img src="images/skia.png" width="67" height="37" alt="Skia"></li>
+              <li class="tech-skia"><img fetchpriority="low" data-src="images/skia.png" width="67" height="37" alt="Skia"></li>
               <li class="tech-direct">Direct3D 11</li>
-              <li class="tech-ff"><img src="images/ffmpeg.png" width="125" height="32" alt="FFmpeg"></li>
+              <li class="tech-ff"><img fetchpriority="low" data-src="images/ffmpeg.png" width="125" height="32" alt="FFmpeg"></li>
               <li class="tech-whisper">Whisper</li>
-              <li class="tech-onnx"><img src="images/onnx.png" width="33" height="33" alt="">ONNX Runtime</li>
+              <li class="tech-onnx"><img fetchpriority="low" data-src="images/onnx.png" width="33" height="33" alt="">ONNX Runtime</li>
               <li class="tech-direct">Direct2D</li>
               <li class="tech-wgc">Windows Graphics Capture</li>
               <li class="tech-direct">DirectWrite</li>
@@ -221,11 +226,11 @@
           <h2 id="cursor-title" data-zh="自定义光标">Custom cursors</h2>
         </div>
         <div class="pointers">
-          <img tabindex="0" draggable="false" src="images/cursor-macos.png" alt="macOS" width="184" height="272">
-          <img tabindex="0" draggable="false" src="images/cursor-tahoe.png" alt="Tahoe" width="184" height="272">
-          <img tabindex="0" draggable="false" src="images/cursor-tahoe-inverted.png" alt="Inverted Tahoe" data-zh-alt="反色 Tahoe" width="184" height="272">
-          <img tabindex="0" draggable="false" class="cursor-dot" src="images/cursor-dot.png" alt="Dot" data-zh-alt="圆点" width="176" height="176">
-          <img tabindex="0" draggable="false" src="images/cursor-figma.png" alt="Figma" width="272" height="296">
+          <img fetchpriority="low" tabindex="0" draggable="false" data-src="images/cursor-macos.png" alt="macOS" width="184" height="272">
+          <img fetchpriority="low" tabindex="0" draggable="false" data-src="images/cursor-tahoe.png" alt="Tahoe" width="184" height="272">
+          <img fetchpriority="low" tabindex="0" draggable="false" data-src="images/cursor-tahoe-inverted.png" alt="Inverted Tahoe" data-zh-alt="反色 Tahoe" width="184" height="272">
+          <img fetchpriority="low" tabindex="0" draggable="false" class="cursor-dot" data-src="images/cursor-dot.png" alt="Dot" data-zh-alt="圆点" width="176" height="176">
+          <img fetchpriority="low" tabindex="0" draggable="false" data-src="images/cursor-figma.png" alt="Figma" width="272" height="296">
         </div>
       </section>
       <div class="films"></div>
@@ -265,7 +270,7 @@
             <div class="paper" aria-hidden="true"></div>
             <canvas class="shadow-field" width="960" height="635" aria-hidden="true"></canvas>
             <div class="composition">
-              <img src="images/library-en.png" data-zh-src="images/library.webp" loading="lazy" width="992" height="656" alt="Project library preview with adjustable background, padding, corners, and shadow" data-zh-alt="随背景、留白、圆角和光影变化的项目库预览">
+              <img data-src="images/library-en.png" data-zh-src="images/library.webp" fetchpriority="low" width="992" height="656" alt="Project library preview with adjustable background, padding, corners, and shadow" data-zh-alt="随背景、留白、圆角和光影变化的项目库预览">
             </div>
           </div>
           <p class="wallpaper-credit"><span class="wallpaper-name">Daybreak</span><span data-zh="壁纸来源">Wallpaper by</span><a href="https://support.apple.com/guide/mac-help/mchlp3013/mac" data-zh-href="https://support.apple.com/zh-cn/guide/mac-help/mchlp3013/mac" target="_blank" rel="noopener noreferrer" aria-label="Apple macOS wallpaper guide (opens in a new tab)" data-zh-aria-label="Apple macOS 壁纸说明，在新窗口打开">Apple macOS<svg viewBox="0 0 16 16" aria-hidden="true"><path d="M4 12 12 4M4.5 4H12v7.5"/></svg></a></p>

@@ -1,3 +1,6 @@
 /*
   X-Content-Type-Options: nosniff
   Permissions-Policy: display-capture=(), microphone=(), camera=()
+
+/media/stream/*
+  Cache-Control: public, max-age=31536000, immutable

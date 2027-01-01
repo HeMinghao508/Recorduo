@@ -3,6 +3,7 @@
 window.recorduoScenes = [
   {
     id: "camera", file: "01", duration: 15.016667, label: "Auto zoom", corner: "bottom-right", icon: "pick",
+    stream: {save:"19253bf79f", saveBytes:185570, still:"18fe204a1c", lite:"7738bf0039", hd:"249695bc54", bytes:319566},
     // Source seconds and lens magnification. The actual moves are baked into 01.mp4.
     autoZoom: [
       {start:0.62, end:4.60, scale:1.5},
@@ -28,6 +29,7 @@ window.recorduoScenes = [
   },
   {
     id: "timeline", file: "02", revision: "fa6e0ef0", label: "Timeline editing", corner: "bottom-right", icon: "cut",
+    stream: {save:"b8b2d843ed", saveBytes:274453, still:"efaaad1584", lite:"26b5f14a95", hd:"fdf749ebf6", bytes:499353},
     heading: "Make polished videos without prior editing experience.",
     summary: "Editing is as easy as drawing.\nDrag to adjust a zoom. Draw a box to highlight a detail.",
     headline: "Adjust each shot on the timeline.",
@@ -49,6 +51,7 @@ window.recorduoScenes = [
   },
   {
     id: "loupe", file: "03", label: "Magnifier", corner: "bottom-right", icon: "magnify",
+    stream: {save:"89c097d6e2", saveBytes:79687, still:"157cd52584", lite:"c2fd0aae69", hd:"2a23894da7", bytes:138772},
     heading: "A closer look, in context.",
     summary: "Bring one line of code into focus.\nViewers can still see where it fits.",
     headline: "Follow one line of code.",
@@ -65,6 +68,7 @@ window.recorduoScenes = [
   },
   {
     id: "recording", file: "04", mount: "recording", label: "Screen recording", corner: "bottom-right", icon: "display",
+    stream: {save:"d35c3463be", saveBytes:132365, still:"d349e7dc3a", lite:"92252571bb", hd:"302b94171d", bytes:243203},
     headline: "Set up your recording.",
     description: "Click a window to select it.",
     cues: [
@@ -82,6 +86,7 @@ window.recorduoScenes = [
   },
   {
     id: "webcam", file: "05", mount: "webcam", label: "Camera layouts", corner: "top-left", icon: "cam",
+    stream: {save:"93f2633180", saveBytes:82793, still:"1d5f85421b", lite:"743121940b", hd:"6236f51d36", bytes:150577},
     headline: "Layout",
     description: "Picture-in-picture",
     // Layout changes in the supplied edit. Panning or reshaping the inset
